@@ -1,18 +1,36 @@
 # Field Packs
 
-Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field (OS 1.7.3), by ha1dcre. Each pack has its own folder with the built `.pack` file and its manual.
+Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field (OS 1.7.3), by ha1dcre. Each pack has its own folder with the built `.pack` file, its picture and its manual.
 
-| Pack | What it is |
-| --- | --- |
-| [XYZ](xyz/README.md) | Eight-track pattern sequencer with scenes, a piano roll, two banks of playable and recordable effects, and Tape recording. |
-| [Tape Waveforms](waveforms/README.md) | Clip waveforms and live recording with Normal or Tall zoom for the selected Tape track. |
+<table>
+<tr>
+<td width="160"><a href="xyz/README.md"><img src="xyz/picture.png" width="150" alt="XYZ"></a></td>
+<td><a href="xyz/README.md"><img src="xyz/images/steps.png" width="320" alt="XYZ on the OP-1 Field"></a></td>
+<td><b><a href="xyz/README.md">XYZ</a></b> · sequencing · v30<br>Eight-track pattern sequencer with scenes, a piano roll, two banks of playable and recordable effects, and Tape recording.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack">Download</a></td>
+</tr>
+<tr>
+<td width="160"><a href="waveforms/README.md"><img src="waveforms/picture.png" width="150" alt="Tape Waveforms"></a></td>
+<td><a href="waveforms/README.md"><img src="waveforms/images/active-clip.png" width="320" alt="Tape Waveforms on the OP-1 Field"></a></td>
+<td><b><a href="waveforms/README.md">Tape Waveforms</a></b> · tape · v3<br>Clip waveforms and live recording with Normal or Tall zoom for the selected Tape track.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/waveforms/waveforms.pack">Download</a></td>
+</tr>
+</table>
 
 ## Install
 
-1. Download the pack's `.pack` file from its folder.
+1. Download the pack's `.pack` file (the Download link above, or from its folder).
 2. Turn on the OP-1 Field and connect it over USB. Open the [Open Field installer](https://lap0573.github.io/open-field/) in Chrome and choose **Connect**.
 3. Under **Packs**, use **+** to add the file, send the changes, confirm on the Field and let it restart.
 
 New to Open Field? Start with the [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md).
+
+## Adding a pack
+
+Every pack folder holds:
+
+- `<name>.pack`: the built pack.
+- `picture.png`: the pack's picture, 300×240, in the same line style as the others. It is also the catalog picture.
+- `README.md`: the manual, with emulator screenshots in `images/`.
+
+Every pack also gets a row in the table above: its picture, one screenshot from `images/`, name, category, version, one line on what it does, and a Download link. `python3 tools/check_library.py` checks all of this before a push.
 
 The packs' source code is private. Open Field is a separate project with its own license.
