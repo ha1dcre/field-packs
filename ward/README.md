@@ -27,7 +27,9 @@ ward stands in the effect list after the stock effects. On a synth or drum sound
 
 `Shift` with a click goes one step back. Sense, octave, texture, blend and the three clicked choices are kept with the sound (and the master) and come back after a restart.
 
-**The errors.** *Timing* cuts repeats short and plays them from anywhere in the fragment, and makes the freeze's grain jump. *Vector* turns repeats around and changes their speed (half or double). *Condition* lets repeats come weaker, and the wet sound ducks now and then, a short dip and back, deeper and more often the higher the error; its level wanders. No error makes the sound stop.
+**The errors.** *Timing* cuts repeats short and plays them from anywhere in the fragment, and makes the freeze's grain jump. *Vector* turns repeats around and changes their speed (half or double). *Condition* lets repeats come a little weaker, and the wet sound dips now and then, a few milliseconds down and back, deeper (5 dB at the most) and more often the higher the error; its level wanders. No error makes the sound stop.
+
+Each repeat starts where the note starts and fades into the next one, so the repeats join without a gap, also where an error cuts one short or a new note takes over.
 
 ## The page
 
@@ -45,7 +47,7 @@ The corners show the four values; hold `Shift` to see the shift values.
 
 ## Status
 
-v1, not yet tried on a unit. Checked in the Open Field emulator and with host tests of the sound engine.
+v1. An earlier build of v1 was tried on a unit; this build is checked in the Open Field emulator and with host tests of the sound engine.
 
 ## Credits
 
