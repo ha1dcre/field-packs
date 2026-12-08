@@ -5,7 +5,7 @@
    "date": "2026-12-08",
    "items": [
     "First version: an effect after the Chase Bliss x Goodhertz Lossy, riding the phone slot.",
-    "Sound coded like a low-bitrate codec: six bands on a bit budget, lost and repeated packets.",
+    "Sixteen half-rate bands with sparse frame thresholds, coarse quantisation and a sharper bandwidth cut.",
     "Blue loss, ochre filter, grey packets, red mix; with shift speed, global, jitter, gate.",
     "Click ochre for the kind, grey for what a lost packet does, red for how the freeze holds.",
     "A lost packet never drops out: repeat crossfades the last frame in at the playing's level, bands keep one.",

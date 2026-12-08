@@ -1,6 +1,6 @@
 # lozzy
 
-An effect that eats the sound the way a low-bitrate codec does. lozzy splits what you play into six bands and codes it frame by frame on a bit budget: quiet bands fall silent, the rest are quantised more coarsely as the budget shrinks, and packets get lost, repeat or drop bands. A freeze holds the current colour as it is. lozzy runs on the OP-1 Field with Open Field and OS 1.7.3, in stereo.
+An effect that eats the sound the way a low-bitrate codec does. lozzy codes the mid signal through a sixteen-band filterbank. At higher loss, only the strongest parts of each frame survive. Coarse quantisation produces metallic holes and short, shifting chirps. Packets can drop, repeat or lose bands. A freeze holds the current colour as it is. lozzy runs on the OP-1 Field with Open Field and OS 1.7.3, in stereo.
 
 Made after the Chase Bliss × Goodhertz Lossy; not affiliated with Chase Bliss Audio or Goodhertz.
 
@@ -31,10 +31,10 @@ A lost packet never cuts to silence: a dropped frame comes in faint (the lowest 
 
 ## The page
 
-The corners show the four values; hold `Shift` to see the shift values.
+The corners show the four values. Hold `Shift` to see Speed, Global, Jitter and Gate. The held page updates the animation every frame and refreshes the corners as their values change.
 
 - **Top: the packets.** One square per frame passing to the left: grey arrived, red lost, ochre repeated. A bracket over the bands while frozen.
-- **Middle: the bands.** Six columns, low to high. Each is built of cells: the fewer bits a band has, the fewer and coarser its cells. The thin line is the band's true level. A band that falls silent flashes red; on a lost packet the bands jolt and darken. Frozen they turn pale blue, in inverse red, while repeating ochre.
+- **Middle: the bands.** Six columns, low to high, group the sixteen audio bands. Each is built of cells: the fewer bits a band has, the fewer and coarser its cells. The thin line is the band's true level. A band that falls silent flashes red; on a lost packet the bands jolt and darken. Frozen they turn pale blue, in inverse red, while repeating ochre.
 - **Left: the bit rate.** The blue column, the ochre mark the budget the loss knob sets.
 - **Right: the mix.** The red fader, with the limiter's reduction beside it.
 - **Bottom: the modes.** Kind, packets mode and hold (FROZEN while frozen); OFF when the effect is switched off.
@@ -45,7 +45,9 @@ The corners show the four values; hold `Shift` to see the shift values.
 
 ## Status
 
-v1, not yet tried on a unit. Checked in the Open Field emulator and with host tests of the sound engine.
+v1, not yet tried on a unit
+
+Checked in the Open Field emulator and with host tests of the sound engine.
 
 ## Credits
 

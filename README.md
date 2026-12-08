@@ -26,12 +26,22 @@ Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field 
 <tr>
 <td width="160"><a href="lozzy/README.md"><img src="lozzy/picture.png" width="150" alt="lozzy"></a></td>
 <td><a href="lozzy/README.md"><img src="lozzy/images/page.png" width="320" alt="lozzy on the OP-1 Field"></a></td>
-<td><b><a href="lozzy/README.md">lozzy</a></b> · effects · v1<br>Sound eaten like a low-bitrate codec: six bands on a bit budget, lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
+<td><b><a href="lozzy/README.md">lozzy</a></b> · effects · v1<br>Sound eaten like a low-bitrate codec: a sixteen-band filterbank with sparse, coarse quantisation, lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="muud/README.md"><img src="muud/picture.png" width="150" alt="muud"></a></td>
 <td><a href="muud/README.md"><img src="muud/images/page.png" width="320" alt="muud on the OP-1 Field"></a></td>
 <td><b><a href="muud/README.md">muud</a></b> · effects · v1<br>A wet channel (reverb, delay or slip) beside an always-listening micro-looper that plays back what it just heard at tape speeds or stretched, with a clock for both, after the Chase Bliss MOOD MKII.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/muud/muud.pack">Download</a></td>
+</tr>
+<tr>
+<td width="160"><a href="goast/README.md"><img src="goast/picture.png" width="150" alt="goast"></a></td>
+<td><a href="goast/README.md"><img src="goast/images/page.png" width="320" alt="goast on the OP-1 Field"></a></td>
+<td><b><a href="goast/README.md">goast</a></b> · effects · v1<br>Six strings, tubes or bars ring together on a chord, excited by what you play, after the Kinotone Ghosts.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/goast/goast.pack">Download</a></td>
+</tr>
+<tr>
+<td width="160"><a href="badmuud/README.md"><img src="badmuud/picture.png" width="150" alt="bad muud"></a></td>
+<td><a href="badmuud/README.md"><img src="badmuud/images/page.png" width="320" alt="bad muud on the OP-1 Field"></a></td>
+<td><b><a href="badmuud/README.md">bad muud</a></b> · effects · v1<br>Dark reverb, persistent echoes and split-pitch grains beside a five-station Radio looper, with Glue saturation on both channels.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/badmuud/badmuud.pack">Download</a></td>
 </tr>
 </table>
 
