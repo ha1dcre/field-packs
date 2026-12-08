@@ -39,9 +39,9 @@ Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field 
 <td><b><a href="goast/README.md">goast</a></b> · effects · v1<br>Six strings, tubes or bars ring together on a chord, excited by what you play, after the Kinotone Ghosts.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/goast/goast.pack">Download</a></td>
 </tr>
 <tr>
-<td width="160"><a href="badmuud/README.md"><img src="badmuud/picture.png" width="150" alt="bad muud"></a></td>
-<td><a href="badmuud/README.md"><img src="badmuud/images/page.png" width="320" alt="bad muud on the OP-1 Field"></a></td>
-<td><b><a href="badmuud/README.md">bad muud</a></b> · effects · v1<br>Dark reverb, persistent echoes and split-pitch grains beside a five-station Radio looper, with Glue saturation on both channels.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/badmuud/badmuud.pack">Download</a></td>
+<td width="160"><a href="sparx/README.md"><img src="sparx/picture.png" width="150" alt="sparx"></a></td>
+<td><a href="sparx/README.md"><img src="sparx/images/page.png" width="320" alt="sparx on the OP-1 Field"></a></td>
+<td><b><a href="sparx/README.md">sparx</a></b> · effects · v1<br>A stereo drive that folds: soft clip into a wavefolder into a resonant filter (low, band, high, notch), moved by an envelope follower and an LFO, with a spark on the blue knob, after the Kinotone Sparks.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/sparx/sparx.pack">Download</a></td>
 </tr>
 </table>
 

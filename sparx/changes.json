@@ -1,0 +1,17 @@
+{
+ "changes": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "items": [
+    "First version: an effect after the Kinotone Sparks, riding the nitro slot.",
+    "Stereo drive into a soft clip that turns into a four-stage wavefolder as fold rises.",
+    "A resonant filter (low, band, high, notch) moved by an envelope follower and an LFO.",
+    "Blue drive, ochre fold, grey cutoff, red mix; with shift reso, mod, rate, spin.",
+    "Click ochre for the fold shape, grey for the filter, red for the source (env, LFO, both).",
+    "Hold the blue knob for a spark: the filter opens, the fold and drive rise.",
+    "A page of its own shows the wave folding, sparks flying off it and the filter's curve."
+   ]
+  }
+ ]
+}
