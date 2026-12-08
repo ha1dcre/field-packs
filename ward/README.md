@@ -27,13 +27,13 @@ ward stands in the effect list after the stock effects. On a synth or drum sound
 
 `Shift` with a click goes one step back. Sense, octave, texture, blend and the three clicked choices are kept with the sound (and the master) and come back after a restart.
 
-**The errors.** *Timing* cuts repeats short and leaves gaps, and makes the freeze's grain jump. *Vector* turns repeats around and changes their speed (half or double). *Condition* lets repeats come weaker or not at all, the wet sound drops out now and then, and its level wanders.
+**The errors.** *Timing* cuts repeats short and plays them from anywhere in the fragment, and makes the freeze's grain jump. *Vector* turns repeats around and changes their speed (half or double). *Condition* lets repeats come weaker, and the wet sound ducks now and then, a short dip and back, deeper and more often the higher the error; its level wanders. No error makes the sound stop.
 
 ## The page
 
 The corners show the four values; hold `Shift` to see the shift values.
 
-- **Top: the glitch.** The box is the fragment, its peaks drawn inside. The blue bracket under it is the part that repeats, its arrow the way it plays and dots its speed. The red line is the head. Ochre dots count the repeats; a red line under the box shows a new fragment being recorded, an X a gap.
+- **Top: the glitch.** The box is the fragment, its peaks drawn inside. The blue bracket under it is the part that repeats, its arrow the way it plays and dots its speed. The red line is the head. Ochre dots count the repeats; a red line under the box shows a new fragment being recorded.
 - **Middle: the freeze.** The ring is the grain, its spokes its peaks, the ochre frost how loud the drone is. The ring turns red from the top while a new grain is recorded; the old grain fades as a dim ring, and with animate the ring sways.
 - **Left: the input.** The level of what you play, the blue mark the sense threshold; it flashes when a note start is heard.
 - **Right: the mix.** The red fader.
