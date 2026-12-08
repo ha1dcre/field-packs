@@ -39,9 +39,7 @@ The four corners show the knob values. Hold Shift to see Root, Voicing, Excite a
 
 ## Status
 
-v1, not yet tried on a unit
-
-Checked in the Open Field emulator and with host tests of the sound engine.
+v1. Checked in the Open Field emulator and with host tests of the sound engine.
 
 ## Credits
 

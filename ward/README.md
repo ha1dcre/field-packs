@@ -47,7 +47,7 @@ The corners show the four values; hold `Shift` to see the shift values.
 
 ## Status
 
-v1. An earlier build of v1 was tried on a unit; this build is checked in the Open Field emulator and with host tests of the sound engine.
+v1. Checked in the Open Field emulator and with host tests of the sound engine.
 
 ## Credits
 

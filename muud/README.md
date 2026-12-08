@@ -55,7 +55,7 @@ The page keeps its picture from frame to frame and paints only what moves, so it
 
 ## Status
 
-v1, not yet tried on a unit. Checked in the Open Field emulator and with host tests of the sound engine.
+v1. Checked in the Open Field emulator and with host tests of the sound engine.
 
 ## Credits
 
