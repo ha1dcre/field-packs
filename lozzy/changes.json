@@ -8,6 +8,7 @@
     "Sound coded like a low-bitrate codec: six bands on a bit budget, lost and repeated packets.",
     "Blue loss, ochre filter, grey packets, red mix; with shift speed, global, jitter, gate.",
     "Click ochre for the kind, grey for what a lost packet does, red for how the freeze holds.",
+    "A lost packet never drops out: repeat crossfades the last frame in at the playing's level, bands keep one.",
     "Hold the blue knob down to freeze the colour as it is; moment, latch or follow.",
     "A page of its own shows the six bands, the bits, the packets passing and the mix."
    ]

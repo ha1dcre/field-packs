@@ -22,12 +22,12 @@ lozzy stands in the effect list after the stock effects. On a synth or drum soun
 |---|---|---|---|---|
 | Blue | **Loss**: how small the bit budget is; at 0 nothing is lost, at 100 only a few bands survive, coarse | **Speed**: the codec's frame, from 46 ms (slow, smeary) to 1.5 ms (fast, buzzy) | - | **Freeze**: holds the colour as it is (how, the red click chooses) |
 | Ochre | **Filter**: the codec's bandwidth, from 500 Hz to fully open at 100 | **Global**: the level into the codec, -12 dB to +12 dB, into a limiter | **Kind**: standard, inverse (only what the codec throws away) or phase (bands turn over) | - |
-| Grey | **Packets**: how often a frame's packet is lost, up to 60% of the frames | **Jitter**: frames of shaken lengths, losses in bursts, phase turns | **Packets** mode: drop (the frame comes in faint), repeat (the last good frame again) or bands (bands drop out on their own) | - |
+| Grey | **Packets**: how often a frame's packet is lost, up to 60% of the frames | **Jitter**: frames of shaken lengths, losses in bursts, phase turns | **Packets** mode: drop (the frame comes in faint), repeat (the last good frame again, in place of the lost one) or bands (bands drop out on their own) | - |
 | Red | **Mix**: the sound as it came at 0, the codec alone at 100 | **Gate**: bands under a level fall silent; off at 0 | **Hold**: moment (frozen while held), latch (a press freezes, the next lets go) or follow (as latch, the held colour slowly follows your playing) | - |
 
 `Shift` with a click goes one step back. Speed, global, jitter, gate and the three clicked choices are kept with the sound (and the master) and come back after a restart.
 
-A lost packet never cuts to silence: a dropped frame comes in faint (the lowest band stays louder) and every change fades over a few milliseconds, so a drop sounds like the codec and not like a dropout. With mix at 100 you hear the codec alone (the wet-only sound).
+A lost packet never cuts to silence: a dropped frame comes in faint (the lowest band stays louder) and every change fades over a few milliseconds, so a drop sounds like the codec and not like a dropout. A repeated frame stands in the way a codec hides a lost packet: crossfaded in and out, its loop seam smoothed, at the level of what you play; it gives way at once to a new note's start, and after about 46 ms of lost packets in a row the playing comes back. In bands mode the loudest band always stays. With mix at 100 you hear the codec alone (the wet-only sound).
 
 ## The page
 
