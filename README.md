@@ -28,6 +28,11 @@ Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field 
 <td><a href="lozzy/README.md"><img src="lozzy/images/page.png" width="320" alt="lozzy on the OP-1 Field"></a></td>
 <td><b><a href="lozzy/README.md">lozzy</a></b> · effects · v1<br>Sound eaten like a low-bitrate codec: six bands on a bit budget, lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
 </tr>
+<tr>
+<td width="160"><a href="muud/README.md"><img src="muud/picture.png" width="150" alt="muud"></a></td>
+<td><a href="muud/README.md"><img src="muud/images/page.png" width="320" alt="muud on the OP-1 Field"></a></td>
+<td><b><a href="muud/README.md">muud</a></b> · effects · v1<br>A wet channel (reverb, delay or slip) beside an always-listening micro-looper that plays back what it just heard at tape speeds or stretched, with a clock for both, after the Chase Bliss MOOD MKII.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/muud/muud.pack">Download</a></td>
+</tr>
 </table>
 
 ## Install
