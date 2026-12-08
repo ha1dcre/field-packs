@@ -23,6 +23,11 @@ Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field 
 <td><a href="ward/README.md"><img src="ward/images/page.png" width="320" alt="ward on the OP-1 Field"></a></td>
 <td><b><a href="ward/README.md">ward</a></b> · effects · v1<br>Glitch and freeze that follow your playing: repeats of each note's start and a held drone under it, after the Chase Bliss Onward.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/ward/ward.pack">Download</a></td>
 </tr>
+<tr>
+<td width="160"><a href="lozzy/README.md"><img src="lozzy/picture.png" width="150" alt="lozzy"></a></td>
+<td><a href="lozzy/README.md"><img src="lozzy/images/page.png" width="320" alt="lozzy on the OP-1 Field"></a></td>
+<td><b><a href="lozzy/README.md">lozzy</a></b> · effects · v1<br>Sound eaten like a low-bitrate codec: six bands on a bit budget, lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
+</tr>
 </table>
 
 ## Install
