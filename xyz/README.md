@@ -240,6 +240,6 @@ Tap **Help** to open or close the guide for the current editor. **T1–T4** sele
 
 ## Download and licensing
 
-Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ-Manual.zip)
+Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ-Manual.zip)
 
 This repository hosts the manual and public pack download. The XYZ source code is private. Install Open Field separately as the pack runtime. [Open Field and its license](https://github.com/LaP0573/open-field)
