@@ -38,14 +38,14 @@ Nothing in muud cuts to silence: mode changes and the loop's start and end fade 
 The corners show the four values; hold `Shift` to see the shift values. The picture in the middle moves with what you play.
 
 - **Left: the wet channel.** Reverb: every note bursts out as a ring and throws up drops that fall back; the rings live as long as the decay is long, a halo breathes with the reverb's tail, and all of it darkens as the damping does. Delay: a ball bounces along a floor, landing at every repeat, as far apart as the delay is long and lower each time by the feedback, with a ring at every repeat. Slip: grains fly out of the middle as fast as the heads read, or fall inward from the rim when they read backward.
-- **Right: the loop** as a reel: a ring of dots one loop's length round and a hub of three spokes. Listening, a blue sweep goes round in the time of `length` and leaves what it heard as dots. Caught, the reel jolts, flashes white and throws sparks; then the ring turns under a head at the top at the loop's own pace and the hub spins with the tape speed (the other way backward, slowly in stretch, where the ring smears). Overdubbing, the ring throbs red and the head sprays red sparks; let go, it darkens away.
+- **Right: the loop** as a ring of dots, one loop's length round. Listening, a blue sweep goes round in the time of `length` and leaves what it heard as dots. Caught, the ring jolts and flashes and a white head runs round it at the loop's speed (backward the other way), its trail as long as the speed is high; in stretch it creeps with two grains beside it; overdubbing, the ring turns red; let go, it darkens away.
 - **Between them: the route.** Dots falling between the two (in), running into the wet channel (loop>wet) or into the loop (wet>loop).
-- **Under them: the clock**, six steps. Under the full clock the whole picture stutters (it holds still, then jumps), stands on a coarser grid of bigger pixels and tears sideways; the slower the clock, the more.
+- **Under them: the clock**, six steps. Under the full clock the whole picture stutters (it holds still, then jumps) and stands on a coarser grid; the wet channel also gets bigger pixels and tears sideways. The slower the clock, the more.
 - **Bottom: the modes.** Wet mode, loop mode (OVERDUB while laying over) and route; OFF when the effect is switched off.
 
 The page keeps its picture from frame to frame and paints only what moves, so it costs the Field less than a page drawn whole.
 
-![A loop caught: the reel turning under the head](images/loop.png)
+![A loop caught: the head running round the ring](images/loop.png)
 
 ![The page with shift held: clock, loop mod, blend and tone](images/shift.png)
 
