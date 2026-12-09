@@ -15,7 +15,7 @@ bad muud rides **delay**, the stock delay effect. It can sit on the master with 
 
 ![bad muud with Radio and Soup](images/page.png)
 
-The four corners read like muud's, ward's and lozzy's: a heading in the knob's colour over a large thin value, with the modes in one line under the picture. The dark receiver in the middle is bad muud's own.
+The four corners read like muud's, ward's and lozzy's: a heading in the knob's colour over a large thin value, with the modes in one line under the picture. In the middle a grumpy old radio plays along. Every note squashes it and kicks its aerial, which also wobbles with the input level. The speaker grille opens with the wet sound and spits static. Soup blows smoke rings, Relay drops a ball that bounces once per repeat, and Flip throws sparks up and down, wider for a wider pitch pair. Catch a loop and the radio puffs up and flashes red. Overdub keeps it red and scowling. Switch the effect off and it falls asleep.
 
 ## Controls
 
@@ -42,7 +42,7 @@ See the wet modes while the same station plays. [Relay screenshot](images/relay.
 
 - **Mask** · A full-speed loop that breathes against the playing. Move Loop Modify up to increase the depth of the duck.
 - **Burst** · Two overlapping grains repeat a short fragment before skipping ahead. Loop Modify sets how many grains repeat.
-- **Radio** · Hold **Shift** and turn ochre to tune in a station. The glass in the middle shows the signal window and the station dial. Glue adds more picture tearing as it gets hotter, and its name stands at the top of the glass.
+- **Radio** · Hold **Shift** and turn ochre to tune in a station. The needle on the radio's dial jumps to the station, and its name stands under the radio. Glue heats the radio from warm orange to a red-hot glow that shakes on loud notes.
 
 | Station | Sound |
 |---|---|
