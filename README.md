@@ -15,7 +15,7 @@ Effects after boutique guitar pedals: put one on a synth, the drums or the maste
 <tr>
 <td width="160"><a href="lozzy/README.md"><img src="lozzy/picture.png" width="150" alt="lozzy"></a></td>
 <td><a href="lozzy/README.md"><img src="lozzy/images/page.png" width="320" alt="lozzy on the OP-1 Field"></a></td>
-<td><b><a href="lozzy/README.md">lozzy</a></b> · pedal · v1<br>Sound eaten like a low-bitrate codec: a sixteen-band filterbank whose band levels step coarsely and wander, with holes, lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
+<td><b><a href="lozzy/README.md">lozzy</a></b> · pedal · v1<br>Sound eaten like a low-bitrate codec: an MP3-style transform codec that washes and swirls as lines drop out and the top closes in, with lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="muud/README.md"><img src="muud/picture.png" width="150" alt="muud"></a></td>
