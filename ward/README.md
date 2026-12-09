@@ -14,7 +14,7 @@ Made after the Chase Bliss Onward; not affiliated with Chase Bliss Audio.
 
 ward stands in the effect list after the stock effects. On a synth or drum sound, hold `Shift` and press `T3` to open the list, turn to **WARD** and press `T3` again for its page. It takes the delay's place in the sound (it rides the delay, the stock effect closest to it: both keep a buffer of what you played and play it back).
 
-![ward's page with a fragment repeating and a grain frozen](images/page.png)
+![ward's page: a crystal ball with copies of a repeating note circling inside](images/page.png)
 
 ## The knobs
 
@@ -33,13 +33,16 @@ Each repeat starts where the note starts and fades into the next one, so the rep
 
 ## The page
 
-The corners show the four values; hold `Shift` to see the shift values.
+The corners show the four values; hold `Shift` to see the shift values. In the middle is a crystal ball on a small stand, and everything in it follows the sound.
 
-- **Top: the glitch.** The box is the fragment, its peaks drawn inside. The blue bracket under it is the part that repeats, its arrow the way it plays and dots its speed. The red line is the head. Ochre dots count the repeats; a red line under the box shows a new fragment being recorded.
-- **Middle: the freeze.** The ring is the grain, its spokes its peaks, the ochre frost how loud the drone is. The ring turns red from the top while a new grain is recorded; the old grain fades as a dim ring, and with animate the ring sways.
-- **Left: the input.** The level of what you play, the blue mark the sense threshold; it flashes when a note start is heard.
-- **Right: the mix.** The red fader.
-- **Bottom: the modes.** The error type, the fade (or HELD while you grab) and the animate mode; OFF when the effect is switched off.
+- **A note starts.** Dots fly into the glass and the note is caught in the middle: the core glows red while the glitch records its fragment, the rim turns red from the top as far as the recording has come, and sparkles twinkle round the ball.
+- **The glitch.** Each repeat adds a copy of the note round the middle, like a kaleidoscope: one copy for each repeat (the last eight), in the knobs' four colours, every other one mirrored. A copy is shaped from the fragment's own peaks and is as long as Size and the part that repeats: a timing error makes it shorter and bent, a backwards repeat turns its shape round, half speed makes it longer and double speed shorter. The copies fade with the repeats, the older the fainter, and the ring turns one place with every repeat as it plays.
+- **Errors.** A timing or vector error cracks the glass for a moment; a weaker repeat (condition) makes it flicker.
+- **The freeze.** The ball frosts over with the drone's level, as far as Blend lets the drone sound: frost creeps up the rim, snowflakes grow, the glass turns icy and hums, glowing and dimming as the grain plays round, the rim whitens and a halo lights over the ball. As the frost takes over from the repeats, the copies slow down and stand still in the ice.
+- **The stand.** Its five lamps show the level of what you play, the one in a blue ring the Sense threshold; they flash white when a note start is heard.
+- **Bottom: the modes.** The error type, the fade (or HELD while you grab) and the animate mode; OFF when the effect is switched off. With animate the copies sway.
+
+![Blend turned toward the freeze: the ball frosted over, the copies still in the ice](images/freeze.png)
 
 ![The page with shift held: sense, octave, texture and blend](images/shift.png)
 
