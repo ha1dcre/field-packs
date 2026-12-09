@@ -31,7 +31,7 @@ sparx stands in the effect list between punch and spring. On a synth or drum sou
 
 **The moves.** The envelope follower rises in a few milliseconds and falls in about a tenth of a second: with mod above 50, the filter opens and the fold deepens as you play harder. The LFO is a sine; spin sets how far its right side runs ahead of the left (half a turn at 100, so one side opens as the other closes). In both, the envelope and the LFO add up.
 
-Nothing in sparx cuts to silence: the drive glides sample by sample, the cutoff, the fold and the output level glide from block to block, a new shape or filter comes in under a dip of about 3 ms, and the output passes a soft limiter that reaches -3 dB. With mix at 100 you hear the effect alone.
+Nothing in sparx cuts to silence or clicks: the drive, the fold, the cutoff, the resonance and the output level glide sample by sample, so turning a knob while you play makes no crackle, a new shape or filter comes in under a dip of about 3 ms, and the output passes a soft limiter that reaches -3 dB. With mix at 100 you hear the effect alone.
 
 ## The page
 
