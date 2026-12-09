@@ -14,7 +14,7 @@ Made after the Chase Bliss × Goodhertz Lossy; not affiliated with Chase Bliss A
 
 lozzy stands in the effect list after the stock effects. On a synth or drum sound, hold `Shift` and press `T3` to open the list, turn to **LOZZY** and press `T3` again for its page. It works on the master too (the mixer's effect list). It takes the delay's place in the sound. A sound saved with lozzy plays dry on a Field without the pack. Sounds saved with lozzy while it stood on phone (before this version) come back with phone switched off; pick lozzy on them again.
 
-![lozzy's page while playing: six bands, the packets passing above them](images/page.png)
+![lozzy's page while playing: an MP3 player dancing, its spectrum on the screen, earbuds on their cables](images/page.png)
 
 ## The knobs
 
@@ -33,15 +33,16 @@ A lost packet never cuts to silence: a dropped frame comes in faint (the lowest 
 
 The corners show the four values. Hold `Shift` to see Speed, Global, Jitter and Gate. The held page updates the animation every frame and refreshes the corners as their values change.
 
-- **Top: the packets.** One square per frame passing to the left: grey arrived, red lost, ochre repeated. A bracket over the bands while frozen.
-- **Middle: the bands.** Six columns, low to high, group the sixteen audio bands. Each is built of cells: the fewer bits a band has, the fewer and coarser its cells. The thin line is the band's true level. A band that falls silent flashes red; on a lost packet the bands jolt and darken. Frozen they turn pale blue, in inverse red, while repeating ochre.
-- **Left: the bit rate.** The blue column, the ochre mark the budget the loss knob sets.
-- **Right: the mix.** The red fader, with the limiter's reduction beside it.
+In the middle a chunky MP3 player dances to what you play: it bobs softly on the beat of your notes with a gentle squash, sways, and its earbuds swing on their cables and pulse with the level, sound rings going out of them. It comes to rest while frozen and when the effect is switched off.
+
+- **The screen.** A little face that squints as loss rises. Under it ten spectrum bars from the sixteen bands, low to high: each as tall as its bands are loud, in steps as coarse as their bits are few. A band that falls silent leaves a hole in the row (in bands mode they drop out); the bars above the cut, the filter's or the narrower top a high loss keeps, are gone. The bars move on at the pace of speed, shaken by jitter. At the bottom the bit rate (from loss) and the track's time.
+- **Packets.** A dropped packet blinks the screen dark. A repeated one makes the player skip like an old anti-skip buffer: it leans back, SKIP flashes and the time jumps back.
+- **Freeze.** The HOLD switch on the player's right side slides over (orange), a lock shows on the screen and the screen stands still.
 - **Bottom: the modes.** Kind, packets mode and hold (FROZEN while frozen); OFF when the effect is switched off.
 
 ![The page with shift held: speed, global, jitter and gate](images/shift.png)
 
-![Frozen: the held colour](images/frozen.png)
+![Frozen: HOLD slid over, a lock on the screen](images/frozen.png)
 
 ## Status
 
