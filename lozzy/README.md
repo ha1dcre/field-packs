@@ -1,6 +1,6 @@
 # lozzy
 
-An effect that eats the sound the way a low-bitrate codec does. lozzy codes the mid signal through a sixteen-band filterbank. At higher loss, only the strongest parts of each frame survive. Coarse quantisation produces metallic holes and short, shifting chirps. Packets can drop, repeat or lose bands. A freeze holds the current colour as it is. lozzy runs on the OP-1 Field with Open Field and OS 1.7.3, in stereo.
+An effect that eats the sound the way a low-bitrate codec does. lozzy codes the mid signal through a sixteen-band filterbank. At higher loss, only the strongest parts of each frame survive, and each band's level is coded in coarse steps, from about 2 dB at low loss to 6 dB at full loss, held for the frame and eased from one to the next. The bands sway and wander, quiet ones leave metallic holes, and nothing is crushed: the waveform itself is never rounded. Packets can drop, repeat or lose bands. A freeze holds the current colour as it is. lozzy runs on the OP-1 Field with Open Field and OS 1.7.3, in stereo.
 
 Made after the Chase Bliss × Goodhertz Lossy; not affiliated with Chase Bliss Audio or Goodhertz.
 
@@ -20,7 +20,7 @@ lozzy stands in the effect list after the stock effects. On a synth or drum soun
 
 | Knob | Alone | With shift | Clicked | Pressed and held |
 |---|---|---|---|---|
-| Blue | **Loss**: how small the bit budget is; at 0 nothing is lost, at 100 only a few bands survive, coarse | **Speed**: the codec's frame, from 46 ms (slow, smeary) to 1.5 ms (fast, buzzy) | - | **Freeze**: holds the colour as it is (how, the red click chooses) |
+| Blue | **Loss**: how small the bit budget is; at 0 nothing is lost, at 100 only a few bands survive and their levels jump in 6 dB steps | **Speed**: the codec's frame, from 46 ms (slow, smeary) to 1.5 ms (fast, buzzy) | - | **Freeze**: holds the colour as it is (how, the red click chooses) |
 | Ochre | **Filter**: the codec's bandwidth, from 500 Hz to fully open at 100 | **Global**: the level into the codec, -12 dB to +12 dB, into a limiter | **Kind**: standard, inverse (only what the codec throws away) or phase (bands turn over) | - |
 | Grey | **Packets**: how often a frame's packet is lost, up to 60% of the frames | **Jitter**: frames of shaken lengths, losses in bursts, phase turns | **Packets** mode: drop (the frame comes in faint), repeat (the last good frame again, in place of the lost one) or bands (bands drop out on their own) | - |
 | Red | **Mix**: the sound as it came at 0, the codec alone at 100 | **Gate**: bands under a level fall silent; off at 0 | **Hold**: moment (frozen while held), latch (a press freezes, the next lets go) or follow (as latch, the held colour slowly follows your playing) | - |
@@ -45,9 +45,7 @@ The corners show the four values. Hold `Shift` to see Speed, Global, Jitter and 
 
 ## Status
 
-v1, not yet tried on a unit
-
-Checked in the Open Field emulator and with host tests of the sound engine.
+v1. Checked in the Open Field emulator and with host tests of the sound engine.
 
 ## Credits
 
