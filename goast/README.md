@@ -12,7 +12,7 @@ made after the Kinotone Ghosts; not affiliated with Kinotone
 
 Hold `Shift` and press `T3` on a synth or drum sound to open the effect list. Choose **GOAST**, then press `T3` for its page. goast also works in the mixer's master effect list. A sound saved with goast plays dry on a Field without the pack.
 
-![The strings model and the name of the chord](images/page.png)
+![The ghost choir in strings hats under the chord's sign](images/page.png)
 
 ## The knobs
 
@@ -27,15 +27,17 @@ Shift-click steps backward through a choice. The four Shift values and three cli
 
 ## The page
 
-The four corners show the knob values. Hold Shift to see Root, Voicing, Excite and Detune. In the middle, each voice has its own length and movement. Strings sway over the bridge, the tubes show moving air and the bars bend at their centres. The ochre line follows the input. The name of the chord and the current modes sit below the voices. Held voices turn cyan.
+The four corners show the knob values. Hold Shift to see Root, Voicing, Excite and Detune. In the middle, a choir of six little ghosts sings the six voices, the lowest notes the biggest ghosts. Each ghost floats up and opens its mouth as far as its voice rings: it stretches as it shoots up and squashes as it settles. A loud voice shuts its ghost's eyes happily and, with Excite up, makes it blush. The model sets the hats: blue top hats for strings, ochre pipes that puff rings for tubes and red mortarboards for bars. A hard hit can toss a hat in the air. Tone turns the ghosts from warm to cool white, Mix makes them more solid and Detune lets them sway out of line. Their shadows glow ochre with the input. The chord's name hangs above them on a sign that swings when the chord changes.
+
+While the voices are held, all six sing a long "ooo" with their eyes shut, glowing cyan and swaying together. With Step or Fifth, each press makes them hop one after another, higher for Fifth. The current modes sit at the bottom. Switched off, the ghosts sleep.
 
 ![The Shift controls](images/shift.png)
 
-![Six tubes ringing](images/tubes.png)
+![Tubes: ochre pipes puffing rings](images/tubes.png)
 
-![Six bars ringing](images/bars.png)
+![Bars: red mortarboards](images/bars.png)
 
-![The blue knob held down](images/held.png)
+![The blue knob held down: the choir sings](images/held.png)
 
 ## Status
 
