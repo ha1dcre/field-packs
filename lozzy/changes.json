@@ -4,8 +4,9 @@
    "version": 1,
    "date": "2026-12-08",
    "items": [
-    "First version: an effect after the Chase Bliss x Goodhertz Lossy, riding the phone slot.",
-    "Sixteen half-rate bands: quiet ones fall away, the rest move in coarse level steps that sway per frame (no bitcrush), and a sharper bandwidth cut.",
+    "First version: an effect after the Chase Bliss x Goodhertz Lossy, riding the delay slot.",
+    "Sixteen bands coded like a low bitrate: holes, levels and colour that sway per frame, a top that narrows and flickers, swirling stereo; never bitcrushed.",
+    "Sounds saved with lozzy while it stood on phone play phone switched off; pick lozzy on them again.",
     "Blue loss, ochre filter, grey packets, red mix; with shift speed, global, jitter, gate.",
     "Click ochre for the kind, grey for what a lost packet does, red for how the freeze holds.",
     "A lost packet never drops out: repeat crossfades the last frame in at the playing's level, bands keep one.",
