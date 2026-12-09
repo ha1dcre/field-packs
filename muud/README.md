@@ -14,7 +14,7 @@ Made after the Chase Bliss MOOD MKII; not affiliated with Chase Bliss Audio.
 
 muud stands in the effect list after the stock effects. On a synth or drum sound, hold `Shift` and press `T3` to open the list, turn to **MUUD** and press `T3` again for its page. It works on the master too (the mixer's effect list). It takes the spring's place in the sound: of the stock effects, the spring reverb is closest to a pedal whose wet channel is a reverb first. A sound saved with muud plays dry on a Field without the pack.
 
-![muud's page while playing: the reverb's rings and drops, the looper listening](images/page.png)
+![muud's page while playing: the radio sings with the reverb's rings, the record player listens](images/page.png)
 
 ## The knobs
 
@@ -35,21 +35,21 @@ Nothing in muud cuts to silence: mode changes and the loop's start and end fade 
 
 ## The page
 
-The corners show the four values; hold `Shift` to see the shift values. The picture in the middle moves with what you play.
+The corners show the four values; hold `Shift` to see the shift values. In the middle two friends play what you play.
 
-- **Left: the wet channel.** Reverb: every note bursts out as a ring and throws up drops that fall back; the rings live as long as the decay is long, a halo breathes with the reverb's tail, and all of it darkens as the damping does. Delay: a ball bounces along a floor, landing at every repeat, as far apart as the delay is long and lower each time by the feedback, with a ring at every repeat. Slip: grains fly out of the middle as fast as the heads read, or fall inward from the rim when they read backward.
-- **Right: the loop** as a ring of dots, one loop's length round. Listening, a blue sweep goes round in the time of `length` and leaves what it heard as dots. Caught, the ring jolts and flashes and a white head runs round it at the loop's speed (backward the other way), its trail as long as the speed is high; in stretch it creeps with two grains beside it; overdubbing, the ring turns red; let go, it darkens away.
-- **Between them: the route.** Dots falling between the two (in), running into the wet channel (loop>wet) or into the loop (wet>loop).
-- **Under them: the clock**, six steps. Under the full clock the whole picture stutters (it holds still, then jumps) and stands on a coarser grid; the wet channel also gets bigger pixels and tears sideways. The slower the clock, the more.
+- **Left: the radio, the wet channel.** A cheerful radio with a face and an antenna. Its speaker pumps with the wet sound and its mouth sings with it; every note you play makes it squash and spring back. Reverb: rings grow out of the radio and fade as long as the decay is long, darker the more it is damped. Delay: a note hops up from its head and lands at every repeat, each hop lower by the feedback. Slip: sparkles fly out of it as fast as the heads read, or fall back into it when they read backward. `modify` lowers its eyelids, `tone` pulls out its antenna and lights its tip. Switched off, it sleeps.
+- **Right: the record player, the looper.** While it listens, the record stands and the lamp glows blue with your playing. Catch a loop and the arm swings over and the needle drops: the record spins at the loop's speed (backward the other way, in stretch slower and wobbling), and a white head goes round the record from the loop's start (the mark at the top) to where it plays. Overdubbing, the label, the head and the lamp turn red. Let the loop go and the arm lifts and the record runs down to a stop.
+- **Between them: the route**, a small arrow that stands still: both ways out (in), to the radio (loop>wet) or to the record player (wet>loop).
+- **Under them: the clock**, six steps. Under the full clock the whole picture stutters (it holds still, then jumps) and stands on a coarser grid; the radio's side also gets bigger pixels and tears sideways. The slower the clock, the more.
 - **Bottom: the modes.** Wet mode, loop mode (OVERDUB while laying over) and route; OFF when the effect is switched off.
 
-The page keeps its picture from frame to frame and paints only what moves, so it costs the Field less than a page drawn whole.
+The page keeps its picture from frame to frame and paints only the parts that changed, so it costs the Field less than a page drawn whole.
 
-![A loop caught: the head running round the ring](images/loop.png)
+![A loop caught: the needle down, the record turning](images/loop.png)
 
 ![The page with shift held: clock, loop mod, blend and tone](images/shift.png)
 
-![Delay: the ball bouncing at every repeat](images/delay.png)
+![Delay: a note hopping on the radio at every repeat](images/delay.png)
 
 ![Delay at a slower clock: the picture stutters on a coarser grid](images/clock.png)
 
