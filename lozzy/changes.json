@@ -5,12 +5,12 @@
    "date": "2026-12-08",
    "items": [
     "First version: an effect after the Chase Bliss x Goodhertz Lossy, riding the delay slot.",
-    "Sixteen bands coded like a low bitrate: holes, levels and colour that sway per frame, a top that narrows and flickers, swirling stereo; never bitcrushed.",
+    "An MP3-style transform codec on the mid: masking threshold, lines zeroed under it, coarse quantising, top 16 to 4 kHz; washy, never bitcrushed. 34.8 ms late.",
     "Sounds saved with lozzy while it stood on phone play phone switched off; pick lozzy on them again.",
     "Blue loss, ochre filter, grey packets, red mix; with shift speed, global, jitter, gate.",
     "Click ochre for the kind, grey for what a lost packet does, red for how the freeze holds.",
-    "A lost packet never drops out: repeat crossfades the last frame in at the playing's level, bands keep one.",
-    "Hold the blue knob down to freeze the colour as it is; moment, latch or follow.",
+    "A lost packet never drops out: drop comes in faint, repeat plays the lines of two hops before (up to 23 ms), bands keep the loudest.",
+    "Hold the blue knob down to freeze the sound going into the codec; moment, latch or follow.",
     "Its page is an MP3 player dancing to the playing: a face that squints with loss, a spectrum of the bands that goes blocky, gets holes and is cut by the filter, the bit rate and time; a dropped packet blinks the screen, a repeat skips, the freeze slides its HOLD switch."
    ]
   }
