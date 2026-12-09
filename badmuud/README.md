@@ -1,6 +1,6 @@
 # bad muud
 
-A dark spatial effect and an always-listening micro-looper for Open Field on the OP-1 Field (OS 1.7.3). Soup, Relay and Flip shape the wet channel. Mask, Radio and Burst rearrange the loop. Glue drives the two channels together, and Clock slows them both in steps.
+A dark, grumpy spatial effect and an always-listening micro-looper for Open Field on the OP-1 Field (OS 1.7.3). Soup, Relay and Flip shape the wet channel. Mask, Radio and Burst rearrange the loop. Glue drives the two channels together, and Clock slows them both in steps. Everything sounds a little broken, like worn tape and a cheap radio. Glue and Modify set how broken.
 
 made after the Chase Bliss Bad Mood; not affiliated with Chase Bliss Audio
 
@@ -22,31 +22,35 @@ The four corners read like muud's, ward's and lozzy's: a heading in the knob's c
 | Knob | Turn | Shift + turn | Click | Shift + click |
 |---|---|---|---|---|
 | Blue | **Time** · Soup decay, 15 ms to 1 s of Relay, or 25 to 330 ms Flip grains | **Clock** · ¼, ⅓, ½, ⅔, ¾ or full speed | Catch or release | |
-| Ochre | **Modify** · Soup damping and crush, Relay feedback, or Flip pitch pair | **Loop Modify** · Mask depth, Radio station, or Burst repeats | Next wet mode | Previous wet mode |
+| Ochre | **Modify** · Soup damping and crush, Relay feedback, or Flip pitch pair, and the depth of the wow | **Loop Modify** · Mask depth, Radio station, or Burst repeats | Next wet mode | Previous wet mode |
 | Grey | **Length** · 100 ms to 3 s at full Clock | **Blend** · wet channel to loop, both up at the middle | Next loop mode | Previous loop mode |
 | Red | **Mix** · dry to effect | **Tone** · dark to open | Next route | Glue Off → Warm → Hot → Ruin |
 
-Press blue to catch what just played. A short press releases a playing loop with a fade. Hold blue on a playing loop to overdub. The red-knob route selects **IN** for parallel processing, **LOOP>WET** to send the loop into the spatial channel, or **WET>LOOP** to record the spatial channel into the loop. Clock also changes the effective delay and loop lengths. A little live signal remains in the wet mix to carry notes while the delay fills or a mode changes.
+Press blue to catch what just played. A short press releases a playing loop with a fade. Hold blue on a playing loop to overdub. The red-knob route selects **IN** for parallel processing, **LOOP>WET** to send the loop into the spatial channel, or **WET>LOOP** to record the spatial channel into the loop. Clock also changes the effective delay and loop lengths. The lower the Clock, the more its rate wanders, so slow settings sound worn and unsteady. A little live signal remains in the wet mix to carry notes while the delay fills or a mode changes.
+
+**Glue** is a saturator at the end of both channels. It squashes the upper half of the wave harder than the lower half, which adds grit. Off and Warm keep the damage mild. At Hot and Ruin the saturator's bias starves now and then, so quiet tails sputter as they fade. Ruin crackles when you hit it hard. Each Glue step also deepens the wow, darkens the tails and makes the radio less steady.
 
 ![Shift controls and the Radio station dial](images/shift.png)
 
 ## Wet channel
 
-- **Soup** · A dark half-rate reverb with a coarse input hold. Turn up Modify for more damping and a rougher texture. The tail ducks gently with incoming notes.
-- **Relay** · A tape-gliding delay with dark feedback and long repeats that lose detail on each pass.
-- **Flip** · Two windowed pitch heads with a different voice on each side. Modify selects pairs of forward and backward intervals.
+- **Soup** · A dark half-rate reverb with a coarse input hold, fed through a short wobbling tape pre-delay. Turn up Modify for more damping and a rougher texture. The tail ducks gently with incoming notes. Loud playing makes the pitch sag a little.
+- **Relay** · A tape-gliding delay with dark feedback and long repeats that lose detail on each pass. The tape head wows and flutters, and the pitch sags under loud notes, so later repeats wander further.
+- **Flip** · Two windowed pitch heads with a different voice on each side. Modify selects pairs of forward and backward intervals. Each grain lands slightly off pitch.
 
 See the wet modes while the same station plays. [Relay screenshot](images/relay.png) · [Flip screenshot](images/flip.png)
 
 ## Looper and Radio
 
-- **Mask** · A full-speed loop that breathes against the playing. Move Loop Modify up to increase the depth of the duck.
-- **Burst** · Two overlapping grains repeat a short fragment before skipping ahead. Loop Modify sets how many grains repeat.
+- **Mask** · A full-speed loop gated hard by the playing. Move Loop Modify up to drop the loop further (down to about −18 dB at Ruin, never silent) while you play.
+- **Burst** · Two overlapping grains repeat a short fragment before skipping ahead. Loop Modify sets about how many grains repeat. Each burst holds a little more or less and skips a ragged distance, and with Glue some skips go backward.
 - **Radio** · Hold **Shift** and turn ochre to tune in a station. The needle on the radio's dial jumps to the station, and its name stands under the radio. Glue heats the radio from warm orange to a red-hot glow that shakes on loud notes.
+
+Every station sounds like an AM radio: a narrow band, a mains hum and static that follow the loop's level. Changing station swings the loop off tune before it settles. Static bursts in now and then. Sometimes the station fades under its static for a moment and comes back. It never fades to silence. Glue makes all of this happen more often.
 
 | Station | Sound |
 |---|---|
-| Tape | A dark tape head with a slow wow and trace of hiss |
+| Tape | A dark tape head that warbles and now and then drags slower for a moment |
 | Ambient | Overlapping grains scan the loop at quarter speed |
 | Orchestral | A lower register with slow swells |
 | Shoegaze | A reverse wash pushed into fuzz |
