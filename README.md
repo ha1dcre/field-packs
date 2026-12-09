@@ -2,6 +2,45 @@
 
 Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field (OS 1.7.3), by ha1dcre. Each pack has its own folder with the built `.pack` file, its picture and its manual.
 
+## Pedals
+
+Effects after boutique guitar pedals: put one on a synth, the drums or the master like a stock effect. Each has its own animated page, four knobs, a second set under shift and modes on the knob clicks.
+
+<table>
+<tr>
+<td width="160"><a href="ward/README.md"><img src="ward/picture.png" width="150" alt="ward"></a></td>
+<td><a href="ward/README.md"><img src="ward/images/page.png" width="320" alt="ward on the OP-1 Field"></a></td>
+<td><b><a href="ward/README.md">ward</a></b> · pedal · v1<br>Glitch and freeze that follow your playing: repeats of each note's start and a held drone under it, after the Chase Bliss Onward.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/ward/ward.pack">Download</a></td>
+</tr>
+<tr>
+<td width="160"><a href="lozzy/README.md"><img src="lozzy/picture.png" width="150" alt="lozzy"></a></td>
+<td><a href="lozzy/README.md"><img src="lozzy/images/page.png" width="320" alt="lozzy on the OP-1 Field"></a></td>
+<td><b><a href="lozzy/README.md">lozzy</a></b> · pedal · v1<br>Sound eaten like a low-bitrate codec: a sixteen-band filterbank whose band levels step coarsely and wander, with holes, lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
+</tr>
+<tr>
+<td width="160"><a href="muud/README.md"><img src="muud/picture.png" width="150" alt="muud"></a></td>
+<td><a href="muud/README.md"><img src="muud/images/page.png" width="320" alt="muud on the OP-1 Field"></a></td>
+<td><b><a href="muud/README.md">muud</a></b> · pedal · v1<br>A wet channel (reverb, delay or slip) beside an always-listening micro-looper that plays back what it just heard at tape speeds or stretched, with a clock for both, after the Chase Bliss MOOD MKII.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/muud/muud.pack">Download</a></td>
+</tr>
+<tr>
+<td width="160"><a href="badmuud/README.md"><img src="badmuud/picture.png" width="150" alt="bad muud"></a></td>
+<td><a href="badmuud/README.md"><img src="badmuud/images/page.png" width="320" alt="bad muud on the OP-1 Field"></a></td>
+<td><b><a href="badmuud/README.md">bad muud</a></b> · pedal · v1<br>Dark reverb, persistent echoes and split-pitch grains beside a five-station Radio looper, with Glue saturation on both channels, after the Chase Bliss Bad Mood.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/badmuud/badmuud.pack">Download</a></td>
+</tr>
+<tr>
+<td width="160"><a href="goast/README.md"><img src="goast/picture.png" width="150" alt="goast"></a></td>
+<td><a href="goast/README.md"><img src="goast/images/page.png" width="320" alt="goast on the OP-1 Field"></a></td>
+<td><b><a href="goast/README.md">goast</a></b> · pedal · v1<br>Six strings, tubes or bars ring together on a chord, excited by what you play, after the Kinotone Ghosts.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/goast/goast.pack">Download</a></td>
+</tr>
+<tr>
+<td width="160"><a href="sparx/README.md"><img src="sparx/picture.png" width="150" alt="sparx"></a></td>
+<td><a href="sparx/README.md"><img src="sparx/images/page.png" width="320" alt="sparx on the OP-1 Field"></a></td>
+<td><b><a href="sparx/README.md">sparx</a></b> · pedal · v1<br>A stereo drive that folds: soft clip into a wavefolder into a resonant filter (low, band, high, notch), moved by an envelope follower and an LFO, with a spark on the blue knob, after the Kinotone Sparks.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/sparx/sparx.pack">Download</a></td>
+</tr>
+</table>
+
+## Sequencing, tape and tools
+
 <table>
 <tr>
 <td width="160"><a href="xyz/README.md"><img src="xyz/picture.png" width="150" alt="XYZ"></a></td>
@@ -17,31 +56,6 @@ Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field 
 <td width="160"><a href="run4-field/README.md"><img src="run4-field/picture.png" width="150" alt="RUN4 FIELD"></a></td>
 <td><a href="run4-field/README.md"><img src="run4-field/images/tape.png" width="320" alt="RUN4 FIELD on the OP-1 Field"></a></td>
 <td><b><a href="run4-field/README.md">RUN4 FIELD</a></b> · tools · v4<br>Turns the OP-1 Field into a USB-MIDI controller for RUN4 on iPhone or iPad: pages, parameters, transport and keyboard.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/run4-field/RUN4-FIELD.pack">Download</a></td>
-</tr>
-<tr>
-<td width="160"><a href="ward/README.md"><img src="ward/picture.png" width="150" alt="ward"></a></td>
-<td><a href="ward/README.md"><img src="ward/images/page.png" width="320" alt="ward on the OP-1 Field"></a></td>
-<td><b><a href="ward/README.md">ward</a></b> · effects · v1<br>Glitch and freeze that follow your playing: repeats of each note's start and a held drone under it, after the Chase Bliss Onward.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/ward/ward.pack">Download</a></td>
-</tr>
-<tr>
-<td width="160"><a href="lozzy/README.md"><img src="lozzy/picture.png" width="150" alt="lozzy"></a></td>
-<td><a href="lozzy/README.md"><img src="lozzy/images/page.png" width="320" alt="lozzy on the OP-1 Field"></a></td>
-<td><b><a href="lozzy/README.md">lozzy</a></b> · effects · v1<br>Sound eaten like a low-bitrate codec: a sixteen-band filterbank whose band levels step coarsely and wander, with holes, lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
-</tr>
-<tr>
-<td width="160"><a href="muud/README.md"><img src="muud/picture.png" width="150" alt="muud"></a></td>
-<td><a href="muud/README.md"><img src="muud/images/page.png" width="320" alt="muud on the OP-1 Field"></a></td>
-<td><b><a href="muud/README.md">muud</a></b> · effects · v1<br>A wet channel (reverb, delay or slip) beside an always-listening micro-looper that plays back what it just heard at tape speeds or stretched, with a clock for both, after the Chase Bliss MOOD MKII.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/muud/muud.pack">Download</a></td>
-</tr>
-<tr>
-<td width="160"><a href="goast/README.md"><img src="goast/picture.png" width="150" alt="goast"></a></td>
-<td><a href="goast/README.md"><img src="goast/images/page.png" width="320" alt="goast on the OP-1 Field"></a></td>
-<td><b><a href="goast/README.md">goast</a></b> · effects · v1<br>Six strings, tubes or bars ring together on a chord, excited by what you play, after the Kinotone Ghosts.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/goast/goast.pack">Download</a></td>
-</tr>
-<tr>
-<td width="160"><a href="sparx/README.md"><img src="sparx/picture.png" width="150" alt="sparx"></a></td>
-<td><a href="sparx/README.md"><img src="sparx/images/page.png" width="320" alt="sparx on the OP-1 Field"></a></td>
-<td><b><a href="sparx/README.md">sparx</a></b> · effects · v1<br>A stereo drive that folds: soft clip into a wavefolder into a resonant filter (low, band, high, notch), moved by an envelope follower and an LFO, with a spark on the blue knob, after the Kinotone Sparks.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/sparx/sparx.pack">Download</a></td>
 </tr>
 </table>
 
@@ -61,6 +75,6 @@ Every pack folder holds:
 - `picture.png`: the pack's picture, 300×240, in the same line style as the others. It is also the catalog picture.
 - `README.md`: the manual, with emulator screenshots in `images/`.
 
-Every pack also gets a row in the table above: its picture, one screenshot from `images/`, name, category, version, one line on what it does, and a Download link. `python3 tools/check_library.py` checks all of this before a push.
+Every pack also gets a row in one of the tables above (pedals or tools): its picture, one screenshot from `images/`, name, category, version, one line on what it does, and a Download link. `python3 tools/check_library.py` checks all of this before a push.
 
 The packs' source code is private. Open Field is a separate project with its own license.
