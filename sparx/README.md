@@ -12,9 +12,9 @@ Made after the Kinotone Sparks; not affiliated with Kinotone. Its synth voice is
 
 ## Choose it
 
-sparx stands in the effect list between punch and spring. On a synth or drum sound, hold `Shift` and press `T3` to open the list, turn to **SPARX** and press `T3` again for its page. It works on the master too (the mixer's effect list). It takes the nitro's place in the sound: of the stock effects, nitro, the Field's own resonant filter, is closest to a pedal whose drive and folder feed a moving filter. A sound saved with sparx plays dry on a Field without the pack.
+sparx stands in the effect list between punch and spring. On a synth or drum sound, hold `Shift` and press `T3` to open the list, turn to **SPARX** and press `T3` again for its page. It works on the master too (the mixer's effect list). It takes the delay's place in the sound: a sound saved with sparx keeps delay's name and four knobs, switched off, and plays dry on a Field without the pack.
 
-![sparx's page while playing: the wave folding, sparks flying off it, the filter's curve under it](images/page.png)
+![sparx's page while playing: the plug grinning on its cable, the folded wave as a snake beside it, the filter as a sieve](images/page.png)
 
 ## The knobs
 
@@ -35,19 +35,20 @@ Nothing in sparx cuts to silence: the drive glides sample by sample, the cutoff,
 
 ## The page
 
-The corners show the four values; hold `Shift` to see the shift values.
+The corners show the four values; hold `Shift` to see the shift values. In the middle, a plug with a face sits on its cable, and everything in the scene follows what you play and the values you hear.
 
-- **The wave**: a wave and a half of a sine, as loud as your playing, through sparx's own shaper at the fold and shape you hear (drawn with a gentler drive, so the folds stay in sight). It flattens as the drive rises and folds over itself as the fold rises.
-- **Sparks** fly off the wave's crests as you play, more the more it folds. Holding the blue knob throws a shower and an arc jumps from the wave down to the cutoff.
-- **The filter's curve** under the wave, standing at the cutoff you hear: it moves with the envelope and the LFO. With spin, a second, red curve shows the right side.
-- **The moves**, at the bottom: the LFO's left (blue) and right (red) on a line, and the envelope as an ochre bar.
+- **The plug** squashes on every note, as hard as the playing rises, and springs back. Its grin widens and its mouth opens with the drive and your playing; driven hard it trembles, its cheeks glow and the body warms up. With nothing coming in it blinks now and then; switched off, it sleeps.
+- **The snake** beside it is the wave: a wave and a half of a sine, as loud as your playing, through sparx's own shaper at the fold and shape you hear. It flattens as the drive rises, folds over itself as the fold rises, and squeezes shorter like a rubber snake the deeper the fold. It crawls as fast as you play.
+- **The sieve** is the filter the snake passes through: its slats open where the filter lets the sound through, at the cutoff you hear (moving with the envelope and the LFO), so low-pass opens below, high-pass above, band-pass around the cutoff and notch everywhere but there. Slats glow red-hot where the resonance rings. A white mark shows the cutoff; with spin, a red mark shows the right side's.
+- **The LFO** rocks the plug and tilts the snake (with source lfo or both).
+- **The spark**: holding the blue knob makes its hair stand on end, an arc jumps between its pins, bolts fly off its head and sparks fly off the snake's crests.
 - **The modes** under the picture: shape, filter and source (SPARK while the blue knob is held); OFF when the effect is switched off.
 
 The page keeps its picture from frame to frame and paints only what moves, so it costs the Field less than a page drawn whole.
 
-![Folded hard through the band-pass, moved by the envelope and the LFO](images/fold.png)
+![Folded hard through the band-pass: the snake squeezed short, the sieve open around the cutoff](images/fold.png)
 
-![The spark held: an arc from the wave to the opened filter](images/spark.png)
+![The spark held: hair on end, bolts flying, the filter opened](images/spark.png)
 
 ![The page with shift held: reso, mod, rate and spin](images/shift.png)
 
