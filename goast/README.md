@@ -1,6 +1,6 @@
 # goast
 
-goast is a six-voice chordal resonator for the OP-1 Field. Play a note, beat or recorded sound into it and six tuned strings, tubes or bars ring along. The voices alternate across the stereo field and share a little of their sound with the other side.
+goast is a six-voice chordal resonator for the OP-1 Field. Play a note, beat or recorded sound into it and six tuned strings, tubes or bars ring along. Every hit and note sets the whole chord ringing, even when the notes you play are not in it, and quiet playing is lifted so that it still rings. You hear the ring of the voices, not a copy of your sound, so at mix 50 the chord sits clearly next to the dry sound. A ceiling that follows your playing keeps the ring from jumping out on a matching note and keeps the sum in range. The voices alternate across the stereo field and share a little of their sound with the other side.
 
 made after the Kinotone Ghosts; not affiliated with Kinotone
 
@@ -18,9 +18,9 @@ Hold `Shift` and press `T3` on a synth or drum sound to open the effect list. Ch
 
 | Knob | Alone | With Shift | Click |
 |---|---|---|---|
-| Blue | **Decay** adjusts how long the voices ring, from about 0.15 to 12 seconds | **Root** selects C through B | **Hold** sustains the voices while pressed. **Step** advances the chord. **Fifth** moves the root up a fifth. |
+| Blue | **Decay** adjusts how long the voices ring, from about 0.3 to 16 seconds | **Root** selects C through B | **Hold** sustains the voices while pressed. **Step** advances the chord. **Fifth** moves the root up a fifth. |
 | Ochre | **Tone** adjusts the brightness or the bars' upper partial | **Voicing** selects close, open, wide, deep or high | **Model** selects strings, tubes or bars |
-| Grey | **Chord** selects one of the twelve chords in the current set | **Excite** colours the input to the voices and adds breath to the tubes | **Set** selects Classic, Open or Dark |
+| Grey | **Chord** selects one of the twelve chords in the current set | **Excite** colours the input, drives it harder into the voices and adds more of the noise that rings them | **Set** selects Classic, Open or Dark |
 | Red | **Mix** ranges from dry at 0 to wet at 100. Both are at full level at 50. | **Detune** spreads the voices by up to about 30 cents | Chooses what the blue knob press does. |
 
 Shift-click steps backward through a choice. The four Shift values and three clicked choices are saved with the sound or master. Chord and root offsets from blue-knob presses last for the current session on that sound.
