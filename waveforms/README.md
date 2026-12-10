@@ -22,16 +22,32 @@ Use the usual `Scissors`, `Lift`, and `Drop` keys. Cuts update the seams immedia
 
 ![Live red waveform during an overdub](images/live-recording.png)
 
-## Taller edit lane
+## Views
 
-On the main Tape screen, click the leftmost dark-blue encoder to switch the selected lane between **Normal** (17 pixels) and **Tall** (29 pixels). The height follows the selected track. Other tracks remain visible as narrow strips. The setting is saved between restarts and is also available under **Settings → Packs → Waveforms → Edit height**.
+On the main Tape screen, hold `Shift` and click the ochre encoder (the second one) to step to the next view. A short label in the top-right corner names the view.
 
-![The selected Tape lane in Tall mode with colored clips and cut markers](images/tall-edit-lane.png)
+- **Normal**: the selected lane is 17 pixels tall. Other tracks stay narrow strips.
+- **Tall**: the selected lane is 29 pixels tall. Other tracks shrink to thin strips.
+- **All Small**: Tape's own layout, with a waveform in every track's lane.
+- **Focus**: every track shows its waveform, and the selected lane is 17 pixels tall.
+- **Big**: the reels and heads are hidden. The ruler moves up under the timecode, and all tracks share the rest of the screen as tall lanes. A light mark at the left edge shows the selected track.
+
+The views work with four tracks and with 8 Tracks. The view is saved between restarts and is also available under **Settings → Packs → Waveforms → Edit height** (normal, tall, small, focus, big). A Normal or Tall setting from version 4 carries over.
+
+![Normal view: the selected lane with colored clips and cut markers](images/view-normal.png)
+
+![Tall view](images/view-tall.png)
+
+![All Small view: a waveform in every lane](images/view-all-small.png)
+
+![Focus view](images/view-focus.png)
+
+![Big view: reels hidden, all tracks as tall lanes](images/view-big.png)
 
 ## Compatibility
 
-Tape Automation v11 or newer draws its notches over the waveform in both Normal and Tall with Open Field Base 61 or newer. The compatibility fix was tested on an OP-1 Field and checked in the emulator on Base 63 with four and eight tracks.
+Tape Automation v11 or newer draws its notches over the waveform in Normal and Tall with Open Field Base 61 or newer. Every view that moves the lanes tells Open Field where they are, and Big also tells it where the ruler went, so packs that read those positions draw on the moved lanes. Tape Automation itself was not checked with the three new views. The compatibility fix was tested on an OP-1 Field and checked in the emulator on Base 63 with four and eight tracks.
 
-Emulator checks also covered live recording, cuts, lifts, drops, overdubs, the height shortcut, and reopening an existing clip. Version 4 was checked in the emulator with 8 Tracks. The checks covered a 13-second take after an existing clip, an overdub inside a clip, a take on track 5, a restart that showed the saved waveform immediately, and the first opening of a tape with no saved waveform.
+Emulator checks also covered live recording, cuts, lifts, drops, overdubs, and reopening an existing clip. Version 4 was checked in the emulator with 8 Tracks. The checks covered a 13-second take after an existing clip, an overdub inside a clip, a take on track 5, a restart that showed the saved waveform immediately, and the first opening of a tape with no saved waveform. Version 5 was checked in the emulator with four tracks and with 8 Tracks: every view stopped and while recording, the shortcut, the saved view after a restart, and a version 4 Tall setting carried over.
 
 Tape Waveforms is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
