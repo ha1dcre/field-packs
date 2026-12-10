@@ -1,0 +1,13 @@
+{
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-10",
+      "items": [
+        "Alternate Tape page with eight independent stereo playback heads in two four-lane views.",
+        "Per-track position, rate, reverse and loop boundaries with individual or grouped transport.",
+        "Shows tape waveforms and saves head settings and track selection per tape."
+      ]
+    }
+  ]
+}
