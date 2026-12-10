@@ -14,7 +14,7 @@ Add [heads.pack](heads.pack) with the [Open Field installer](https://lap0573.git
 
 On Tape, hold **Shift** and click the **ochre** knob to switch HEADS edit on or off. Leaving Tape switches it off.
 
-While HEADS edit is on, the four knobs set the head of the selected track. Select the track as always: T1–T4, or hold tape + T1–T4 for tracks 5–8. A strip above the tracks shows the selected head.
+While HEADS edit is on, the four knobs set the head of the selected track. Select the track as always: T1–T4, or hold tape + T1–T4 for tracks 5–8. A strip above the tracks shows the selected head in the Field's own letters: its track and speed, its pitch, its mode and its offset, each in the colour of its knob.
 
 | Knob | Turn | Click |
 |---|---|---|
@@ -34,6 +34,8 @@ While the tape key is held, the knobs stay with 8 Tracks (volume and pan of the 
 
 - T1–T4 (select, hold to solo), Shift + T1–T4 (mute), marks, FX in, the in and out points and the loop, record, lift and drop, the transport and every other key.
 - The heads start and stop with stock Play and Stop. They follow the stock tape's varispeed and direction. With the stock loop on, each head loops (or turns, in ping-pong) between the stock in and out points. Without it, a forward head runs on along the tape; a reverse or ping-pong head runs over its track's recording.
+
+![The stock loop over one clip: every head plays inside it, at its own speed and direction](images/loop.png)
 - A head plays its track through the track's own level, pan, mute and solo, as stock does.
 - While the tape records, the heads stop and stock plays every track. An edit (lift, drop, undo) is read again by the heads.
 
@@ -44,7 +46,7 @@ Head settings are kept with each tape and come back after a restart. HEADS edit 
 ## Good to know
 
 - Changes reach a playing head about 0.14 s later, the same for its track's level, mute and solo.
-- Pitch uses a light two-tap shifter: a pitched head sounds a little phasey and a few dB quieter than the track.
+- Pitch uses a light two-tap shifter whose taps are lined up with each other where they cross, so a pitched head plays at about the track's level. Fast, dense material can still sound a little rough.
 - Tracks 5–8 with 8 Tracks: when tape + T1–T4 holds one of tracks 5–8 (solo), only that track's head is heard. When several of tracks 5–8 are held at once, only the head of the last one pressed is heard.
 - Eight heads at once read a lot of tape. The tape screen then redraws somewhat more slowly; the sound is not affected.
 - Without the pack, the tape plays as stock. Nothing is written into the tape's audio.
