@@ -53,9 +53,9 @@ Effects after boutique guitar pedals: put one on a synth, the drums or the maste
 <td><b><a href="waveforms/README.md">Tape Waveforms</a></b> · tape · v3<br>Clip waveforms and live recording with Normal or Tall zoom for the selected Tape track.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/waveforms/waveforms.pack">Download</a></td>
 </tr>
 <tr>
-<td width="160"><a href="fourhead/README.md"><img src="fourhead/picture.png" width="150" alt="FOURHEAD"></a></td>
-<td><a href="fourhead/README.md"><img src="fourhead/images/tracks-1-to-4.png" width="320" alt="Four of the eight FOURHEAD lanes"></a></td>
-<td><b><a href="fourhead/README.md">FOURHEAD</a></b> · tape prototype · v1<br>Eight independent stereo heads with varispeed, reverse, per-track loops and waveforms, in two four-lane views.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/fourhead/fourhead.pack">Download</a></td>
+<td width="160"><a href="heads/README.md"><img src="heads/picture.png" width="150" alt="HEADS"></a></td>
+<td><a href="heads/README.md"><img src="heads/images/eight-heads.png" width="320" alt="HEADS on the stock Tape page with eight tracks"></a></td>
+<td><b><a href="heads/README.md">HEADS</a></b> · tape · v1<br>A separate head for each track inside the stock Tape page: speed, pitch, reverse or ping-pong and offset, through the track's own level, pan, mute and solo.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/heads/heads.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="run4-field/README.md"><img src="run4-field/picture.png" width="150" alt="RUN4 FIELD"></a></td>
