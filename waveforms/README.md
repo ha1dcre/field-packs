@@ -14,11 +14,11 @@ Press `Tape` and select a track. The selected lane expands to show both channels
 
 ![Red active clip next to blue and ochre clips in Tape](images/active-clip.png)
 
-Waveforms loads near the playhead first. When Tape is stopped, it also fills a short range beyond the visible clip. Recent peaks are saved per reel and can reappear after a restart. If the reel identity, clip layout or audio block map has changed, Waveforms reads the audio again.
+Waveforms keeps the whole tape's waveform for every track and saves it with the reel. A tape you have already seen or played shows its waveform as soon as you open `Tape`, with nothing to load. Playing the tape fills in any part that is still missing. When Tape is stopped, Waveforms reads the visible clips first and then the rest of the selected track in the background. Until a part is measured, a thin line runs through the middle of the clip. If Tape rewrites the audio under a waveform, only those blocks are read again, and the old waveform stays on screen until then.
 
 ## Cut and record
 
-Use the usual `Scissors`, `Lift`, and `Drop` keys. Cuts update the seams immediately. Drops and overdubs refresh the affected audio blocks so other peaks can stay visible. During forward recording and overdubbing, a red waveform follows the playhead. Press `Stop` to see the finished take. The live display samples the recorder’s audio from memory as you play.
+Use the usual `Scissors`, `Lift`, and `Drop` keys. Cuts update the seams immediately. Lifts and drops re-read only the blocks they touch. While you record or overdub, the rest of the track keeps its waveform. The take is drawn in red behind the playhead for its whole length, straight from the recorder’s memory. When you press `Stop`, the take stays as drawn and nothing is read again.
 
 ![Live red waveform during an overdub](images/live-recording.png)
 
@@ -32,6 +32,6 @@ On the main Tape screen, click the leftmost dark-blue encoder to switch the sele
 
 Tape Automation v11 or newer draws its notches over the waveform in both Normal and Tall with Open Field Base 61 or newer. The compatibility fix was tested on an OP-1 Field and checked in the emulator on Base 63 with four and eight tracks.
 
-Emulator checks also covered live recording, cuts, lifts, drops, overdubs, the height shortcut, and reopening an existing clip.
+Emulator checks also covered live recording, cuts, lifts, drops, overdubs, the height shortcut, and reopening an existing clip. Version 4 was checked in the emulator with 8 Tracks. The checks covered a 13-second take after an existing clip, an overdub inside a clip, a take on track 5, a restart that showed the saved waveform immediately, and the first opening of a tape with no saved waveform.
 
 Tape Waveforms is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
