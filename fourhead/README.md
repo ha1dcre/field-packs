@@ -6,7 +6,7 @@ FOURHEAD is an alternate Tape page for playing eight tracks independently. Each 
 
 ## Install
 
-The v1 prototype was tested in the Open Field emulator with OS 1.7.3, Open Field 0.46 (base 67), and the [8 Tracks v14 companion build](https://github.com/erhenius/OP-1F-Tape-Suite/tree/dfcab438d5c1a66780c17f36374e9ef6c5e06f55/companion). FOURHEAD currently checks for that reader version. Use the same combination in a separate emulator disk when evaluating the prototype.
+The v1 prototype was tested on OS 1.7.3 with Open Field 0.46 (base 67). It shows four lanes on stock Tape and all eight when [8 Tracks](https://github.com/LaP0573/open-field-packs/blob/main/8%20tracks/README.md) provides tape-map API 1. Tested with add-on versions 14 and 21. You can keep v21 installed.
 
 Add [fourhead.pack](fourhead.pack) with the [Open Field installer](https://lap0573.github.io/open-field/) or place it in the emulator disk's `user/pk` folder before boot.
 
@@ -17,15 +17,15 @@ On Tape, hold **Shift** and click **ochre** to open or close FOURHEAD.
 | Control | Action |
 |---|---|
 | T1–T4 | Select a track in the visible bank |
-| Shift + blue click | Switch between tracks 1–4 and 5–8 |
-| Play / Stop | Start or stop all eight heads |
-| Shift + Play / Stop | Start or stop the selected head |
+| Shift + blue click | Switch between tracks 1–4 and 5–8 when available |
+| Play / Stop | Start all tracks with clips on the loaded tape, or stop all heads |
+| Shift + Play / Stop | Start or stop the selected head if its track has clips |
 | Blue turn / click | Scrub / toggle the selected loop |
 | Ochre turn / click | Set rate from 25% to 400% / reverse direction |
 | Grey turn / click | Move loop in / set loop in at the head |
 | Red turn / click | Move loop out / set loop out at the head |
 
-Hold **Shift** while turning for smaller steps. **LOAD** shows while FOURHEAD reads the starting audio. The heads start together once ready. The current head positions, loops, rates, directions and selected track are saved per tape. Reopening the unit restores them in Stop.
+Hold **Shift** while turning for smaller steps. **LOAD** shows while FOURHEAD reads the starting audio. Populated tracks start together once ready, including tracks in the other bank. Empty tracks stay silent. The current head positions, loops, rates, directions and selected track are saved per tape. Reopening the unit restores them in Stop.
 
 ![Tracks 5 through 8 while playback continues](images/tracks-5-to-8.png)
 

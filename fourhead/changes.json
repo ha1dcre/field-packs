@@ -6,6 +6,7 @@
       "items": [
         "Alternate Tape page with eight independent stereo playback heads in two four-lane views.",
         "Per-track position, rate, reverse and loop boundaries with individual or grouped transport.",
+        "Uses the stock four tracks or the eight tracks exposed by the add-on's tape API. Play starts tracks with recorded clips.",
         "Shows tape waveforms and saves head settings and track selection per tape."
       ]
     }
