@@ -24,7 +24,7 @@ Use the usual `Scissors`, `Lift`, and `Drop` keys. Cuts update the seams immedia
 
 ## Views
 
-On the main Tape screen, hold `Shift` and click the ochre encoder (the second one) to step to the next view. A short label in the top-right corner names the view.
+On the main Tape screen, click the leftmost dark-blue encoder to step to the next view. A short label in the top-right corner names the view.
 
 - **Normal**: the selected lane is 17 pixels tall. Other tracks stay narrow strips.
 - **Tall**: the selected lane is 29 pixels tall. Other tracks shrink to thin strips.
