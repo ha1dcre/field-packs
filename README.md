@@ -53,6 +53,11 @@ Effects after boutique guitar pedals: put one on a synth, the drums or the maste
 <td><b><a href="waveforms/README.md">Tape Waveforms</a></b> · tape · v4<br>Clip waveforms and live recording in five Tape views, from a taller selected lane to all tracks as big lanes.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/waveforms/waveforms.pack">Download</a></td>
 </tr>
 <tr>
+<td width="160"><a href="heads/README.md"><img src="heads/picture.png" width="150" alt="HEADS"></a></td>
+<td><a href="heads/README.md"><img src="heads/images/big-view.png" width="320" alt="HEADS Free Run in Tape Waveforms Big"></a></td>
+<td><b><a href="heads/README.md">HEADS</a></b> · tape · v1<br>Independent playheads for all four or eight Tape tracks, with speed, pitch, reverse, loops, grains and Free Run.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/heads/heads.pack">Download</a></td>
+</tr>
+<tr>
 <td width="160"><a href="run4-field/README.md"><img src="run4-field/picture.png" width="150" alt="RUN4 FIELD"></a></td>
 <td><a href="run4-field/README.md"><img src="run4-field/images/tape.png" width="320" alt="RUN4 FIELD on the OP-1 Field"></a></td>
 <td><b><a href="run4-field/README.md">RUN4 FIELD</a></b> · tools · v4<br>Turns the OP-1 Field into a USB-MIDI controller for RUN4 on iPhone or iPad: pages, parameters, transport and keyboard.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/run4-field/RUN4-FIELD.pack">Download</a></td>

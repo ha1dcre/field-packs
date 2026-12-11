@@ -1,0 +1,61 @@
+# HEADS
+
+Give each track in Tape its own playhead. Run the heads together with separate speeds, directions and loops. HEADS reads the tape's existing clips and keeps the head settings per tape.
+
+## Turn HEADS on
+
+`shift` + `ochre`
+
+On Tape, hold `shift` and click `ochre`. Use the same gesture to switch HEADS off. To open the five-page guide on the Field, press `help` while HEADS is on. Turn `blue` to change pages.
+
+HEADS uses all four stock tracks, and all eight with 8 Tracks v21. Press `T1` through `T4` to select a track. Hold `tape` with those keys to select tracks 5 through 8.
+
+## Play the tape
+
+| Action | Key |
+|---|---|
+| Start Free Run with the tape stopped | `play` |
+| Start stock playback and send stock transport sync | `shift` + `stop` |
+| Restart all heads together | `shift` + `loop in` |
+| Restart all heads during Free Run | `play` |
+| End Free Run | `stop` |
+
+Free Run plays every track with clips while the stock tape position stays still. For recording, use the usual Tape controls. Armed or held `rec` makes `play` start stock recording.
+
+![Free Run in the Tape view](images/free-run.png)
+
+## Set a head
+
+- `blue`: speed. Turn through musical ratios from one quarter to four times speed, or hold `shift` for fine steps.
+- `ochre`: pitch from -12 to +12 semitones. Hold `shift` and turn to set the chance of a jump on each sixteenth.
+- `grey`: forward, reverse or ping-pong. Hold `shift` and turn for head volume.
+- `red`: offset in sixteenths. Hold `shift` and turn for 1 ms steps.
+
+Click `ochre` twice quickly to roll the selected head's settings. Hold `shift` and click `blue` to switch that head off or on. Hold `shift` and click `red` to reset the head.
+
+## Loop one track
+
+Set the selected head's start and end with Tape's `loop in` and `loop out` keys. The points snap to the nearest sixteenth at the stock head's position. Press `loop` to toggle the head's loop. Two short marks show its loop points.
+
+![The selected track with its own loop](images/loop.png)
+
+## Use grains
+
+`shift` + `grey`
+
+Hold `shift` and click `grey` to open or close the GRAIN page for the selected head.
+
+- `blue`: grain size from 20 to 500 ms.
+- `ochre`: grain pitch from -12 to +12 semitones.
+- `grey`: scatter from 0 to 1 s.
+- `red`: mix from dry head at 0% to grains at 100%.
+
+![Grain controls on Tape](images/grain-page.png)
+
+## Compatibility
+
+Tested on OS 1.7.3 with Open Field 0.46 (base 67) and 0.48 (base 72). HEADS works with Tape Waveforms. Eight active grain heads in Big can slow the display.
+
+If you installed `head.pack`, replace it with `heads.pack`. Both use the same saved tape settings. HEADS starts off after a restart or tape change.
+
+[Read the full HEADS guide](https://github.com/ha1dcre/field-packs/blob/main/heads/README.md)

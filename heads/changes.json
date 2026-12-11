@@ -1,0 +1,18 @@
+{
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-11",
+      "items": [
+        "One playhead per track in stock Tape, with speed, pitch, direction, offset, volume and settings saved per tape.",
+        "Four stock tracks or eight with 8 Tracks v21. Heads follow their track's level, pan, mute and solo.",
+        "Independent loops, sixteenth-note jumps, and dice for musical speed, pitch, direction and offset.",
+        "Per-head GRAIN page with size, grain pitch, scatter and wet mix.",
+        "Free Run on Play, stock transport on Shift + Stop, and a synchronized Restart All.",
+        "Musical speed ratios and sixteenth-note snapping for offsets and loop points. Shift turns for fine adjustments.",
+        "Playhead and loop marks on Tape, support for Tape Waveforms, and a five-page Help guide.",
+        "Tape-pad library icon with eight tracks, two banks and four encoder rings."
+      ]
+    }
+  ]
+}
