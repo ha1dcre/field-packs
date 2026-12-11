@@ -50,7 +50,7 @@ Effects after boutique guitar pedals: put one on a synth, the drums or the maste
 <tr>
 <td width="160"><a href="waveforms/README.md"><img src="waveforms/picture.png" width="150" alt="Tape Waveforms"></a></td>
 <td><a href="waveforms/README.md"><img src="waveforms/images/active-clip.png" width="320" alt="Tape Waveforms on the OP-1 Field"></a></td>
-<td><b><a href="waveforms/README.md">Tape Waveforms</a></b> · tape · v3<br>Clip waveforms and live recording with Normal or Tall zoom for the selected Tape track.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/waveforms/waveforms.pack">Download</a></td>
+<td><b><a href="waveforms/README.md">Tape Waveforms</a></b> · tape · v4<br>Clip waveforms and live recording with Normal or Tall zoom for the selected Tape track.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/waveforms/waveforms.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="run4-field/README.md"><img src="run4-field/picture.png" width="150" alt="RUN4 FIELD"></a></td>
