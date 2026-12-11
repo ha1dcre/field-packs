@@ -2,7 +2,7 @@
 
 An eight-track pattern sequencer. Eight scenes link patterns across eight tracks. Each track has eight patterns with their own length and clock division, up to 64 steps per pattern, and can keep a captured sound from the Field's browser. Every word on XYZ's screens is set in the OP-1 Field's own letters.
 
-![The Steps page: sixteen steps of track 1](images/steps.png)
+![Steps with a recorded chord held for 15.75 steps](images/step-holds.png)
 
 ## Open XYZ
 
@@ -42,6 +42,10 @@ In big text, **Steps**, **Piano Roll** and **Pattern View** show eight steps at 
 
 Tap `scissors` to clear a step, hold and release it to clear the pattern. `drop` undoes.
 
+The line under the steps shows the held duration. **Hold** gives the length of the longest note in the selected step. **15.75** means 15 steps and three quarters. The line can continue onto another bank or around the loop.
+
+Hold `shift` and turn `blue` for **Rate**. **1/4** advances once a beat and **1/2** every two beats. The rate is saved with the track's pattern.
+
 ## Piano roll
 
 `T1` on Steps
@@ -67,7 +71,7 @@ Each pitch of a chord keeps its own velocity and length. `shift` + turn `blue` s
 
 - **Record**. Turn `ochre` for **Grid**, **50%** snap or **Played** timing. From stopped, click `orange` for a four-beat count-in and play. `stop` ends it. A step holds up to five pitches. Click `grey` to hear steps while scrubbing.
 - **Bar Edit**. Turn `ochre` for a bar. Click `grey` to put a copy right after it, turn `grey` to transpose, or use `←` `→` to swap whole bars. Click `orange` to go back.
-- **Rhythm**. Turn `ochre` for the number of hits and `grey` to rotate them. Click `orange` to keep it, `blue` to cancel.
+- **Rhythm**. Click `ochre` in Pattern View to open it directly. Turn `ochre` for hits and `grey` to rotate. Keys `1`–`8` toggle steps and the arrows switch banks. Click `orange` to keep it, or `blue` to cancel.
 
 ## Random steps
 
@@ -79,18 +83,26 @@ A new rhythm for the selected track. Melodic sounds get single notes from the ro
 
 `T2`
 
-![The Sound page with the Synth and Drum browsers on blue and orange](images/sound.png)
+![Synth capture with the destination track and note counter](images/capture-progress.png)
 
 - `blue` click for the Synth browser
 - `ochre` click to audition the sound
 - `grey` click for **Details**: built-in sounds, WAV slots and the captured patch
 - `orange` click for the Drum browser
 
-In the Field's browser, `blue` picks the category and `ochre` the preset. Play to hear it, then press `sequencer` to give it to the XYZ track. Sampler presets come in as they are; drum kits keep their pad settings. A native synth is captured at six pitches, about two seconds each.
+In the Field's browser, `blue` picks the category and `ochre` the preset. Play to hear it, then press `sequencer` to give it to the XYZ track. Sampler presets come in as they are; drum kits keep their pad settings. A native synth is captured at six pitches, about two seconds each. The progress screen shows the track, the current note or drum pad, and when XYZ is saving.
 
 Hold `shift` for the key and scale: `blue` the root, `ochre` the scale, `grey` **NOTE**, **TRIAD** or **SEVENTH**.
 
-Your own one-shots go in the **XYZ Samples** folder as `sample1.wav` to `sample8.wav`: 16-bit PCM, 44.1 kHz, up to two seconds each.
+Your own WAVs go in **XYZ Samples** as `sample1.wav` to `sample8.wav`. Use 16-bit PCM at 44.1 kHz, up to two seconds each.
+
+## WAV slices
+
+`T2`, then `shift` + click `orange`
+
+Turn `blue` to pick a WAV slot. Click `orange` for **Slice**. The waveform shows 16 equal divisions. Play the first 16 chromatic keys to trigger slices and use Steps or Piano Roll to record them. Click `orange` again for one-shot playback. One track can use Slice at a time.
+
+![A WAV split into 16 slices in Sound Details](images/wav-slices.png)
 
 ## Live or captured patch
 
@@ -119,7 +131,7 @@ Click `blue` for **Step Automation**: sample start, pitch, low-pass cutoff and F
 
 `T4`, then click `blue` (**PERFORM**)
 
-The keys `1`–`8` choose the instrument; the keyboard still plays it. Hold a pad `T1`–`T4` to play it and turn `orange` for its setting. Click `ochre` to switch between bank A and bank B.
+The keys `1`–`8` choose the instrument; the keyboard still plays it. Hold a pad `T1`–`T4` to play it. Turn `orange` to change the setting shown on screen. Click `ochre` to switch between bank A and bank B.
 
 ![Perform, bank A on track 2](images/perform-a.png)
 
@@ -141,8 +153,6 @@ The keys `1`–`8` choose the instrument; the keyboard still plays it. Hold a pa
 
 Press the selected instrument's key `1`–`8` again in Perform
 
-![Perform with ALL: the pads play on every track](images/perform-all.png)
-
 The header reads **ALL** and the pads play on every track at once. **Roll** and **Stutter** repeat each track's own steps. **Reverse**, **Slice** and bank B work on the summed output, as one effect on the whole mix. Latch, fills and Vary work as on one track; FX REC is off. Press the key again, or another track's key, to go back to one track.
 
 ## Latch, fills and vary
@@ -151,13 +161,14 @@ The header reads **ALL** and the pads play on every track at once. **Roll** and 
 | --- | --- |
 | click `orange` | **Latch**: the pad keeps playing after you let go. Tap it again to stop. |
 | `shift` + `T1`–`T4` | **Fill on the bar**: the pad plays from the end of the bar up to the next downbeat. The same pad again cancels it. |
+| `shift` + click `orange` | **Fill Mode** queues a fill with one pad press. |
 | turn `blue` | The fill's length: 1/8, 1/4 or 1/2 note. |
 | turn `grey` | **Vary**, off or 1–7: hits may swap with others from the same place in the beat, now and then as a two-hit roll. |
 | turn `ochre` | **Vary seed**, 1–16: the same seed gives the same variation. |
 
 **Keep it.** Click `grey` to arm **FX REC** and play the pads while the pattern runs: the effect and its amount go into the track's pattern at quarter-step resolution. `drop` undoes the pass, `shift` + `drop` redoes it, `shift` + `scissors` clears the lane.
 
-**On Tape.** With Tape chords on (`shift` + `help` in Tape), click `orange` beside **FX** for the pads. `blue` gives `T1`–`T4` back to the Tape tracks.
+**On Tape.** With Tape chords on (`shift` + `help` in Tape), click `orange` beside **FX** for the pads. `shift` + `T1`–`T4` queues a fill, shown as **CUE**. `blue` gives `T1`–`T4` back to the Tape tracks.
 
 ## Scenes
 
@@ -181,7 +192,7 @@ The first eight chromatic keys launch scenes 1–8, at the next bar while playin
 ![Pattern View: all eight tracks, each with its own length](images/pattern-view.png)
 
 - `blue` click for the next bank of steps
-- `ochre` turn for the track's pattern length
+- `ochre` turn for the track's pattern length, click for Rhythm
 - `grey` turn to move the cursor; click for **ON/OFF**
 - `orange` click for Step Commands in the grid
 
@@ -246,5 +257,6 @@ For **Separate**, install Open Field's **8 tracks** pack and turn Tape's loop of
 ## If something is wrong
 
 - **No sound**: check the track in Mix and audition it on Sound. **DSP OFF** means the pack did not load or the Open Field base is too old.
+- **Sound budget**. v31 reserves 24% less DSP at startup. WAV slots load as needed.
 - **FX DRY** on a track: XYZ bypasses its effect for a while under high load. Mix shows the DSP load and voices.
 - **Back up a project**: the tape, and its XYZ data under `user/pf/patterntracks/`. Add **XYZ Sequences** and **XYZ Samples** for shared slots and your WAVs.
