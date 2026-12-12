@@ -16,7 +16,7 @@ HEADS uses all four stock tracks, and all eight with 8 Tracks v21. Press `T1` th
 |---|---|
 | Start Free Run with the tape stopped | `play` |
 | Start stock playback and send stock transport sync | `shift` + `stop` |
-| Restart all heads together | `shift` + `loop in` |
+| Restart all heads together | `shift` + `help` |
 | Restart all heads during Free Run | `play` |
 | End Free Run | `stop` |
 
@@ -40,6 +40,8 @@ Click `ochre` twice quickly to roll the selected head's settings. Hold `shift` a
 3. Press **Play** to hear it in Free Run. Tape trick **3 (loop)** toggles the loop and keeps both points.
 
 Moving either point keeps the current on/off setting. If you set Out earlier on the tape than In, the two positions swap. This also works at the start of the tape.
+
+To set the original Tape loop while HEADS is on, hold **Shift** when pressing **1 (IN)** or **2 (OUT)**. **Shift + 3 (loop)** toggles the Tape loop. The selected head keeps its own loop points and setting.
 
 ![The selected track with its own loop](images/loop.png)
 

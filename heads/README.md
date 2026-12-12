@@ -40,6 +40,7 @@ A head at 100 %, 0 semitones, FWD and offset 0, with no loop of its own, is neut
 
 - **Volume** lowers what the head plays. On a neutral head it lowers the stock track itself, so it costs nothing.
 - **Own loop:** while HEADS is on, **loop in** and **loop out** (Tape trick keys 1 and 2) set the selected head's points on the nearest sixteenth. The first valid range turns the loop on automatically. The **loop** key (key 3) toggles it, and moving either point keeps the current on/off setting. An out before the in swaps them. A range shorter than 64 samples or pressing **loop** with no out point shows `no loop`. The head loops forward, in reverse or in ping-pong between its points. Two short marks show them in grey while the loop is on and faint while it is off. Shift + red click resets the head and clears its loop points. With HEADS off, the keys control the stock loop.
+- **Tape loop:** while HEADS is on, hold **Shift** with IN or OUT to set the corresponding Tape loop point. **Shift + loop** toggles the Tape loop. Each head with its own loop on continues to use its own points.
 - **Dice** (two quick ochre clicks) rolls the head once: speed 50, 75, 100, 150 or 200 %, pitch 0, ±5, ±7 or ±12 semitones, a mode, and an offset of whole sixteenths. Volume, own loop and jump stay. It costs nothing while it plays: it only sets the knobs' values.
 - **Jump** (shift + ochre turn): on every sixteenth of the tape's tempo the head jumps, with that chance, to a random sixteenth inside its loop (its own loop, else the stock loop, else the recorded part of the track), with a short crossfade. At 0 % the head plays on as set. With many heads jumping at once, each step at most one jump lands on a part of the tape not read yet; the others land on parts already read, or play on for that step, so the disk keeps up.
 - **Off** (shift + blue click) is the way to hear the track as recorded for a moment: nothing is lost. **Reset** (shift + red click) is the way to start again.
@@ -74,13 +75,13 @@ The grid is the tempo's sixteenth (TE's tempo, as the stock tape's bars and beat
 | Play | **Free run** | **Restart all** | stock |
 | Shift + stop | **Stock play** (TE's own start of the tape: heads follow, clock and MIDI start as with Play) | **Stock play** (free run ends) | stock |
 | Stop | stock | ends free run | stock |
-| Shift + loop in (tape trick 1) | – | **Restart all** | **Restart all** |
+| Shift + help | – | **Restart all** | **Restart all** |
 | Shift + play | stock reverse play | stock reverse play (free run ends) | stock |
 | REC, REC + play, armed (shift + REC) + play | always stock: recording is untouched | REC ends free run, stock records | stock |
 
 With HEADS off every key is stock, Play included. Stock's own shift + stop (it steps Tape's grid) still works while the tape plays, and with HEADS off. Any Play with REC held or armed, or while a take runs, goes on to stock untouched, so recording works exactly as without HEADS. Outside Tape the keys are stock.
 
-**Restart all** (shift + loop in, or Play again in free run) sends every head back to its start in step, with a short crossfade. A head with its own loop on starts at its loop in (at loop out in reverse). Other heads use the position where Free Run began, or the current Tape position during stock playback. The Free Run rule below applies when that position is outside the track's recording.
+**Restart all** (shift + help, or Play again in free run) sends every head back to its start in step, with a short crossfade. A head with its own loop on starts at its loop in (at loop out in reverse). Other heads use the position where Free Run began, or the current Tape position during stock playback. The Free Run rule below applies when that position is outside the track's recording.
 
 **MIDI clock and sync.** Free run does not move the stock tape, so nothing of the stock transport goes out over MIDI: no MIDI Start, no song position. In BEAT MATCH and the PO / 1/16 syncs the Field's clock keeps ticking as it does with the tape stopped; in FREE and MIDI SYNC it sends no clock at all. For gear that follows the Field's transport, play with **shift + stop**: that is TE's own start of the tape, so Start, song position and clock go out as with stock Play.
 

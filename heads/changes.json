@@ -7,7 +7,9 @@
         "Play a fresh recording in Free Run right after stopping, including when the next track is empty.",
         "Free Run starts at the next clip in the playback direction when the Tape cursor is parked in a gap.",
         "The first valid In/Out range turns Loop on. Out works at the start of the tape, and moving markers keeps the current on/off choice.",
-        "The selected track shows faint marks for its recorded range in Free Run until you set loop points."
+        "The selected track shows faint marks for its recorded range in Free Run until you set loop points.",
+        "Hold Shift with IN, OUT or Loop to control the original Tape loop while HEADS is active.",
+        "Shift + Help restarts all heads. Pressing Play again also restarts them during Free Run."
       ]
     },
     {
