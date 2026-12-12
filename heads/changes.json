@@ -1,6 +1,16 @@
 {
   "changes": [
     {
+      "version": 2,
+      "date": "2026-12-12",
+      "items": [
+        "Play a fresh recording in Free Run right after stopping, including when the next track is empty.",
+        "Free Run starts at the next clip in the playback direction when the Tape cursor is parked in a gap.",
+        "The first valid In/Out range turns Loop on. Out works at the start of the tape, and moving markers keeps the current on/off choice.",
+        "The selected track shows faint marks for its recorded range in Free Run until you set loop points."
+      ]
+    },
+    {
       "version": 1,
       "date": "2026-12-11",
       "items": [

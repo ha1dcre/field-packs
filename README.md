@@ -55,7 +55,7 @@ Effects after boutique guitar pedals: put one on a synth, the drums or the maste
 <tr>
 <td width="160"><a href="heads/README.md"><img src="heads/picture.png" width="150" alt="HEADS"></a></td>
 <td><a href="heads/README.md"><img src="heads/images/big-view.png" width="320" alt="HEADS Free Run in Tape Waveforms Big"></a></td>
-<td><b><a href="heads/README.md">HEADS</a></b> · tape · v1<br>Independent playheads for all four or eight Tape tracks, with speed, pitch, reverse, loops, grains and Free Run.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/heads/heads.pack">Download</a></td>
+<td><b><a href="heads/README.md">HEADS</a></b> · tape · v2<br>Independent playheads for all four or eight Tape tracks, with speed, pitch, reverse, loops, grains and Free Run.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/heads/heads.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="run4-field/README.md"><img src="run4-field/picture.png" width="150" alt="RUN4 FIELD"></a></td>

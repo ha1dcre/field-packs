@@ -20,7 +20,7 @@ HEADS uses all four stock tracks, and all eight with 8 Tracks v21. Press `T1` th
 | Restart all heads during Free Run | `play` |
 | End Free Run | `stop` |
 
-Free Run plays every track with clips while the stock tape position stays still. For recording, use the usual Tape controls. Armed or held `rec` makes `play` start stock recording.
+Free Run plays every track with clips while the stock Tape position stays still. With no active loop, a head parked in a gap starts at the next clip in its playback direction. Outside the track's recorded range, it starts at the first clip, or the end of the last clip in reverse. The selected track's faint marks show its recorded range when it has no loop points. Armed or held `rec` makes `play` start stock recording.
 
 ![Free Run in the Tape view](images/free-run.png)
 
@@ -35,7 +35,11 @@ Click `ochre` twice quickly to roll the selected head's settings. Hold `shift` a
 
 ## Loop one track
 
-Set the selected head's start and end with Tape's `loop in` and `loop out` keys. The points snap to the nearest sixteenth at the stock head's position. Press `loop` to toggle the head's loop. Two short marks show its loop points.
+1. With HEADS on, select a Tape track. Use the Tape arrows to place the cursor at the start of the range and press Tape trick **1 (IN)**.
+2. Move the cursor to the end of the range and press Tape trick **2 (OUT)**. Both points snap to the nearest sixteenth. The first valid range turns the loop on and shows two marks on the selected track.
+3. Press **Play** to hear it in Free Run. Tape trick **3 (loop)** toggles the loop and keeps both points.
+
+Moving either point keeps the current on/off setting. If you set Out earlier on the tape than In, the two positions swap. This also works at the start of the tape.
 
 ![The selected track with its own loop](images/loop.png)
 
