@@ -41,7 +41,7 @@ While the voices are held, all six sing a long "ooo" with their eyes shut, glowi
 
 ## Status
 
-v1. Checked in the Open Field emulator and with host tests of the sound engine.
+The v2 fixes were checked on the OP-1 Field and in the emulator. Host tests cover save retries and compare the audio output with v1.
 
 ## Credits
 

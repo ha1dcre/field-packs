@@ -58,6 +58,6 @@ Every station sounds like an AM radio: a narrow band, a mains hum and static tha
 
 ## Status and credits
 
-v1. Checked in the Open Field emulator and with host tests of the sound engine.
+The v2 fixes were checked on the OP-1 Field and in the emulator. Host tests cover save retries and compare the audio output with v1.
 
 The pack builds on muud and includes code adapted from genloss by rphljng under the MIT license. [MIT license](LICENSE-genloss.txt)

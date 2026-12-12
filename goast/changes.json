@@ -1,6 +1,14 @@
 {
   "changes": [
     {
+      "version": 2,
+      "date": "2026-12-13",
+      "items": [
+        "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots.",
+        "Fixed undefined fixed-point audio arithmetic. The v2 audio output matches v1 in the host checks."
+      ]
+    },
+    {
       "version": 1,
       "date": "2026-12-08",
       "items": [

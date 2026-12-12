@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "version": 2,
+   "date": "2026-12-13",
+   "items": [
+    "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots."
+   ]
+  },
+  {
    "version": 1,
    "date": "2026-12-08",
    "items": [

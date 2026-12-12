@@ -50,7 +50,7 @@ The corners show the four values; hold `Shift` to see the shift values. In the m
 
 ## Status
 
-v1. Checked in the Open Field emulator and with host tests of the sound engine.
+The v2 fixes were checked on the OP-1 Field and in the emulator. Host tests cover save retries and compare the audio output with v1.
 
 ## Credits
 
