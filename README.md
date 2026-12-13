@@ -38,19 +38,19 @@ Effects after boutique guitar pedals: put one on a synth, the drums or the maste
 <td><b><a href="sparx/README.md">sparx</a></b> · pedal · v3<br>A stereo drive that folds: soft clip into a wavefolder into a resonant filter (low, band, high, notch), moved by an envelope follower and an LFO, with a spark on the blue knob, after the Kinotone Sparks.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/sparx/sparx.pack">Download</a></td>
 </tr>
 <tr>
-<td width="160"><a href="bluup/README.md"><img src="bluup/picture.png" width="150" alt="BLUUP"></a></td>
-<td><a href="bluup/README.md"><img src="bluup/images/page.png" width="320" alt="BLUUP on the OP-1 Field"></a></td>
-<td><b><a href="bluup/README.md">BLUUP</a></b> · pedal · v1<br>Stereo overdub looper with Tape sync, four undo steps, four save slots and modifiers you can print into the loop.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/bluup/bluup.pack">Download</a></td>
+<td width="160"><a href="bluup/README.md"><img src="bluup/picture.png" width="150" alt="bluup"></a></td>
+<td><a href="bluup/README.md"><img src="bluup/images/page.png" width="320" alt="bluup on the OP-1 Field"></a></td>
+<td><b><a href="bluup/README.md">bluup</a></b> · pedal · v1<br>A synced stereo overdub looper with four undo steps and modifiers you can print into the loop. Inspired by the Chase Bliss Blooper.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/bluup/bluup.pack">Download</a></td>
 </tr>
 <tr>
-<td width="160"><a href="meet-water/README.md"><img src="meet-water/picture.png" width="150" alt="Meet Water"></a></td>
-<td><a href="meet-water/README.md"><img src="meet-water/images/page.png" width="320" alt="Meet Water on the OP-1 Field"></a></td>
-<td><b><a href="meet-water/README.md">Meet Water</a></b> · pedal · v1<br>Cassette drift and a touch-sensitive filter feeding a dark stereo delay. Use Water and Echo together or independently.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/meet-water/meet-water.pack">Download</a></td>
+<td width="160"><a href="meet-water/README.md"><img src="meet-water/picture.png" width="150" alt="meet water"></a></td>
+<td><a href="meet-water/README.md"><img src="meet-water/images/page.png" width="320" alt="meet water on the OP-1 Field"></a></td>
+<td><b><a href="meet-water/README.md">meet water</a></b> · pedal · v1<br>Cassette drift and a touch-sensitive filter feed a dark stereo delay. Inspired by Fairfield Circuitry’s Shallow Water and Meet Maude.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/meet-water/meet-water.pack">Download</a></td>
 </tr>
 <tr>
-<td width="160"><a href="saunae/README.md"><img src="saunae/picture.png" width="150" alt="Saunae"></a></td>
-<td><a href="saunae/README.md"><img src="saunae/images/page.png" width="320" alt="Saunae on the OP-1 Field"></a></td>
-<td><b><a href="saunae/README.md">Saunae</a></b> · pedal · v1<br>A synced pitch-bending delay with two programmable intervals, glide and manual stepping.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/saunae/saunae.pack">Download</a></td>
+<td width="160"><a href="saunae/README.md"><img src="saunae/picture.png" width="150" alt="saunae"></a></td>
+<td><a href="saunae/README.md"><img src="saunae/images/page.png" width="320" alt="saunae on the OP-1 Field"></a></td>
+<td><b><a href="saunae/README.md">saunae</a></b> · pedal · v1<br>A synced pitch-bending delay with two programmable intervals, glide and manual stepping. Inspired by the Chase Bliss Thermae.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/saunae/saunae.pack">Download</a></td>
 </tr>
 </table>
 
