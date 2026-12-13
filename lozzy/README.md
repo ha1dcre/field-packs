@@ -2,7 +2,7 @@
 
 An effect that eats the sound the way a low-bitrate MP3 does. lozzy codes the mid signal with a transform codec like MP3's: each frame of 1024 samples is turned into 512 frequency lines, lines under a masking threshold are thrown away and the rest are quantised coarsely. Loss raises the threshold and narrows the top, from 16 kHz at 10 to 11 kHz at 30 and about 4 kHz at 90. At low loss it sounds like a cheap MP3. At high loss it is the underwater wash of a 32 kbps stream: warbling partials and holes that come and go, with pre-echo before hits. Nothing is bitcrushed. The stereo image narrows and collapses toward mono. Packets can drop, repeat or lose groups of lines. A freeze holds the sound going into the codec. The codec runs one frame behind (34.8 ms), and the dry sound is delayed to match. lozzy runs on the OP-1 Field with Open Field and OS 1.7.3, in stereo.
 
-Made after the Chase Bliss × Goodhertz Lossy; not affiliated with Chase Bliss Audio or Goodhertz.
+Inspired by the Chase Bliss × Goodhertz Lossy. Independent of Chase Bliss Audio and Goodhertz.
 
 ## Install
 

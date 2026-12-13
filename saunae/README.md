@@ -1,36 +1,59 @@
-# Saunae
+# saunae
 
-[Download Saunae](https://github.com/ha1dcre/field-packs/raw/main/saunae/saunae.pack)
+[Download saunae](https://github.com/ha1dcre/field-packs/raw/main/saunae/saunae.pack)
 
-Saunae is a stereo clock-bending delay for the OP-1 Field. The clock moves through Root, Interval A, and Interval B, bending the pitch of audio already in the buffer. This is the approach that inspired the pack. [Chase Bliss Thermae](https://www.chasebliss.com/thermae)
+saunae is a tempo-synced stereo delay for the OP-1 Field. It moves through Root and two pitch intervals. Changing the delay clock bends the echoes already in the buffer.
 
-## Install
-
-Add `saunae.pack` as a local pack in [Open Field](https://lap0573.github.io/open-field/) and send it to the Field. Saunae targets OS 1.7.3 with Open Field base 65 or newer.
-
-On a synth or drum patch, hold **Shift** and press **T3**, then pick **SAUNAE**. It is also available in the master FX picker.
-
-On the effect screen, press **Shift + Help** to open or close the guide. Turn **Blue** to browse. **Help** opens the Field’s own help.
-
-## Play
-
-| Knob | Turn | Shift + turn | Click |
-| --- | --- | --- | --- |
-| Blue | Base echo time | Step rate | Toggle Auto and Manual |
-| Ochre | Interval A, ±12 semitones | Regen | Steady / pitched echo |
-| Grey | Interval B, ±12 semitones | Glide | Advance one step |
-| Red | Dry/wet mix | Tone | |
-
-**Auto** follows the Field tempo. With Tape playing, Saunae aligns the sequence to the Tape position. In **Manual**, click **Grey** to advance through Root, A, and B. Grey also advances the active step during Auto. Click **Ochre** for a steady delay at Root. Your intervals stay set. Click again to rejoin the current step, or click Grey to advance and bring the pitch changes back.
-
-The **Time** readout shows the base delay at Root. At A and B the clock speeds up or slows down, so the timing and pitch of the echoes bend together. **Step Rate** sets how often it changes. Both settings offer divisions from a thirty-second note to a half note, including triplets and dotted eighths. The base delay tops out at about 1.48 seconds at Root. **Glide** controls the transition time between the three clock rates.
-
-Try a short pluck at the default settings, then click Blue for Manual and play the repeats with Grey. Slower steps darken the repeats and saturate sooner. Faster steps open up the highs. Glide carries the tone change across the pitch transition. Try setting A to +1 and Glide high for a slow bend. A two-stage filter rounds off each repeat as the pitch drops. The stone for the active step glows, and its steam responds to the echo level. Record a sound with Saunae on the instrument using **Tape → REC + PLAY**. Use **Ear** resampling for the master effect.
-
-The screen shares the other Field pedals’ lettering and digit masks. [Typeface license](../muud/LICENSE-genloss.txt).
-
-## Effect display
+Inspired by the [Chase Bliss Thermae](https://www.chasebliss.com/thermae).
 
 ![Sauna heater with the active step glowing](images/page.png)
 
-**Time** sets the delay time at Root. **Step Rate** sets how long Root, A or B lasts in Auto. At 120 BPM, Time at 1/8 gives a 250 ms delay at Root. Step Rate at 1/2 holds each pitch for one second. In Manual, click **Grey** to step. The heater glows beneath the active steam plume. The bottom labels stay in place as the interval changes.
+## Install and open
+
+1. With OS 1.7.3 and Open Field base 65 or newer, connect the Field over USB and choose **Connect** in the [Open Field installer](https://lap0573.github.io/open-field/).
+2. Under **Packs**, use **+** to add `saunae.pack`. Send the changes, confirm on the Field and let it restart.
+3. On a synth or drum sound, press `Shift` + `T3`, pick **SAUNAE**, and confirm with `T3`. You can also find it in the master FX picker.
+
+On the effect screen, press `Shift` + `Help` to open the guide. Turn `blue` to browse and press the same shortcut again to close it. `Help` opens the Field’s own help.
+
+## Knobs and shortcuts
+
+| Knob | Turn | Click | Shift + turn |
+| --- | --- | --- | --- |
+| `blue` | Delay Time at Root | Auto / Manual | Step Rate |
+| `ochre` | Interval A, ±12 semitones | Steady / pitched echo | Regen |
+| `grey` | Interval B, ±12 semitones | Advance one step | Glide |
+| `red` | Dry/wet Mix | — | Tone |
+
+![The shift controls show Step Rate, Regen, Glide and Tone](images/shift.png)
+
+## Hear the two intervals
+
+1. Click `blue` to choose **Manual**. Play one short note on a synth or drum sound.
+2. Click `grey` while the repeats are still audible to cycle **Root → A → B → Root**. Turn `ochre` or `grey` to change the pitch of A or B.
+3. Hold `Shift` and turn `grey` up to hear the pitch sweep between steps. Try A at +1 semitone and a longer Glide for a small bend.
+4. Click `ochre` to hold the delay at Root. Your intervals stay set. Click `ochre` again to rejoin the pitch cycle, or click `grey` to advance and bring the pitch changes back.
+
+## Time, Step Rate and Tape sync
+
+- **Time** is the delay between repeats at Root. Set it by turning `blue`. At A and B, the clock speeds up or slows down, so the pitch and spacing of the echoes change together.
+- **Step Rate** is how long Root, A or B lasts in Auto. Set it with `Shift` + turn `blue`. In Manual, you decide when the step changes with a `grey` click.
+- **Glide** is how long the clock takes to move from one step’s pitch to the next.
+
+At 120 BPM with Time at 1/8, the delay at Root is 250 ms. With Step Rate at 1/2, each pitch lasts one second in Auto. Both settings offer divisions from a thirty-second note to a half note, including triplets and dotted eighths. The delay tops out at about 1.48 seconds at Root.
+
+Click `blue` for Auto to follow the Field tempo. With Tape running, Auto aligns the step cycle to Tape position. Clicking `grey` also advances the active step in Auto.
+
+## Shape the repeats and read the heater
+
+Hold `Shift` and turn `ochre` to let repeats circulate longer with **Regen**. Use `Shift` + turn `red` to round off the repeats with **Tone**. Lower pitch steps darken the repeats and reach saturation sooner. Higher steps open up the highs and shorten the delay.
+
+The stone for the active step glows. Its steam follows the echo level, so you can see which pitch is active even when the tail gets quiet.
+
+## Record to Tape
+
+With saunae selected on a synth or drum sound, switch to `Tape`, choose a destination track and position, then hold `REC` and press `PLAY`. Press `STOP` to end the take. For the master effect, use the Field’s **Ear** input to resample the master output.
+
+## Credits
+
+The screen shares the other Field pedals’ lettering and digit masks. [Typeface license](https://github.com/ha1dcre/field-packs/blob/main/muud/LICENSE-genloss.txt).

@@ -4,38 +4,38 @@ Packs for [Open Field](https://github.com/LaP0573/open-field) on the OP-1 Field 
 
 ## Pedals
 
-Effects after boutique guitar pedals: put one on a synth, the drums or the master like a stock effect. Each has its own animated page, four knobs, a second set under shift and modes on the knob clicks.
+Effects inspired by guitar pedals: put one on a synth, the drums or the master like a stock effect. Each has its own animated page, four knobs, a second set under shift and modes on the knob clicks.
 
 <table>
 <tr>
 <td width="160"><a href="ward/README.md"><img src="ward/picture.png" width="150" alt="ward"></a></td>
 <td><a href="ward/README.md"><img src="ward/images/page.png" width="320" alt="ward on the OP-1 Field"></a></td>
-<td><b><a href="ward/README.md">ward</a></b> · pedal · v3<br>Glitch and freeze that follow your playing: repeats of each note's start and a held drone under it, after the Chase Bliss Onward.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/ward/ward.pack">Download</a></td>
+<td><b><a href="ward/README.md">ward</a></b> · pedal · v3<br>Glitch and freeze that follow your playing: repeats of each note's start and a held drone under it. Inspired by the Chase Bliss Onward.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/ward/ward.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="lozzy/README.md"><img src="lozzy/picture.png" width="150" alt="lozzy"></a></td>
 <td><a href="lozzy/README.md"><img src="lozzy/images/page.png" width="320" alt="lozzy on the OP-1 Field"></a></td>
-<td><b><a href="lozzy/README.md">lozzy</a></b> · pedal · v3<br>Sound eaten like a low-bitrate codec: an MP3-style transform codec that washes and swirls as lines drop out and the top closes in, with lost and repeated packets, and a freeze that holds the colour, after the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
+<td><b><a href="lozzy/README.md">lozzy</a></b> · pedal · v3<br>Sound eaten like a low-bitrate codec: an MP3-style transform codec that washes and swirls as lines drop out and the top closes in, with lost and repeated packets, and a freeze that holds the colour. Inspired by the Chase Bliss × Goodhertz Lossy.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/lozzy/lozzy.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="muud/README.md"><img src="muud/picture.png" width="150" alt="muud"></a></td>
 <td><a href="muud/README.md"><img src="muud/images/page.png" width="320" alt="muud on the OP-1 Field"></a></td>
-<td><b><a href="muud/README.md">muud</a></b> · pedal · v3<br>A wet channel (reverb, delay or slip) beside an always-listening micro-looper that plays back what it just heard at tape speeds or stretched, with a clock for both, after the Chase Bliss MOOD MKII.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/muud/muud.pack">Download</a></td>
+<td><b><a href="muud/README.md">muud</a></b> · pedal · v3<br>A wet channel (reverb, delay or slip) beside an always-listening micro-looper that plays back what it just heard at tape speeds or stretched, with a clock for both. Inspired by the Chase Bliss MOOD MKII.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/muud/muud.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="badmuud/README.md"><img src="badmuud/picture.png" width="150" alt="bad muud"></a></td>
 <td><a href="badmuud/README.md"><img src="badmuud/images/page.png" width="320" alt="bad muud on the OP-1 Field"></a></td>
-<td><b><a href="badmuud/README.md">bad muud</a></b> · pedal · v3<br>Dark reverb, persistent echoes and split-pitch grains beside a five-station Radio looper, with Glue saturation on both channels, after the Chase Bliss Bad Mood.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/badmuud/badmuud.pack">Download</a></td>
+<td><b><a href="badmuud/README.md">bad muud</a></b> · pedal · v3<br>Dark reverb, persistent echoes and split-pitch grains beside a five-station Radio looper, with Glue saturation on both channels. Inspired by the Chase Bliss Bad Mood.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/badmuud/badmuud.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="goast/README.md"><img src="goast/picture.png" width="150" alt="goast"></a></td>
 <td><a href="goast/README.md"><img src="goast/images/page.png" width="320" alt="goast on the OP-1 Field"></a></td>
-<td><b><a href="goast/README.md">goast</a></b> · pedal · v3<br>Six strings, tubes or bars ring together on a chord, excited by what you play, after the Kinotone Ghosts.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/goast/goast.pack">Download</a></td>
+<td><b><a href="goast/README.md">goast</a></b> · pedal · v3<br>Six strings, tubes or bars ring together on a chord, excited by what you play. Inspired by the Kinotone Ghosts.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/goast/goast.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="sparx/README.md"><img src="sparx/picture.png" width="150" alt="sparx"></a></td>
 <td><a href="sparx/README.md"><img src="sparx/images/page.png" width="320" alt="sparx on the OP-1 Field"></a></td>
-<td><b><a href="sparx/README.md">sparx</a></b> · pedal · v3<br>A stereo drive that folds: soft clip into a wavefolder into a resonant filter (low, band, high, notch), moved by an envelope follower and an LFO, with a spark on the blue knob, after the Kinotone Sparks.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/sparx/sparx.pack">Download</a></td>
+<td><b><a href="sparx/README.md">sparx</a></b> · pedal · v3<br>A stereo drive that folds: soft clip into a wavefolder into a resonant filter (low, band, high, notch), moved by an envelope follower and an LFO, with a spark on the blue knob. Inspired by the Kinotone Sparks.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/sparx/sparx.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="bluup/README.md"><img src="bluup/picture.png" width="150" alt="bluup"></a></td>

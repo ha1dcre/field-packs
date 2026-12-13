@@ -2,7 +2,7 @@
 
 Two channels side by side. The wet channel is a reverb, a delay or a slip (heads that read what you just played back slower, faster or backward). Next to it a micro-looper listens all the time: push the blue knob and it plays back the last moment it heard, following your playing, at tape speeds forward and backward, or stretched. A clock sets the sample rate of both at once, in musical steps, so delays grow longer and darker and a loop slows and drops in pitch. muud runs on the OP-1 Field with Open Field and OS 1.7.3, in stereo.
 
-Made after the Chase Bliss MOOD MKII; not affiliated with Chase Bliss Audio.
+Inspired by the Chase Bliss MOOD MKII. Independent of Chase Bliss Audio.
 
 ## Install
 

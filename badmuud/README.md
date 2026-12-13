@@ -2,7 +2,7 @@
 
 A dark, grumpy spatial effect and an always-listening micro-looper for Open Field on the OP-1 Field (OS 1.7.3). Soup, Relay and Flip shape the wet channel. Mask, Radio and Burst rearrange the loop. Glue drives the two channels together, and Clock slows them both in steps. Everything sounds a little broken, like worn tape and a cheap radio. Glue and Modify set how broken.
 
-made after the Chase Bliss Bad Mood; not affiliated with Chase Bliss Audio
+Inspired by the Chase Bliss Bad Mood. Independent of Chase Bliss Audio.
 
 ## Install and open
 

@@ -2,7 +2,7 @@
 
 A drive that folds. Your sound is driven in stereo into a soft clip that turns, as you raise the fold, into a wavefolder of up to four stages, and then through a resonant filter (low-pass, band-pass, high-pass or notch). An envelope follower and an LFO move the filter and the fold with your playing; the LFO's right side can run ahead of its left, so the filter moves apart in stereo. Hold the blue knob for a spark: the filter flies open and the sound folds and drives harder until you let go. sparx runs on the OP-1 Field with Open Field and OS 1.7.3.
 
-Made after the Kinotone Sparks; not affiliated with Kinotone. Its synth voice is left out.
+Inspired by the Kinotone Sparks. Independent of Kinotone. Its synth voice is left out.
 
 ## Install
 

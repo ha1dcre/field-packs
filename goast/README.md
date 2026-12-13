@@ -2,7 +2,7 @@
 
 goast is a six-voice chordal resonator for the OP-1 Field. Play a note, beat or recorded sound into it and six tuned strings, tubes or bars ring along. Every hit and note sets the whole chord ringing, even when the notes you play are not in it, and quiet playing is lifted so that it still rings. You hear the ring of the voices, not a copy of your sound, so at mix 50 the chord sits clearly next to the dry sound. A ceiling that follows your playing keeps the ring from jumping out on a matching note and keeps the sum in range. The voices alternate across the stereo field and share a little of their sound with the other side.
 
-made after the Kinotone Ghosts; not affiliated with Kinotone
+Inspired by the Kinotone Ghosts. Independent of Kinotone.
 
 ## Install
 

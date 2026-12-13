@@ -2,7 +2,7 @@
 
 An effect with two channels that listen to what you play. **Glitch** grabs a fragment of each note and repeats it, stutters it and turns it around. **Freeze** holds a grain of the sound as a drone under it. An envelope follower hears the notes start, so both channels follow your playing with no tempo to set. ward runs on the OP-1 Field with Open Field and OS 1.7.3, in stereo.
 
-Made after the Chase Bliss Onward; not affiliated with Chase Bliss Audio.
+Inspired by the Chase Bliss Onward. Independent of Chase Bliss Audio.
 
 ## Install
 
