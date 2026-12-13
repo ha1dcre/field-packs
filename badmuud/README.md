@@ -17,6 +17,8 @@ bad muud rides **delay**, the stock delay effect. It can sit on the master with 
 
 The four corners read like muud's, ward's and lozzy's: a heading in the knob's colour over a large thin value, with the modes in one line under the picture. In the middle a grumpy old radio plays along. Every note squashes it and kicks its aerial, which also wobbles with the input level. The speaker grille opens with the wet sound and spits static. Soup blows smoke rings, Relay drops a ball that bounces once per repeat, and Flip throws sparks up and down, wider for a wider pitch pair. Catch a loop and the radio puffs up and flashes red. Overdub keeps it red and scowling. Switch the effect off and it falls asleep.
 
+On the effect screen, press **Shift + Help** to open or close the guide. Turn **Blue** to change pages. **Help** opens the Field’s own help.
+
 ## Controls
 
 | Knob | Turn | Shift + turn | Click | Shift + click |

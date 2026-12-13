@@ -16,6 +16,8 @@ lozzy stands in the effect list after the stock effects. On a synth or drum soun
 
 ![lozzy's page while playing: an MP3 player dancing, its spectrum on the screen, earbuds on their cables](images/page.png)
 
+On the effect screen, press **Shift + Help** to open or close the guide. Turn **Blue** to change pages. **Help** opens the Field’s own help.
+
 ## The knobs
 
 | Knob | Alone | With shift | Clicked | Pressed and held |

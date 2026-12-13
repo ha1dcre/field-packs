@@ -14,6 +14,8 @@ Hold `Shift` and press `T3` on a synth or drum sound to open the effect list. Ch
 
 ![The ghost choir in strings hats under the chord's sign](images/page.png)
 
+On the effect screen, press **Shift + Help** to open or close the guide. Turn **Blue** to change pages. **Help** opens the Field’s own help.
+
 ## The knobs
 
 | Knob | Alone | With Shift | Click |

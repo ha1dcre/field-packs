@@ -16,6 +16,8 @@ muud stands in the effect list after the stock effects. On a synth or drum sound
 
 ![muud's page while playing: the radio sings with the reverb's rings, the record player listens](images/page.png)
 
+On the effect screen, press **Shift + Help** to open or close the guide. Turn **Blue** to change pages. **Help** opens the Field’s own help.
+
 ## The knobs
 
 | Knob | Alone | With shift | Clicked | Pushed down |

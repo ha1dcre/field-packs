@@ -16,6 +16,8 @@ sparx stands in the effect list between punch and spring. On a synth or drum sou
 
 ![sparx's page while playing: the plug grinning on its cable, the folded wave as a snake beside it, the filter as a sieve](images/page.png)
 
+On the effect screen, press **Shift + Help** to open or close the guide. Turn **Blue** to change pages. **Help** opens the Field’s own help.
+
 ## The knobs
 
 | Knob | Alone | With shift | Clicked | Pushed down |
