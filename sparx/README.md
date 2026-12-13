@@ -63,3 +63,5 @@ The v2 fixes were checked on the OP-1 Field and in the emulator. Host tests cove
 Page and input handling adapted from [genloss](https://github.com/Rphljng/op1-field-packs) by rphljng (MIT); its licence is in [LICENSE-genloss.txt](LICENSE-genloss.txt). The sound engine is sparx's own, written from public descriptions of the Sparks only.
 
 sparx is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
+
+Use Shift + Help for the Boost and filter controls.

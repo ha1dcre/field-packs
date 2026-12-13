@@ -1,26 +1,33 @@
 {
- "changes": [
-  {
-   "version": 2,
-   "date": "2026-12-13",
-   "items": [
-    "Press Shift + Help on the effect screen for the built-in guide. Blue changes pages and plain Help opens the Field help.",
-    "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots."
-   ]
-  },
-  {
-   "version": 1,
-   "date": "2026-12-08",
-   "items": [
-    "First version: an effect after the Chase Bliss Onward, riding the delay slot.",
-    "Glitch repeats a fragment of what you play; freeze holds a grain of it as a drone.",
-    "Blue size, ochre sustain, grey error, red mix; with shift sense, octave, texture, blend.",
-    "Click ochre for the fade, grey for the error's kind, red for vibrato or chorus.",
-    "Errors bend the sound but never stop it: timing moves repeats, vector turns them, condition dips softly.",
-    "Each repeat fades into the next, so repeats join without a gap, also where an error or a new note cuts one short.",
-    "Hold the blue knob down to grab: the repeat and the freeze hold until you let go.",
-    "A page of its own: a crystal ball where each repeat circles as a kaleidoscope copy, errors crack the glass and the freeze frosts it over."
-   ]
-  }
- ]
+  "changes": [
+    {
+      "version": 3,
+      "date": "2026-12-13",
+      "items": [
+        "The five input lights fall more slowly, making transients easier to read against the threshold ring."
+      ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-13",
+      "items": [
+        "Press Shift + Help on the effect screen for the built-in guide. Blue changes pages and plain Help opens the Field help.",
+        "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots."
+      ]
+    },
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "items": [
+        "First version: an effect after the Chase Bliss Onward, riding the delay slot.",
+        "Glitch repeats a fragment of what you play; freeze holds a grain of it as a drone.",
+        "Blue size, ochre sustain, grey error, red mix; with shift sense, octave, texture, blend.",
+        "Click ochre for the fade, grey for the error's kind, red for vibrato or chorus.",
+        "Errors bend the sound but never stop it: timing moves repeats, vector turns them, condition dips softly.",
+        "Each repeat fades into the next, so repeats join without a gap, also where an error or a new note cuts one short.",
+        "Hold the blue knob down to grab: the repeat and the freeze hold until you let go.",
+        "A page of its own: a crystal ball where each repeat circles as a kaleidoscope copy, errors crack the glass and the freeze frosts it over."
+      ]
+    }
+  ]
 }

@@ -55,3 +55,5 @@ The v2 fixes were checked on the OP-1 Field and in the emulator. Host tests cove
 Page and input handling adapted from [genloss](https://github.com/Rphljng/op1-field-packs) by rphljng (MIT); its licence is in [LICENSE-genloss.txt](LICENSE-genloss.txt). The sound engine is lozzy's own, written from public descriptions of the Lossy only.
 
 lozzy is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
+
+Set Mix to 0 for direct dry monitoring. Above 0, the dry signal is delayed to match the processed signal.

@@ -18,13 +18,21 @@ muud stands in the effect list after the stock effects. On a synth or drum sound
 
 On the effect screen, press **Shift + Help** to open or close the guide. Turn **Blue** to change pages. **Help** opens the Field’s own help.
 
+## Gain Settings
+
+On the effect screen, press **Shift + Help**. Turn **Red** left for **Classic** or right for **Balanced**. The underlined mode applies immediately and is saved with the sound or master. Press **Shift + Help** again to return. Turn **Blue** to browse the rest of the guide.
+
+Classic is the default and preserves the original levels. Balanced shares the output level between the live signal and the loop, which smooths catches and releases. Mix 100 stays fully wet in Muud. With Mix and Blend at 100, releasing the loop fades to silence.
+
+![Gain Settings with Balanced selected](images/gain.png)
+
 ## The knobs
 
 | Knob | Alone | With shift | Clicked | Pushed down |
 |---|---|---|---|---|
 | Blue | **Time**: reverb decay, delay time (15 ms to 1 s) or slip grain (25 to 330 ms) | **Clock**: the sample rate of both channels: 1/4, 1/3, 1/2, 2/3, 3/4 or full | - | **Loop**: catches the last `length` and plays it; a short push lets it go; held down while it plays, overdub |
 | Ochre | **Modify**: reverb damping (bright to dark), delay feedback (up to long, saturating repeats) or slip speed (-2, -1, -1/2, 1/2, 3/2, 2) | **Loop mod**: env: the loop follows (over 50) or ducks under (under 50) your playing; tape: the speed (-2, -1, -1/2, 1/2, 1, 3/2, 2); stretch: how fast it moves through the loop (0 holds a moment) | **Wet**: reverb, delay or slip | - |
-| Grey | **Length**: the loop, 100 ms to 3 s (longer at a slower clock) | **Blend**: the wet channel against the loop, both full at 50 | **Loop**: env, tape or stretch | - |
+| Grey | **Length**: the loop, 100 ms to 3 s (longer at a slower clock) | **Blend**: the wet channel against the loop, both full at 50 in Classic and equally blended in Balanced | **Loop**: env, tape or stretch | - |
 | Red | **Mix**: the dry sound full up to 50, the effect full from 50 | **Tone**: a low-pass on both channels, open at 100 | **Route**: in (both hear your playing), loop>wet (the loop plays into the wet channel), wet>loop (the looper listens to the wet channel) | - |
 
 `Shift` with a click goes one step back. Clock, loop mod, blend, tone and the three clicked choices are kept with the sound (and the master) and come back after a restart.
@@ -64,3 +72,5 @@ The v2 fixes were checked on the OP-1 Field and in the emulator. Host tests cove
 Page and input handling adapted from [genloss](https://github.com/Rphljng/op1-field-packs) by rphljng (MIT); its licence is in [LICENSE-genloss.txt](LICENSE-genloss.txt). The sound engine is muud's own, written from public descriptions of the MOOD MKII only.
 
 muud is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
+
+The Classic and Balanced builds were checked on the OP-1 Field.

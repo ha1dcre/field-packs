@@ -1,27 +1,34 @@
 {
- "changes": [
-  {
-   "version": 2,
-   "date": "2026-12-13",
-   "items": [
-    "Press Shift + Help on the effect screen for the built-in guide. Blue changes pages and plain Help opens the Field help.",
-    "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots.",
-    "Fixed undefined fixed-point audio arithmetic. The v2 audio output matches v1 in the host checks."
-   ]
-  },
-  {
-   "version": 1,
-   "date": "2026-12-08",
-   "items": [
-    "First version: an effect after the Chase Bliss x Goodhertz Lossy, riding the delay slot.",
-    "An MP3-style transform codec on the mid: masking threshold, lines zeroed under it, coarse quantising, top 16 to 4 kHz; washy, never bitcrushed. 34.8 ms late.",
-    "Sounds saved with lozzy while it stood on phone play phone switched off; pick lozzy on them again.",
-    "Blue loss, ochre filter, grey packets, red mix; with shift speed, global, jitter, gate.",
-    "Click ochre for the kind, grey for what a lost packet does, red for how the freeze holds.",
-    "A lost packet never drops out: drop comes in faint, repeat plays the lines of two hops before (up to 23 ms), bands keep the loudest.",
-    "Hold the blue knob down to freeze the sound going into the codec; moment, latch or follow.",
-    "Its page is an MP3 player that dances to the playing: a squinting face, a spectrum with holes, a HOLD switch for the freeze."
-   ]
-  }
- ]
+  "changes": [
+    {
+      "version": 3,
+      "date": "2026-12-13",
+      "items": [
+        "Mix 0 passes the dry signal directly. At values above zero the dry signal is aligned with the processed signal."
+      ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-13",
+      "items": [
+        "Press Shift + Help on the effect screen for the built-in guide. Blue changes pages and plain Help opens the Field help.",
+        "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots.",
+        "Fixed undefined fixed-point audio arithmetic. The v2 audio output matches v1 in the host checks."
+      ]
+    },
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "items": [
+        "First version: an effect after the Chase Bliss x Goodhertz Lossy, riding the delay slot.",
+        "An MP3-style transform codec on the mid: masking threshold, lines zeroed under it, coarse quantising, top 16 to 4 kHz; washy, never bitcrushed. 34.8 ms late.",
+        "Sounds saved with lozzy while it stood on phone play phone switched off; pick lozzy on them again.",
+        "Blue loss, ochre filter, grey packets, red mix; with shift speed, global, jitter, gate.",
+        "Click ochre for the kind, grey for what a lost packet does, red for how the freeze holds.",
+        "A lost packet never drops out: drop comes in faint, repeat plays the lines of two hops before (up to 23 ms), bands keep the loudest.",
+        "Hold the blue knob down to freeze the sound going into the codec; moment, latch or follow.",
+        "Its page is an MP3 player that dances to the playing: a squinting face, a spectrum with holes, a HOLD switch for the freeze."
+      ]
+    }
+  ]
 }

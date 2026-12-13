@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "version": 3,
+      "date": "2026-12-13",
+      "items": [
+        "Brighter brackets show the active loop edges. A cap marks the selected head in the Tape display."
+      ]
+    },
+    {
       "version": 2,
       "date": "2026-12-12",
       "items": [

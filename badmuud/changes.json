@@ -1,6 +1,15 @@
 {
   "changes": [
     {
+      "version": 3,
+      "date": "2026-12-13",
+      "items": [
+        "Shift + Help opens Gain Settings. Turn Red left for Classic or right for Balanced. Each sound and the master remember the choice.",
+        "Classic preserves the original gain behaviour. Balanced smooths the level while catching and releasing a loop and trims the output of Glue.",
+        "Hold Shift and click Red to cycle the Glue steps. The shifted page names Off, Warm, Hot and Ruin."
+      ]
+    },
+    {
       "version": 2,
       "date": "2026-12-13",
       "items": [

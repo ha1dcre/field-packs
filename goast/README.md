@@ -50,3 +50,5 @@ The v2 fixes were checked on the OP-1 Field and in the emulator. Host tests cove
 Page and input handling adapted from genloss by rphljng (MIT). [genloss](https://github.com/Rphljng/op1-field-packs) · [MIT licence](LICENSE-genloss.txt)
 
 goast is an original sound engine distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
+
+Step and Fifth offsets follow the sound or master when you save and recall it. Earlier saved sounds start with both offsets at zero.

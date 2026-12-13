@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "version": 5,
+      "date": "2026-12-13",
+      "items": [
+        "In Big view at overview zoom, unselected lanes group two display pixels per peak during playback. Stop or select a lane to see it at full detail. The recording lane keeps full detail."
+      ]
+    }
+  ]
+}

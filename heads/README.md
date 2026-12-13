@@ -130,3 +130,5 @@ Head settings, own loop points and whether they loop, volumes, jump amounts, gra
 
 - 8 Tracks v21: eight heads. Tracks 5–8 are silenced and heard through 8 Tracks' own track gain; their level, pan and mute come from 8 Tracks.
 - HEADS silences a track through Open Field's tape gain, the same list sidechain and other packs join. Their lowering still applies to tracks with a neutral head; a track with a head of its own is played by the head, which they do not lower.
+
+The selected head has a cap on the Tape display. Bright brackets mark the active loop edges.

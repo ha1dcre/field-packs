@@ -260,3 +260,7 @@ For **Separate**, install Open Field's **8 tracks** pack and turn Tape's loop of
 - **Sound budget**. v31 reserves 24% less DSP at startup. WAV slots load as needed.
 - **FX DRY** on a track: XYZ bypasses its effect for a while under high load. Mix shows the DSP load and voices.
 - **Back up a project**: the tape, and its XYZ data under `user/pf/patterntracks/`. Add **XYZ Sequences** and **XYZ Samples** for shared slots and your WAVs.
+
+## Dense patterns
+
+XYZ v32 reduces processing work in busy patterns and keeps the 67,000-cycle reservation. On **Sound**, press **T2** again to open or close Details. Grey click is also available.

@@ -19,13 +19,21 @@ The four corners read like muud's, ward's and lozzy's: a heading in the knob's c
 
 On the effect screen, press **Shift + Help** to open or close the guide. Turn **Blue** to change pages. **Help** opens the Field’s own help.
 
+## Gain Settings
+
+On the effect screen, press **Shift + Help**. Turn **Red** left for **Classic** or right for **Balanced**. The underlined mode applies immediately and is saved with the sound or master. Press **Shift + Help** again to return. Turn **Blue** to browse the rest of the guide.
+
+Classic is the default and preserves the original levels. Balanced shares the output level between the live signal and the loop, which smooths catches and releases. Balanced also trims the level after Glue saturation. Bad Muud keeps some live signal in the effect mix.
+
+![Gain Settings with Balanced selected](images/gain.png)
+
 ## Controls
 
 | Knob | Turn | Shift + turn | Click | Shift + click |
 |---|---|---|---|---|
 | Blue | **Time** · Soup decay, 15 ms to 1 s of Relay, or 25 to 330 ms Flip grains | **Clock** · ¼, ⅓, ½, ⅔, ¾ or full speed | Catch or release | |
 | Ochre | **Modify** · Soup damping and crush, Relay feedback, or Flip pitch pair, and the depth of the wow | **Loop Modify** · Mask depth, Radio station, or Burst repeats | Next wet mode | Previous wet mode |
-| Grey | **Length** · 100 ms to 3 s at full Clock | **Blend** · wet channel to loop, both up at the middle | Next loop mode | Previous loop mode |
+| Grey | **Length** · 100 ms to 3 s at full Clock | **Blend** · wet channel to loop, both up at the middle in Classic and equally blended in Balanced | Next loop mode | Previous loop mode |
 | Red | **Mix** · dry to effect | **Tone** · dark to open | Next route | Glue Off → Warm → Hot → Ruin |
 
 Press blue to catch what just played. A short press releases a playing loop with a fade. Hold blue on a playing loop to overdub. The red-knob route selects **IN** for parallel processing, **LOOP>WET** to send the loop into the spatial channel, or **WET>LOOP** to record the spatial channel into the loop. Clock also changes the effective delay and loop lengths. The lower the Clock, the more its rate wanders, so slow settings sound worn and unsteady. A little live signal remains in the wet mix to carry notes while the delay fills or a mode changes.
@@ -63,3 +71,5 @@ Every station sounds like an AM radio: a narrow band, a mains hum and static tha
 The v2 fixes were checked on the OP-1 Field and in the emulator. Host tests cover save retries and compare the audio output with v1.
 
 The pack builds on muud and includes code adapted from genloss by rphljng under the MIT license. [MIT license](LICENSE-genloss.txt)
+
+The Classic and Balanced builds were checked on the OP-1 Field.

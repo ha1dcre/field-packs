@@ -65,3 +65,5 @@ Tested on OS 1.7.3 with Open Field 0.46 (base 67) and 0.48 (base 72). HEADS work
 If you installed `head.pack`, replace it with `heads.pack`. Both use the same saved tape settings. HEADS starts off after a restart or tape change.
 
 [Read the full HEADS guide](https://github.com/ha1dcre/field-packs/blob/main/heads/README.md)
+
+The selected head has a cap on the Tape display. Bright brackets mark the active loop edges.

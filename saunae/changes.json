@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-13",
+      "items": [
+        "First release. A tempo-synced pitch-bending delay with Root, A and B, glide, manual stepping and an animated sauna heater."
+      ]
+    }
+  ]
+}

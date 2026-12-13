@@ -1,27 +1,34 @@
 {
- "changes": [
-  {
-   "version": 2,
-   "date": "2026-12-13",
-   "items": [
-    "Press Shift + Help on the effect screen for the built-in guide. Blue changes pages and plain Help opens the Field help.",
-    "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots.",
-    "Fixed undefined fixed-point audio arithmetic. The v2 audio output matches v1 in the host checks."
-   ]
-  },
-  {
-   "version": 1,
-   "date": "2026-12-08",
-   "items": [
-    "First version: an effect after the Kinotone Sparks, standing on the delay slot.",
-    "Sounds saved with sparx while it stood on nitro play nitro switched off; pick sparx on them again.",
-    "Stereo drive into a soft clip and a four-stage wavefolder, then a resonant filter (low, band, high, notch) moved by an envelope and an LFO.",
-    "Blue drive, ochre fold, grey cutoff, red mix; with shift reso, mod, rate, spin.",
-    "Click ochre for the fold shape, grey for the filter, red for the source (env, LFO, both).",
-    "Hold the blue knob for a spark: the filter opens, the fold and drive rise.",
-    "Its page: a plug creature that grins with the drive, the folded wave as a rubber snake, the filter as a sieve; the spark makes its hair stand on end.",
-    "Turning reso (or cutoff, fold, drive) while playing no longer crackles: the filter, fold and output level now glide sample by sample."
-   ]
-  }
- ]
+  "changes": [
+    {
+      "version": 3,
+      "date": "2026-12-13",
+      "items": [
+        "The onboard guide explains the Boost and filter controls. Audio processing is unchanged."
+      ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-13",
+      "items": [
+        "Press Shift + Help on the effect screen for the built-in guide. Blue changes pages and plain Help opens the Field help.",
+        "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots.",
+        "Fixed undefined fixed-point audio arithmetic. The v2 audio output matches v1 in the host checks."
+      ]
+    },
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "items": [
+        "First version: an effect after the Kinotone Sparks, standing on the delay slot.",
+        "Sounds saved with sparx while it stood on nitro play nitro switched off; pick sparx on them again.",
+        "Stereo drive into a soft clip and a four-stage wavefolder, then a resonant filter (low, band, high, notch) moved by an envelope and an LFO.",
+        "Blue drive, ochre fold, grey cutoff, red mix; with shift reso, mod, rate, spin.",
+        "Click ochre for the fold shape, grey for the filter, red for the source (env, LFO, both).",
+        "Hold the blue knob for a spark: the filter opens, the fold and drive rise.",
+        "Its page: a plug creature that grins with the drive, the folded wave as a rubber snake, the filter as a sieve; the spark makes its hair stand on end.",
+        "Turning reso (or cutoff, fold, drive) while playing no longer crackles: the filter, fold and output level now glide sample by sample."
+      ]
+    }
+  ]
 }

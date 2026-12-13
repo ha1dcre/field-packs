@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "version": 3,
+      "date": "2026-12-13",
+      "items": [
+        "Step and Fifth offsets are saved with the sound or master and restored when recalled. Saved sounds from earlier versions start with zero offsets."
+      ]
+    },
+    {
       "version": 2,
       "date": "2026-12-13",
       "items": [

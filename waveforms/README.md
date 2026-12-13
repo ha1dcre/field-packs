@@ -51,3 +51,7 @@ Tape Automation v11 or newer draws its notches over the waveform in Normal and T
 Emulator checks also covered live recording, cuts, lifts, drops, overdubs, and reopening an existing clip. Version 4 was checked in the emulator with four tracks and with 8 Tracks. The checks covered a 13-second take after an existing clip, an overdub inside a clip, a take on track 5, a restart that showed the saved waveform immediately, and the first opening of a tape with no saved waveform. Every view was also checked stopped and while recording, the saved view after a restart, and an earlier Tall setting carried over.
 
 Tape Waveforms is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
+
+## Big view during playback
+
+At overview zoom, background lanes group two display pixels per peak while Tape plays. Stop for full detail, or select any track to see its waveform at full detail immediately. The selected and recording lanes keep their detail.

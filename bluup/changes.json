@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-13",
+      "items": [
+        "First release. Stereo looper with four undo layers, four save slots and synced capture. Overdubbing keeps the monitoring balance steady. Twin Reels shows the motion and texture you choose."
+      ]
+    }
+  ]
+}

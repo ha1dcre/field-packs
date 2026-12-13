@@ -1,26 +1,35 @@
 {
- "changes": [
-  {
-   "version": 2,
-   "date": "2026-12-13",
-   "items": [
-    "Press Shift + Help on the effect screen for the built-in guide. Blue changes pages and plain Help opens the Field help.",
-    "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots.",
-    "Fixed undefined fixed-point audio arithmetic. The v2 audio output matches v1 in the host checks."
-   ]
-  },
-  {
-   "version": 1,
-   "date": "2026-12-08",
-   "items": [
-    "First version: an effect after the Chase Bliss MOOD MKII, standing on the delay slot.",
-    "Sounds saved with muud while it stood on spring play spring switched off; pick muud on them again.",
-    "A wet channel (reverb, delay or slip) and an always-listening micro-looper side by side.",
-    "Blue time, ochre modify, grey length, red mix; with shift clock, loop modify, blend, tone.",
-    "Click ochre for the wet mode, grey for the loop mode (env, tape, stretch), red for the route.",
-    "Push the blue knob to catch a loop, push again to let it go, hold to overdub.",
-    "A page of its own: a friendly radio sings the wet sound (rings, hopping notes, sparkles); the looper is a record player."
-   ]
-  }
- ]
+  "changes": [
+    {
+      "version": 3,
+      "date": "2026-12-13",
+      "items": [
+        "Shift + Help opens Gain Settings. Turn Red left for Classic or right for Balanced. Each sound and the master remember the choice.",
+        "Classic preserves the original gain behaviour. Balanced smooths the level while catching and releasing a loop. Mix 100 stays fully wet.",
+        "The overdub indicator stays off in Stretch mode."
+      ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-13",
+      "items": [
+        "Press Shift + Help on the effect screen for the built-in guide. Blue changes pages and plain Help opens the Field help.",
+        "Unsaved FX settings are retried per slot, so a busy save cannot drop an edit when you switch slots.",
+        "Fixed undefined fixed-point audio arithmetic. The v2 audio output matches v1 in the host checks."
+      ]
+    },
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "items": [
+        "First version: an effect after the Chase Bliss MOOD MKII, standing on the delay slot.",
+        "Sounds saved with muud while it stood on spring play spring switched off; pick muud on them again.",
+        "A wet channel (reverb, delay or slip) and an always-listening micro-looper side by side.",
+        "Blue time, ochre modify, grey length, red mix; with shift clock, loop modify, blend, tone.",
+        "Click ochre for the wet mode, grey for the loop mode (env, tape, stretch), red for the route.",
+        "Push the blue knob to catch a loop, push again to let it go, hold to overdub.",
+        "A page of its own: a friendly radio sings the wet sound (rings, hopping notes, sparkles); the looper is a record player."
+      ]
+    }
+  ]
 }

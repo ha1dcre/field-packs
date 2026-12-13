@@ -1,0 +1,12 @@
+{
+  "changes": [
+    {
+      "version": 32,
+      "date": "2026-12-13",
+      "items": [
+        "Dense patterns use less processing time while retaining the existing voice count, sound and 67,000-cycle reservation.",
+        "Press T2 again on Sound to open or close Details. Grey click still works."
+      ]
+    }
+  ]
+}
