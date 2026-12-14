@@ -2,10 +2,11 @@
   "changes": [
     {
       "version": 5,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "items": [
         "Big view groups two pixels per peak on background tracks during playback at overview zoom.",
-        "Stop or select a lane to see it at full detail. The recording lane keeps full detail."
+        "Stop or select a lane to see it at full detail. The recording lane keeps full detail.",
+        "Big reserves a footer below all tracks for the HEADS controls, leaving the timecode area clear."
       ]
     }
   ]

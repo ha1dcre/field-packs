@@ -2,9 +2,12 @@
   "changes": [
     {
       "version": 3,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "items": [
-        "Brighter brackets show the active loop edges. A cap marks the selected head in the Tape display."
+        "Brighter brackets show the active loop edges. A cap marks the selected head in the Tape display.",
+        "In and Out capture the Tape cursor or the moving head in Free Run without snapping to the grid.",
+        "Lift clears a head loop when no audio remains inside it. Set new points on the replacement recording.",
+        "Normal, Shift and Grain show labelled Field-font values. Free Run stays clear of the speed readout."
       ]
     },
     {

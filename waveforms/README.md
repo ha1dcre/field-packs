@@ -30,7 +30,9 @@ On the main Tape screen, click the leftmost dark-blue encoder to step to the nex
 - **Tall**: the selected lane is 29 pixels tall. Other tracks shrink to thin strips.
 - **All Small**: Tape's own layout, with a waveform in every track's lane.
 - **Focus**: every track shows its waveform, and the selected lane is 17 pixels tall.
-- **Big**: the reels and heads are hidden. The ruler moves up under the timecode, and all tracks share the rest of the screen as tall lanes.
+- **Big**: the reels are hidden. The ruler sits under the timecode, with a large waveform lane for each track.
+
+With HEADS enabled, its labelled controls sit beside the reels in Normal, Tall, All Small and Focus, and below the lanes in Big. Hold `shift` for the alternate controls or open Grain to see its four settings.
 
 The views work with four tracks and with 8 Tracks. The view is saved between restarts and is also available under **Settings → Packs → Waveforms → Edit height** (normal, tall, small, focus, big). A Normal or Tall setting from an earlier version carries over.
 
@@ -42,7 +44,7 @@ The views work with four tracks and with 8 Tracks. The view is saved between res
 
 ![Focus view](images/view-focus.png)
 
-![Big view: reels hidden, all tracks as tall lanes](images/view-big.png)
+![Big view in Free Run with HEADS values below all eight Waveforms lanes](images/view-big.png)
 
 ## Compatibility
 

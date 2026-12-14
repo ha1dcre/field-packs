@@ -33,13 +33,15 @@ Free Run plays every track with clips while the stock Tape position stays still.
 
 Click `ochre` twice quickly to roll the selected head's settings. Hold `shift` and click `blue` to switch that head off or on. Hold `shift` and click `red` to reset the head.
 
+The four colour-coded values are labelled next to the reels in Normal, Tall, All Small and Focus. In **Big**, they sit below the tracks. Hold `shift` to show fine Speed, Jump, Volume and fine Offset. Release it to return to the normal controls.
+
 ## Loop one track
 
 1. With HEADS on, select a Tape track. Use the Tape arrows to place the cursor at the start of the range and press Tape trick **1 (IN)**.
-2. Move the cursor to the end of the range and press Tape trick **2 (OUT)**. Both points snap to the nearest sixteenth. The first valid range turns the loop on and shows two marks on the selected track.
+2. Move the cursor to the end of the range and press Tape trick **2 (OUT)**. Each key captures the playhead position at the moment you press it. In stock playback it uses the Tape cursor. In Free Run it uses the selected track’s moving head. The first valid range turns the loop on and shows two marks.
 3. Press **Play** to hear it in Free Run. Tape trick **3 (loop)** toggles the loop and keeps both points.
 
-Moving either point keeps the current on/off setting. If you set Out earlier on the tape than In, the two positions swap. This also works at the start of the tape.
+Moving either point keeps the current on/off setting. If you set Out earlier on the tape than In, the two positions swap. If an edit removes all audio inside the loop, its old points clear. You can set a fresh range after recording again.
 
 To set the original Tape loop while HEADS is on, hold **Shift** when pressing **1 (IN)** or **2 (OUT)**. **Shift + 3 (loop)** toggles the Tape loop. The selected head keeps its own loop points and setting.
 

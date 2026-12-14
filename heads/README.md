@@ -21,11 +21,11 @@ On Tape, hold **Shift** and click the **ochre** knob to switch HEADS on or off. 
 
 ![The HEADS manual, pages 1 to 5, and the GRAIN page](images/manual.png)
 
-While HEADS is on, the four knobs set the head of the selected track. Select the track as always: T1–T4, or hold tape + T1–T4 for tracks 5–8. The selected head's values stand beside the reels in the Field's own letters, in knob order and each in its knob's colour: speed and pitch left of the left reel, mode and offset (in seconds) right of the right reel. Under a value is what its knob sets with shift: `off` under the speed, the jump amount under the pitch (ochre), the volume under the mode (grey), `loop` under the offset when the head has a loop of its own. Amounts at 0 % and volumes at 100 % are not shown. A head that is off shows its values faint. Whenever the reels are on screen (stock, 8 Tracks, every Tape Waveforms view but Big) the values stand in these corners; a second line that a track's lane would reach is left out. Only in a view without reels (Tape Waveforms' Big) do they stand in one line at the top, left and right of the timecode.
+While HEADS is on, the four knobs set the selected head. Press T1–T4 or hold Tape and press T1–T4 for tracks 5–8. The labelled values follow knob order and use the knob colours. With reels visible, speed and pitch sit on the left and mode and offset sit on the right. Hold **Shift** to show fine Speed, Jump, Volume and fine Offset.
 
-![Tape Waveforms' Big view: the values in one line at the top](images/big-view.png)
+In Tape Waveforms’ **Big** view, these values sit below the tracks in Field lettering. The small captions change when you hold **Shift** or open Grain. A bypassed head shows dim values. Track marks stay in the lanes.
 
-Head marks show only on a track's clips, and not while a track key is held (Tape's level screen). The Field's letters are wide, so the values go without names and ping-pong shows as `ping`.
+![Big view with the Shift controls below all eight tracks](images/big-view.png)
 
 | Knob | Turn | Shift + turn | Click | Shift + click |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ A head at 100 %, 0 semitones, FWD and offset 0, with no loop of its own, is neut
 ![Heads off both edges: arrows on tracks 1 and 3, track 2 in reverse on screen](images/marks.png)
 
 - **Volume** lowers what the head plays. On a neutral head it lowers the stock track itself, so it costs nothing.
-- **Own loop:** while HEADS is on, **loop in** and **loop out** (Tape trick keys 1 and 2) set the selected head's points on the nearest sixteenth. The first valid range turns the loop on automatically. The **loop** key (key 3) toggles it, and moving either point keeps the current on/off setting. An out before the in swaps them. A range shorter than 64 samples or pressing **loop** with no out point shows `no loop`. The head loops forward, in reverse or in ping-pong between its points. Two short marks show them in grey while the loop is on and faint while it is off. Shift + red click resets the head and clears its loop points. With HEADS off, the keys control the stock loop.
+- **Own loop:** while HEADS is on, **loop in** and **loop out** (Tape trick keys 1 and 2) capture the current playhead position when you press the key. In stock playback this is the Tape cursor. In Free Run it is the moving head of the selected track. The first valid range turns the loop on automatically. The **loop** key (key 3) toggles it, and moving either point keeps the current on/off setting. An out before the in swaps them. A range shorter than 64 samples or pressing **loop** with no out point shows `no loop`. The head loops forward, in reverse or in ping-pong between its points. If an edit removes all audio inside the head’s loop, its old points clear. A cut or overdub that leaves audio in the range preserves the points. Two short marks show them in grey while the loop is on and faint while it is off. Shift + red click resets the head and clears its loop points. With HEADS off, the keys control the stock loop.
 - **Tape loop:** while HEADS is on, hold **Shift** with IN or OUT to set the corresponding Tape loop point. **Shift + loop** toggles the Tape loop. Each head with its own loop on continues to use its own points.
 - **Dice** (two quick ochre clicks) rolls the head once: speed 50, 75, 100, 150 or 200 %, pitch 0, ±5, ±7 or ±12 semitones, a mode, and an offset of whole sixteenths. Volume, own loop and jump stay. It costs nothing while it plays: it only sets the knobs' values.
 - **Jump** (shift + ochre turn): on every sixteenth of the tape's tempo the head jumps, with that chance, to a random sixteenth inside its loop (its own loop, else the stock loop, else the recorded part of the track), with a short crossfade. At 0 % the head plays on as set. With many heads jumping at once, each step at most one jump lands on a part of the tape not read yet; the others land on parts already read, or play on for that step, so the disk keeps up.
@@ -60,13 +60,13 @@ While the tape key is held, the knobs stay with 8 Tracks (volume and pan of the 
 
 Each head plays two grains at once, half a grain apart, each shaped by a smooth (Hann) window, so together they hold the level: no gaps and no jumps where one grain ends and the next begins. Each new grain starts where the head is (plus its scatter) and is lined up with the grain sounding at full, so the two do not cancel. Each grain reads at its own rate: the head's speed and pitch times the grain pitch. Without scatter and grain pitch the grains play exactly the plain head; scatter smears it in time, grain pitch shifts it, the mix sets how much of it you hear against the plain head. The grains follow the head's direction, loop and jumps.
 
-The page shows `grain` and the head number above the left reel and the four values in the knob corners in their colours (size and pitch left, scatter and mix right); in Tape Waveforms' Big, `grain` and the four values stand in the top line. A head with mix 0 shows them faint. T1–T8 still pick the head; the page stays open for the next head. Off the page, a head with grains shows `gr` and its mix under the mode. Mix 0 is the plain head, sample for sample. The dice sets light grains (mix 25 or 50) one roll in four.
+The page shows `grain` and the head number above the left reel, with size and pitch on the left and scatter and mix on the right. In **Big**, the Grain controls are labelled below the tracks. T1–T8 still select the head. Mix at 0% plays the plain head. The dice sets light grains (mix 25 or 50) one roll in four.
 
-![The GRAIN page while playing: in the corners (8 Tracks + Waveforms) and in Big's top line](images/grain-page.png)
+![The labelled Grain controls in Big view](images/grain-page.png)
 
 ### The musical grid
 
-The grid is the tempo's sixteenth (TE's tempo, as the stock tape's bars and beats count it from the tape's start): four to a beat. Coarse speed turns step through musical ratios, coarse offset turns move in sixteenths, the own loop's points land on sixteenths, the dice rolls offsets in sixteenths and musical speeds, and jumps land on sixteenths on each sixteenth. So heads stay in phase with the beat across bars: a 1-bar own loop at 2 plays twice a bar, an offset of a beat stays a beat. ⅔ and 4⁄3 are rounded to the speed's resolution (0.2 % and 0.1 % off) and drift slowly; the other ratios are exact. Shift + turn is free of the grid (fine speed, 1 ms offset). The grid is always on: there is no switch, shift is the way off it. A value set earlier or with shift snaps to the grid at the next coarse turn. When the tempo changes, values already set stay where they are.
+The grid is the tempo's sixteenth (TE's tempo, as the stock tape's bars and beats count it from the tape's start): four to a beat. Coarse speed turns step through musical ratios, coarse offset turns move in sixteenths, the dice rolls offsets in sixteenths and musical speeds, and jumps land on sixteenths on each sixteenth. So heads stay in phase with the beat across bars: a 1-bar own loop at 2 plays twice a bar, an offset of a beat stays a beat. ⅔ and 4⁄3 are rounded to the speed's resolution (0.2 % and 0.1 % off) and drift slowly; the other ratios are exact. Shift + turn is free of the grid (fine speed, 1 ms offset). Hold Shift for fine knob adjustments. In and Out always capture the playhead position directly. A value set earlier or with shift snaps to the grid at the next coarse turn. When the tempo changes, values already set stay where they are.
 
 ### Transport while HEADS is on
 
@@ -89,7 +89,7 @@ With HEADS off every key is stock, Play included. Stock's own shift + stop (it s
 
 While HEADS is on and the stock Tape is stopped, **Play** starts Free Run. Every recorded track plays through its own level, pan, mute and solo. With no active loop, a head starts at the Tape position if it is inside a clip. In a gap, it starts at the next clip in its playback direction. Outside the track's recorded range, it starts at the first clip, or the end of the last clip in reverse. The head's offset still applies. Moving the Tape position starts the heads again using the same rule.
 
-The stock Tape position stays still. `free` appears above the speed, or at the start of the top line in Tape Waveforms' Big view. Each head has its own moving mark. When the selected head has no loop points, faint marks show the start and end of its recording.
+The stock Tape position stays still. `free` appears below the left-hand controls in the reel views or at the left of the Big footer. Each head has its own moving mark. When the selected head has no loop points, faint marks show the start and end of its recording.
 
 - **Stop** ends free run with a short fade.
 - **Play** again restarts every head from where free run began (restart all).
