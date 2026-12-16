@@ -40,17 +40,17 @@ Effects inspired by guitar pedals: put one on a synth, the drums or the master l
 <tr>
 <td width="160"><a href="bluup/README.md"><img src="bluup/picture.png" width="150" alt="bluup"></a></td>
 <td><a href="bluup/README.md"><img src="bluup/images/page.png" width="320" alt="bluup on the OP-1 Field"></a></td>
-<td><b><a href="bluup/README.md">bluup</a></b> · pedal · v1<br>A synced stereo overdub looper with four undo steps and modifiers you can print into the loop. Inspired by the Chase Bliss Blooper.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/bluup/bluup.pack">Download</a></td>
+<td><b><a href="bluup/README.md">bluup</a></b> · pedal · v2<br>A synced stereo overdub looper with four undo steps and modifiers you can print into the loop. Inspired by the Chase Bliss Blooper.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/bluup/bluup.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="meet-water/README.md"><img src="meet-water/picture.png" width="150" alt="meet water"></a></td>
 <td><a href="meet-water/README.md"><img src="meet-water/images/page.png" width="320" alt="meet water on the OP-1 Field"></a></td>
-<td><b><a href="meet-water/README.md">meet water</a></b> · pedal · v1<br>Cassette drift and a touch-sensitive filter feed a dark stereo delay. Inspired by Fairfield Circuitry’s Shallow Water and Meet Maude.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/meet-water/meet-water.pack">Download</a></td>
+<td><b><a href="meet-water/README.md">meet water</a></b> · pedal · v2<br>Cassette drift and a touch-sensitive filter feed a dark stereo delay. Inspired by Fairfield Circuitry’s Shallow Water and Meet Maude.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/meet-water/meet-water.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="saunae/README.md"><img src="saunae/picture.png" width="150" alt="saunae"></a></td>
 <td><a href="saunae/README.md"><img src="saunae/images/page.png" width="320" alt="saunae on the OP-1 Field"></a></td>
-<td><b><a href="saunae/README.md">saunae</a></b> · pedal · v1<br>A synced pitch-bending delay with two programmable intervals, glide and manual stepping. Inspired by the Chase Bliss Thermae.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/saunae/saunae.pack">Download</a></td>
+<td><b><a href="saunae/README.md">saunae</a></b> · pedal · v2<br>A synced pitch-bending delay with two programmable intervals, glide and manual stepping. Inspired by the Chase Bliss Thermae.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/saunae/saunae.pack">Download</a></td>
 </tr>
 </table>
 

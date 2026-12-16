@@ -1,6 +1,14 @@
 {
   "changes": [
     {
+      "version": 2,
+      "date": "2026-12-17",
+      "items": [
+        "Shows its own page and shifted controls on fx train and Insert wagons, with its own settings per wagon.",
+        "Each bluup wagon keeps its own loop, so several wagons need more memory."
+      ]
+    },
+    {
       "version": 1,
       "date": "2026-12-13",
       "items": [
