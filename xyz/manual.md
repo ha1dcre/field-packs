@@ -4,6 +4,12 @@ An eight-track pattern sequencer. Eight scenes link patterns across eight tracks
 
 ![Steps with a recorded chord held for 15.75 steps](images/step-holds.png)
 
+## Before updating to v33
+
+Use Open Field 0.54 (base 82) or newer for captured sounds, WAVs and track delay.
+
+**Back up your tapes and XYZ data before updating.** XYZ v33 opens older projects and writes format 14. XYZ v32 cannot open a project saved by v33. Keep a copy of the original if you might switch back.
+
 ## Open XYZ
 
 `synth` or `drum`, then `shift` + `sequencer`
@@ -13,6 +19,12 @@ An eight-track pattern sequencer. Eight scenes link patterns across eight tracks
 3. Choose **XYZ** with `blue` and confirm with `sequencer`. The Field keeps the choice separately for Synth and Drum.
 
 The four pages sit on the tabs at the top: `T1` Steps, `T2` Sound, `T3` Scenes, `T4` Mix. Under them, an orange line appears only when something needs attention: **DSP OFF**, **TAPE OFF**, **SAVE ERROR**, **REC**, **SOLO** with the track, **ARMED**, a queued scene such as **SCENE > 3**, or **TEMP SAVE**.
+
+## Choose the interface
+
+Press `shift` + `com`, then `T1`. Under **Packs**, select **XYZ** and press `ochre`. Turn `orange` to choose **Classic** or **Play** under **Interface**. Classic is the default. The Field remembers your choice across projects.
+
+Play uses four icons for the same four pages. Bigger balls mean louder hits. The ball bounces on its step, the yellow bar follows playback and the white frame marks the edit cursor. Hold `help` to leave big text if you want to see the balls.
 
 ## Help and big text
 
@@ -70,6 +82,7 @@ Each pitch of a chord keeps its own velocity and length. `shift` + turn `blue` s
 `shift` + `help` on Steps or Pattern View, then turn `blue` for the tool
 
 - **Record**. Turn `ochre` for **Grid**, **50%** snap or **Played** timing. From stopped, click `orange` for a four-beat count-in and play. `stop` ends it. A step holds up to five pitches. Click `grey` to hear steps while scrubbing.
+- **Click**. In the Record tool, turn `orange` to choose **Whole Take** (default) or **Count In Only**. The first beat of each bar sounds higher. A note played in the last half beat of the count-in lands on step 1 and sounds on the downbeat. The click stays silent while Tape runs.
 - **Bar Edit**. Turn `ochre` for a bar. Click `grey` to put a copy right after it, turn `grey` to transpose, or use `←` `→` to swap whole bars. Click `orange` to go back.
 - **Rhythm**. Click `ochre` in Pattern View to open it directly. Turn `ochre` for hits and `grey` to rotate. Keys `1`–`8` toggle steps and the arrows switch banks. Click `orange` to keep it, or `blue` to cancel.
 
@@ -87,7 +100,7 @@ A new rhythm for the selected track. Melodic sounds get single notes from the ro
 
 - `blue` click for the Synth browser
 - `ochre` click to audition the sound
-- `grey` click for **Details**: built-in sounds, WAV slots and the captured patch
+- Press `T2` again or click `grey` to open or close **Details** for built-in sounds, WAV slots and the captured patch
 - `orange` click for the Drum browser
 
 In the Field's browser, `blue` picks the category and `ochre` the preset. Play to hear it, then press `sequencer` to give it to the XYZ track. Sampler presets come in as they are; drum kits keep their pad settings. A native synth is captured at six pitches, about two seconds each. The progress screen shows the track, the current note or drum pad, and when XYZ is saving.
@@ -95,6 +108,10 @@ In the Field's browser, `blue` picks the category and `ochre` the preset. Play t
 Hold `shift` for the key and scale: `blue` the root, `ochre` the scale, `grey` **NOTE**, **TRIAD** or **SEVENTH**.
 
 Your own WAVs go in **XYZ Samples** as `sample1.wav` to `sample8.wav`. Use 16-bit PCM at 44.1 kHz, up to two seconds each.
+
+## When opening a project
+
+On Steps, **WAIT RAM** means XYZ is waiting for memory. **LOAD** means it is loading saved sounds. **READY** appears briefly when the captures are available. For a complete first pass, wait for **READY** before pressing `play` if you see either loading message.
 
 ## WAV slices
 
@@ -228,6 +245,15 @@ Choose a slot with its key. Click `grey` to save, again to overwrite. To load, s
 
 `shift` + `1`–`8` mutes a track. Each strip's meter turns orange where the output clips. To duck a track, hold `shift`: turn `blue` for the track that pushes it down and `ochre` for the depth, 1–7.
 
+## Groove per track
+
+On `T4` Mix, select a track and click `orange` for Track FX. Hold `shift` while turning a knob.
+
+- `grey` sets **Swing** from 0 to 12. Turn fully left to **Song** to follow the swing on Mix.
+- `orange` sets **Feel**. **Push** plays early, **Lazy** plays late and **On Beat** removes the offset. Step timing and feel together stay within four ticks either way.
+
+Try **Lazy 2** on a snare and leave the kick **On Beat**. The project saves both settings.
+
 ## Record to Tape
 
 `rec` on Mix, or click `grey`
@@ -257,10 +283,6 @@ For **Separate**, install Open Field's **8 tracks** pack and turn Tape's loop of
 ## If something is wrong
 
 - **No sound**: check the track in Mix and audition it on Sound. **DSP OFF** means the pack did not load or the Open Field base is too old.
-- **Sound budget**. v31 reserves 24% less DSP at startup. WAV slots load as needed.
+- **Working memory**. XYZ requests memory for captures, WAVs and delay when needed. It releases it after ten seconds with the page closed, the sequencer off and no Tape batch running.
 - **FX DRY** on a track: XYZ bypasses its effect for a while under high load. Mix shows the DSP load and voices.
 - **Back up a project**: the tape, and its XYZ data under `user/pf/patterntracks/`. Add **XYZ Sequences** and **XYZ Samples** for shared slots and your WAVs.
-
-## Dense patterns
-
-XYZ v32 reduces processing work in busy patterns and keeps the 67,000-cycle reservation. On **Sound**, press **T2** again to open or close Details. Grey click is also available.

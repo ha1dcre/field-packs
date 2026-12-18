@@ -6,15 +6,25 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 ## Install through Open Field
 
-You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ was checked on an OP-1 Field and in the OP-1 Field emulator. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. Use **Open Field 0.54 (base 82)** or newer for captures, WAV samples and track delay. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
-1. [Download XYZ](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack).
+**Back up your tapes and XYZ data before updating.** XYZ v33 opens older projects and writes format 14. XYZ v32 cannot open a project saved by v33. Keep a copy of the original if you might switch back.
+
+1. [Download XYZ](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
 3. In Chrome, open the installer and click **Connect**. Under **Packs**, use **+** to add `XYZ.pack`. [Open Field installer](https://lap0573.github.io/open-field/)
 4. Send the changes, confirm with **T1** on the OP-1 Field, and wait for it to restart.
 5. Press **Synth** or **Drum**. Hold **Shift** and press **Sequencer**. Choose **XYZ** with **Blue** and confirm with **Sequencer**. The OP-1 Field saves the selection separately for Synth and Drum.
 
 Keeping the same filename lets the installer replace the previous `XYZ.pack`. If you still have `patterntracks.pack` installed, mark it for removal in the same installer session.
+
+## Classic or Play
+
+Press **Shift + COM**, then **T1**. Open **Packs**, select **XYZ** and press the ochre knob. Turn the orange knob to change **Interface**. The Field remembers the setting across projects and restarts.
+
+**Classic** is the default and shows numbered steps. **Play** uses four page icons and hides routine shortcuts. On Steps, each hit is a ball. Its size shows velocity and it bounces in time with playback. The white frame marks the step you are editing. The yellow bar follows the playhead, including rests. On Sound, the bars show velocity. Mix has wider meters with a line for the level setting.
+
+Large text takes priority over both layouts. Hold **Help** to switch back to the sixteen-step view.
 
 ## Help and display size
 
@@ -23,11 +33,11 @@ Keeping the same filename lets the installer replace the previous `XYZ.pack`. If
 | Tap **Help** and release | Open the manual at the current XYZ editor. Tap again to return to the same editor. |
 | Hold **Help** for **0.6 seconds** | Switch the size as soon as the hold registers. Release Help and keep editing. Hold again to switch back. |
 
-Every word on XYZ's screens is set in the OP-1 Field's own letters, and no two words ever overlap. XYZ starts in the standard layout. Large text stays active as you move between XYZ pages and tape projects during the session. **Steps**, **Piano Roll**, and **Pattern View** show eight steps at a time in large text. Pattern View still shows all eight tracks, and your pattern keeps its full length.
+Large text stays active as you move between XYZ pages and tape projects during the session. **Steps**, **Piano Roll**, and **Pattern View** show eight steps at a time in large text. Pattern View still shows all eight tracks, and your pattern keeps its full length.
 
 ![Large Steps view of the same track, showing steps 1–8 and the selected note and hold](images/steps-large.png)
 
-The four page tabs sit at the top of the screen. Under them, on the right, an orange line appears only when something needs attention: **DSP OFF**, **TAPE OFF**, **SAVE ERROR**, **REC**, **SOLO** with the track number, **ARMED**, a queued scene such as **SCENE > 3**, or **TEMP SAVE**.
+Below the tabs, XYZ shows important states such as **DSP OFF**, **TAPE OFF**, **SAVE ERROR**, **REC**, **SOLO** with the track number, **ARMED**, a queued scene such as **SCENE > 3**, or **TEMP SAVE**.
 
 ## Make your first pattern
 
@@ -69,6 +79,7 @@ Play the keyboard in **Preview** to try notes. Press **REC** to enter notes or c
 In **Steps** or **Pattern View**, press **Shift + Help**. Turn blue to choose a tool.
 
 - **Record**. Turn ochre to choose **Grid**, **50%** snap or **Played** timing. From stopped, click orange for a four-beat count-in and play your phrase. Stop to finish. Overlapping notes keep their own start and release. A step holds up to five pitches. Click grey to toggle step audition while scrubbing.
+- **Click**. In the Record tool, turn **Orange** to choose **Whole Take** (default) or **Count In Only**. The first beat of each bar sounds higher. A note played in the last half beat of the count-in lands on step 1 and sounds on the downbeat. The click stays silent while Tape runs.
 - **Bar Edit**. Turn ochre to select a bar. Click grey to insert a duplicate immediately after it, turn grey to transpose, or use the arrows to swap adjacent complete bars. A pattern can hold 64 steps. Click orange to return.
 - **Rhythm**. Open it directly with an **Ochre click** in Pattern View. Turn **Ochre** for the number of hits and **Gray** to rotate them. Use **1–8** to toggle individual steps and **← / →** to change banks. Play to hear the preview, click **Orange** to keep it or click **Blue** to restore the previous rhythm.
 
@@ -93,7 +104,13 @@ The capture screen shows the destination track, the current note or drum pad, an
 XYZ imports sampler presets and keeps pad settings for supported drum kits. Captured native synths use six sampled pitches with roughly two seconds of audio each. XYZ waits for the previous sound to decay before sampling the next pitch. Sustaining sounds use a crossfaded loop when you hold a note. Choose an older captured synth again in the browser to replace its shorter recording.
 
 - **Sound** plays one chromatic note per key. Hold **Shift** to audition and set the scale or chords. **Blue** selects the key, **Ochre** selects the scale, and **Gray** switches between `NOTE`, `TRIAD`, and `SEVENTH`.
-- Click **Gray** to open the built-in sounds and details. In **Sound**, hold **Shift** and click **Orange** to open the WAV slots. For WAV slots, **Ochre**, **Gray**, and **Orange** adjust attack, decay, and release when turned.
+- Press **T2** again or click **Gray** to open or close Details. In **Sound**, hold **Shift** and click **Orange** to open the WAV slots. For WAV slots, **Ochre**, **Gray**, and **Orange** adjust attack, decay, and release when turned.
+
+### Reloading saved sounds
+
+XYZ requests memory for captured sounds, WAVs and track delay as needed. When you reopen a project, XYZ requests the saved sounds together and gives priority to unmuted capture tracks in the current scene. On Steps, **WAIT RAM** means the base is preparing memory, **LOAD** means XYZ is loading saved sounds and **READY** confirms the captures are available.
+
+If you press **Play** immediately after powering on, a track may be silent until the first note after its sound loads. For a complete first pass, wait for **READY** if you see a loading message. XYZ releases its working memory ten seconds after you close its page, switch off its sequencer and finish any Tape batch.
 
 ### Slice a WAV on one track
 
@@ -232,7 +249,18 @@ Shared slots appear under **XYZ Sequences** as `sequence-01.xyz` through `sequen
 
 In **T4 Mix**, turn **Blue** for track level and **Ochre** for pan. Press **Shift + 1–8** to mute tracks. Click **Ochre** to solo the selected track, then click again on that track to clear solo. Solo is a monitoring control and Tape records using the selected routing mode. Click **Orange** to open Track FX. Turn **Blue** to pick an effect and **Ochre** for its wet level.
 
-Each strip shows the track's live level meter next to its level setting. The meter turns orange when the track reaches the output's clipping point. To duck a track, select it, hold **Shift** and turn **Blue** to choose the track that pushes it down. Turn **Ochre** with **Shift** for the depth, from 1 to 7. The ducked track dips by up to seven eighths while the other track plays, and its strip shows the dip in amber.
+Each strip shows the live meter and the track level setting. The meter turns orange when the track reaches the output's clipping point. To duck a track, select it, hold **Shift** and turn **Blue** to choose the track that pushes it down. Turn **Ochre** with **Shift** for the depth, from 1 to 7. The ducked track dips by up to seven eighths while the other track plays, and its strip shows the dip in amber.
+
+### Groove per track
+
+Turn **Orange** on Mix to set song swing. For a different groove on one track, select the track, click **Orange** to open Track FX and hold **Shift**.
+
+- Turn **Gray** for **Swing**. Choose 0–12 for the track or turn fully left to **Song** to follow the song setting.
+- Turn **Orange** for **Feel**. **Push 1–4** moves the track earlier, **Lazy 1–4** moves it later and **On Beat** clears the offset. Feel combines with each step’s timing, up to four ticks in either direction (about 20 ms at 120 BPM).
+
+Try a straight kick with a swung hi-hat and **Lazy 2** on the snare. The project saves each track’s settings.
+
+### Record to Tape
 
 Press **REC** in **Mix** or click **Gray** to open **Record to Tape**. Turn the first encoder (**Blue**) to select the recording mode.
 
@@ -268,17 +296,13 @@ Tap **Help** to open or close the guide for the current editor. **T1–T4** sele
 ![Large-text Help showing two step-entry instructions with their physical controls](images/help-large.png)
 
 - **No sound** — Check the track in the mixer and audition it on **Sound**. If XYZ displays `DSP OFF`, check that the pack loaded and that your Open Field base is compatible.
-- **Sound budget** — v31 reserves 24% less DSP at startup than v30. XYZ loads WAV slots as needed. The available budget also depends on the other sound packs installed.
+- **Sound memory unavailable** — Check that you have base 82 or newer. If other packs are using the remaining memory, free some memory and reopen XYZ after it has rested for ten seconds. The DSP reservation stays at 67,000 cycles.
 - **An effect goes dry** — `FX DRY` marks tracks where XYZ temporarily bypasses the track effect under high load. The mixer displays DSP load and voice count.
 - **Back up a project** — Back up the tape and its XYZ data under `user/pf/patterntracks/`. Include **XYZ Sequences** for shared slots and **XYZ Samples** for custom WAVs.
 - **Remove the pack** — Click **Remove** next to XYZ in the Open Field installer and confirm on the OP-1 Field. The data folders stay on the device.
 
 ## Download and licensing
 
-Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ-Manual.zip)
+Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ-Manual.zip)
 
 This repository hosts the manual and public pack download. The XYZ source code is private. Install Open Field separately as the pack runtime. [Open Field and its license](https://github.com/LaP0573/open-field)
-
-## Dense patterns
-
-XYZ v32 reduces processing work in busy patterns and keeps the 67,000-cycle reservation. On **Sound**, press **T2** again to open or close Details. Grey click is also available.

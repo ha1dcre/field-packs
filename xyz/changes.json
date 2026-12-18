@@ -1,6 +1,18 @@
 {
   "changes": [
     {
+      "version": 33,
+      "date": "2026-12-18",
+      "items": [
+        "Back up before updating. XYZ opens older projects, but v32 cannot reopen projects saved in v33.",
+        "Use Open Field 0.54 (base 82) or newer. Captures, WAVs and delay now request working memory on demand and release it after ten seconds of inactivity.",
+        "Captured tracks in the current scene load first when unmuted. On Steps, WAIT RAM, LOAD and READY show when saved sounds are available.",
+        "Choose Play under Settings > Packs > XYZ > Interface for bouncing steps sized by velocity. Classic remains the default.",
+        "Set swing and feel per track. On Mix, click orange for Track FX, then hold Shift and turn grey for Swing or orange for Feel.",
+        "In the Record tool, turn orange to keep the click through the take or just the count-in. Notes played in the last half beat land on step 1."
+      ]
+    },
+    {
       "version": 32,
       "date": "2026-12-13",
       "items": [

@@ -60,7 +60,7 @@ Effects inspired by guitar pedals: put one on a synth, the drums or the master l
 <tr>
 <td width="160"><a href="xyz/README.md"><img src="xyz/picture.png" width="150" alt="XYZ"></a></td>
 <td><a href="xyz/README.md"><img src="xyz/images/steps.png" width="320" alt="XYZ on the OP-1 Field"></a></td>
-<td><b><a href="xyz/README.md">XYZ</a></b> · sequencing · v32<br>Eight-track pattern sequencer with scenes, a piano roll, two banks of playable and recordable effects, and Tape recording.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack">Download</a></td>
+<td><b><a href="xyz/README.md">XYZ</a></b> · sequencing · v33<br>Eight-track sequencer with per-track groove, scenes, piano roll, performance FX and Tape recording. Choose Classic or Play in Settings.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="waveforms/README.md"><img src="waveforms/picture.png" width="150" alt="Tape Waveforms"></a></td>
