@@ -1,0 +1,12 @@
+{
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-23",
+      "items": [
+        "First release. Double-tap T1 to T4 on Tape to keep a track soloed; with 8 Tracks, hold tape for tracks 5 to 8.",
+        "A small s beside the track number shows the solo: orange on the soloed track, grey while another track is shown."
+      ]
+    }
+  ]
+}

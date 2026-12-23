@@ -73,6 +73,11 @@ Effects inspired by guitar pedals: put one on a synth, the drums or the master l
 <td><b><a href="heads/README.md">HEADS</a></b> · tape · v3<br>Independent playheads for all four or eight Tape tracks, with speed, pitch, reverse, loops, grains and Free Run.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/heads/heads.pack">Download</a></td>
 </tr>
 <tr>
+<td width="160"><a href="tape-solo/README.md"><img src="tape-solo/picture.png" width="150" alt="Tape Solo"></a></td>
+<td><a href="tape-solo/README.md"><img src="tape-solo/images/solo.png" width="320" alt="Tape Solo on the OP-1 Field"></a></td>
+<td><b><a href="tape-solo/README.md">Tape Solo</a></b> · tape · v1<br>Double-tap a track key on Tape to keep that track soloed, with tracks 5 to 8 through 8 Tracks.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/tape-solo/tape-solo.pack">Download</a></td>
+</tr>
+<tr>
 <td width="160"><a href="run4-field/README.md"><img src="run4-field/picture.png" width="150" alt="RUN4 FIELD"></a></td>
 <td><a href="run4-field/README.md"><img src="run4-field/images/tape.png" width="320" alt="RUN4 FIELD on the OP-1 Field"></a></td>
 <td><b><a href="run4-field/README.md">RUN4 FIELD</a></b> · tools · v4<br>Turns the OP-1 Field into a USB-MIDI controller for RUN4 on iPhone or iPad: pages, parameters, transport and keyboard.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/run4-field/RUN4-FIELD.pack">Download</a></td>
