@@ -6,7 +6,7 @@ HEADS gives every tape track a tape head of its own, inside the stock Tape page.
 
 ## Install
 
-Built for OS 1.7.3 with Open Field 0.46 (base 67). Also tested with Open Field 0.48 (base 72). Without other packs HEADS has four heads, one for each stock track. With [8 Tracks](https://github.com/LaP0573/open-field-packs/blob/main/8%20tracks/README.md) v21 it has eight.
+HEADS v4 needs OS 1.7.3 and Open Field 0.54 (base 82) or newer. On an older base it stays off and shows **update base**. Without other packs HEADS has four heads, one for each stock track. With [8 Tracks](https://github.com/LaP0573/open-field-packs/blob/main/8%20tracks/README.md) v21 it has eight.
 
 Add [heads.pack](heads.pack) with the [Open Field installer](https://lap0573.github.io/open-field/). If you installed `head.pack` or `fourhead.pack` earlier, remove it when you add HEADS. HEADS reads the tape settings saved by `head.pack` and the HEADS preview.
 
@@ -15,7 +15,7 @@ Add [heads.pack](heads.pack) with the [Open Field installer](https://lap0573.git
 
 ## Controls
 
-On Tape, hold **Shift** and click the **ochre** knob to switch HEADS on or off. **On**, every head's settings apply (speed, pitch, direction, offset, own loop, volume, jump, grain, free run) and the knobs set the selected head. **Off** is plain stock: every track plays from the stock head in the stock loop, no marks or values are shown, and the tape sounds exactly as without the pack. Switching off fades the heads out in 2.9 ms and ends free run. Off keeps every setting: on again, each head is back as it was. HEADS stays on when you leave Tape. After a restart or a tape change it starts off.
+On Tape, hold **Shift** and click the **ochre** knob to switch HEADS on or off. **On**, every head's settings apply (speed, pitch, direction, offset, own loop, volume, jump, grain, free run) and the knobs set the selected head. **Off** is plain stock: every track plays from the stock head in the stock loop, no marks or values are shown, and the tape sounds exactly as without the pack. Switching off fades the heads out in 2.9 ms and ends free run. Off keeps every setting: on again, each head is back as it was. HEADS requests about 3.24 MB for four tracks or 6.40 MB for eight tracks when switched on. It applies any keys and knob changes made during the short wait and releases the memory when switched off. If other packs hold the memory, it stays off and shows **no room**. HEADS stays on when you leave Tape. After a restart or a tape change it starts off.
 
 **Help** (the speech bubble key) on Tape while HEADS is on opens a five-page HEADS manual instead of Tape's help: the keys, the shift and click functions, loops and transport, the marks, and the GRAIN page. Each page shows its number (1/5 to 5/5) between two arrows top right: the blue knob turns the pages; help again, or play, stop or REC, closes it. With HEADS off, help is stock's.
 

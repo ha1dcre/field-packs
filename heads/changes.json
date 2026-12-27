@@ -1,6 +1,15 @@
 {
   "changes": [
     {
+      "version": 4,
+      "date": "2026-12-27",
+      "items": [
+        "Use Open Field base 82 or newer. HEADS requests working memory when switched on and releases it when switched off.",
+        "Four tracks use about 3.24 MB of working memory. Eight tracks use about 6.40 MB.",
+        "HEADS waits for the recorder to release audio pages before reading them again after Stop."
+      ]
+    },
+    {
       "version": 3,
       "date": "2026-12-14",
       "items": [

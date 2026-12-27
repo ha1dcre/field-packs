@@ -1,6 +1,14 @@
 {
   "changes": [
     {
+      "version": 6,
+      "date": "2026-12-27",
+      "items": [
+        "Waveforms keeps a smaller cache when away from Tape, freeing about 100 KB compared with v5.",
+        "On base 82 or newer it requests extra detail memory on Tape and gives it back after you leave. The overview stays available."
+      ]
+    },
+    {
       "version": 5,
       "date": "2026-12-14",
       "items": [

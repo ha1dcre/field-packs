@@ -62,7 +62,7 @@ Hold `shift` and click `grey` to open or close the GRAIN page for the selected h
 
 ## Compatibility
 
-Tested on OS 1.7.3 with Open Field 0.46 (base 67) and 0.48 (base 72). HEADS works with Tape Waveforms. Eight active grain heads in Big can slow the display.
+Needs OS 1.7.3 and Open Field 0.54 (base 82) or newer. HEADS requests about 3.24 MB for four tracks or 6.40 MB for eight tracks when switched on. It shows **no room** if the memory is unavailable. Switch HEADS off to release the memory. HEADS works with Tape Waveforms. Eight active grain heads in Big can slow the display.
 
 If you installed `head.pack`, replace it with `heads.pack`. Both use the same saved tape settings. HEADS starts off after a restart or tape change.
 

@@ -40,12 +40,12 @@ Effects inspired by guitar pedals: put one on a synth, the drums or the master l
 <tr>
 <td width="160"><a href="bluup/README.md"><img src="bluup/picture.png" width="150" alt="bluup"></a></td>
 <td><a href="bluup/README.md"><img src="bluup/images/page.png" width="320" alt="bluup on the OP-1 Field"></a></td>
-<td><b><a href="bluup/README.md">bluup</a></b> · pedal · v2<br>A synced stereo overdub looper with four undo steps and modifiers you can print into the loop. Inspired by the Chase Bliss Blooper.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/bluup/bluup.pack">Download</a></td>
+<td><b><a href="bluup/README.md">bluup</a></b> · pedal · v3<br>A synced stereo overdub looper with four undo steps and modifiers you can print into the loop. Inspired by the Chase Bliss Blooper.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/bluup/bluup.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="meet-water/README.md"><img src="meet-water/picture.png" width="150" alt="meet water"></a></td>
 <td><a href="meet-water/README.md"><img src="meet-water/images/page.png" width="320" alt="meet water on the OP-1 Field"></a></td>
-<td><b><a href="meet-water/README.md">meet water</a></b> · pedal · v2<br>Cassette drift and a touch-sensitive filter feed a dark stereo delay. Inspired by Fairfield Circuitry’s Shallow Water and Meet Maude.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/meet-water/meet-water.pack">Download</a></td>
+<td><b><a href="meet-water/README.md">meet water</a></b> · pedal · v3<br>Cassette drift and a touch-sensitive filter feed a dark stereo delay. Inspired by Fairfield Circuitry’s Shallow Water and Meet Maude.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/meet-water/meet-water.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="saunae/README.md"><img src="saunae/picture.png" width="150" alt="saunae"></a></td>
@@ -60,17 +60,17 @@ Effects inspired by guitar pedals: put one on a synth, the drums or the master l
 <tr>
 <td width="160"><a href="xyz/README.md"><img src="xyz/picture.png" width="150" alt="XYZ"></a></td>
 <td><a href="xyz/README.md"><img src="xyz/images/steps.png" width="320" alt="XYZ on the OP-1 Field"></a></td>
-<td><b><a href="xyz/README.md">XYZ</a></b> · sequencing · v33<br>Eight-track sequencer with per-track groove, scenes, piano roll, performance FX and Tape recording. Choose Classic or Play in Settings.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack">Download</a></td>
+<td><b><a href="xyz/README.md">XYZ</a></b> · sequencing · v34<br>Eight-track sequencer with per-track groove, scenes, piano roll, performance FX and Tape recording. Choose Classic or Play in Settings.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="waveforms/README.md"><img src="waveforms/picture.png" width="150" alt="Tape Waveforms"></a></td>
 <td><a href="waveforms/README.md"><img src="waveforms/images/active-clip.png" width="320" alt="Tape Waveforms on the OP-1 Field"></a></td>
-<td><b><a href="waveforms/README.md">Tape Waveforms</a></b> · tape · v5<br>Clip waveforms and live recording in five Tape views, from a taller selected lane to all tracks as big lanes.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/waveforms/waveforms.pack">Download</a></td>
+<td><b><a href="waveforms/README.md">Tape Waveforms</a></b> · tape · v6<br>Clip waveforms and live recording in five Tape views, from a taller selected lane to all tracks as big lanes.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/waveforms/waveforms.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="heads/README.md"><img src="heads/picture.png" width="150" alt="HEADS"></a></td>
 <td><a href="heads/README.md"><img src="heads/images/big-view.png" width="320" alt="HEADS Free Run in Tape Waveforms Big"></a></td>
-<td><b><a href="heads/README.md">HEADS</a></b> · tape · v3<br>Independent playheads for all four or eight Tape tracks, with speed, pitch, reverse, loops, grains and Free Run.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/heads/heads.pack">Download</a></td>
+<td><b><a href="heads/README.md">HEADS</a></b> · tape · v4<br>Independent playheads for all four or eight Tape tracks, with speed, pitch, reverse, loops, grains and Free Run.<br><a href="https://github.com/ha1dcre/field-packs/raw/main/heads/heads.pack">Download</a></td>
 </tr>
 <tr>
 <td width="160"><a href="tape-solo/README.md"><img src="tape-solo/picture.png" width="150" alt="Tape Solo"></a></td>

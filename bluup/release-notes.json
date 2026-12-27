@@ -1,6 +1,15 @@
 {
   "changes": [
     {
+      "version": 3,
+      "date": "2026-12-27",
+      "items": [
+        "Requires Open Field base 82 or newer. Keep v2 on older bases.",
+        "The first loop now uses 2.65 MB per instance. Overdub, Print and library recall can request another 5.29 MB for undo history.",
+        "Clear the loop to release the extra memory. If NO UNDO RAM appears, the existing loop remains playable."
+      ]
+    },
+    {
       "version": 2,
       "date": "2026-12-17",
       "items": [

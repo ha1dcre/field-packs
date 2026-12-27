@@ -10,11 +10,15 @@ Inspired by the [Chase Bliss Blooper](https://www.chasebliss.com/blooper).
 
 ## Install and open
 
-1. With OS 1.7.3 and Open Field with level 10 effect support, connect the Field over USB and choose **Connect** in the [Open Field installer](https://lap0573.github.io/open-field/).
+1. With OS 1.7.3 and Open Field base 82 or newer, connect the Field over USB and choose **Connect** in the [Open Field installer](https://lap0573.github.io/open-field/).
 2. Under **Packs**, use **+** to add `bluup.pack`. Send the changes, confirm on the Field and let it restart.
 3. Select a synth or drum sound. Press `Shift` + `T3`, pick **BLUUP**, and confirm with `T3`. You can also find it in the master FX picker.
 
 On the effect screen or in Library, press `Shift` + `Help` to open the guide. Turn `blue` to browse and press the same shortcut again to close it. `Help` opens the Field’s own help.
+
+## Loop memory
+
+The first loop uses 2.65 MB per selected instance. Overdub, Print and library recall can request another 5.29 MB for the undo history. This allocation covers full-length loops even if you record a short take. A very short continuous loop may play another cycle before a new layer can start. If **NO UNDO RAM** appears, the existing loop remains playable. Save it before clearing the loop. Clearing releases the extra banks.
 
 ## Make your first loop
 

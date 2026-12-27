@@ -4,11 +4,11 @@ An eight-track pattern sequencer. Eight scenes link patterns across eight tracks
 
 ![Steps with a recorded chord held for 15.75 steps](images/step-holds.png)
 
-## Before updating to v33
+## Before updating to v34
 
 Use Open Field 0.54 (base 82) or newer for captured sounds, WAVs and track delay.
 
-**Back up your tapes and XYZ data before updating.** XYZ v33 opens older projects and writes format 14. XYZ v32 cannot open a project saved by v33. Keep a copy of the original if you might switch back.
+**Back up your tapes and XYZ data before updating.** XYZ v34 opens older projects and uses the same format as v33 (format 14). XYZ v32 cannot open a project saved with v33 or v34. Keep a copy of the original if you might switch back.
 
 ## Open XYZ
 
@@ -283,6 +283,9 @@ For **Separate**, install Open Field's **8 tracks** pack and turn Tape's loop of
 ## If something is wrong
 
 - **No sound**: check the track in Mix and audition it on Sound. **DSP OFF** means the pack did not load or the Open Field base is too old.
-- **Working memory**. XYZ requests memory for captures, WAVs and delay when needed. It releases it after ten seconds with the page closed, the sequencer off and no Tape batch running.
+- **Working memory**. XYZ requests memory for Perform, captures, WAVs and delay when needed. It releases it after ten seconds with the page closed, the sequencer off and no Tape batch running.
 - **FX DRY** on a track: XYZ bypasses its effect for a while under high load. Mix shows the DSP load and voices.
+- With base 85 or newer, Track FX can run two effects when enough processing time is available. Mix shows the load of XYZ itself. Check **PERFS** for each effect.
+- **CPU OFF** on Track FX: Open Field switched the effect off for its load. Click `ochre` to bring it back.
+- **LIMIT**, **LOADING** or **NO ROOM** on Track FX: no sound time free for the effect, its memory is being prepared, or no memory is left. Choose a lighter effect, or lower another track's effect to 0 wet.
 - **Back up a project**: the tape, and its XYZ data under `user/pf/patterntracks/`. Add **XYZ Sequences** and **XYZ Samples** for shared slots and your WAVs.

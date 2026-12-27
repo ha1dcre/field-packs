@@ -8,6 +8,10 @@ See the audio in your Tape clips, including recordings you made before installin
 2. Turn on the Field and connect it over USB. Open the installer in Chrome and choose **Connect**. [Open Field installer](https://lap0573.github.io/open-field/)
 3. Under **Packs**, use **+** to add `waveforms.pack`. Send the changes, confirm on the Field, and let it restart.
 
+## Memory on Tape
+
+Version 6 keeps the overview and a small cache in memory. On base 82 or newer, it requests extra cache space while Tape is open and releases it a few seconds after you leave. Compared with v5, this saves about 100 KB outside Tape and uses about 34 KB more while the extra cache is active.
+
 ## Read the waveform
 
 Press `Tape` and select a track. The selected lane expands to show both channels of the audio inside its visible clips. The clip under the playhead turns red. Neighboring clips use blue, ochre, and gray. Light-gray ticks mark clip boundaries, including cuts where the clips touch.

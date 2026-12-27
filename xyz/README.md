@@ -8,7 +8,7 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. Use **Open Field 0.54 (base 82)** or newer for captures, WAV samples and track delay. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
-**Back up your tapes and XYZ data before updating.** XYZ v33 opens older projects and writes format 14. XYZ v32 cannot open a project saved by v33. Keep a copy of the original if you might switch back.
+**Back up your tapes and XYZ data before updating.** XYZ v34 opens older projects and uses the same format as v33 (format 14). XYZ v32 cannot open a project saved with v33 or v34. Keep a copy of the original if you might switch back.
 
 1. [Download XYZ](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
@@ -108,7 +108,7 @@ XYZ imports sampler presets and keeps pad settings for supported drum kits. Capt
 
 ### Reloading saved sounds
 
-XYZ requests memory for captured sounds, WAVs and track delay as needed. When you reopen a project, XYZ requests the saved sounds together and gives priority to unmuted capture tracks in the current scene. On Steps, **WAIT RAM** means the base is preparing memory, **LOAD** means XYZ is loading saved sounds and **READY** confirms the captures are available.
+XYZ requests memory for Perform, captured sounds, WAVs and track delay as needed. When you reopen a project, XYZ requests the saved sounds together and gives priority to unmuted capture tracks in the current scene. On Steps, **WAIT RAM** means the base is preparing memory, **LOAD** means XYZ is loading saved sounds and **READY** confirms the captures are available.
 
 If you press **Play** immediately after powering on, a track may be silent until the first note after its sound loads. For a complete first pass, wait for **READY** if you see a loading message. XYZ releases its working memory ten seconds after you close its page, switch off its sequencer and finish any Tape batch.
 
@@ -296,8 +296,11 @@ Tap **Help** to open or close the guide for the current editor. **T1–T4** sele
 ![Large-text Help showing two step-entry instructions with their physical controls](images/help-large.png)
 
 - **No sound** — Check the track in the mixer and audition it on **Sound**. If XYZ displays `DSP OFF`, check that the pack loaded and that your Open Field base is compatible.
-- **Sound memory unavailable** — Check that you have base 82 or newer. If other packs are using the remaining memory, free some memory and reopen XYZ after it has rested for ten seconds. The DSP reservation stays at 67,000 cycles.
+- **Sound memory unavailable** — Check that you have base 82 or newer. If other packs are using the remaining memory, free some memory and reopen XYZ after it has rested for ten seconds.
 - **An effect goes dry** — `FX DRY` marks tracks where XYZ temporarily bypasses the track effect under high load. The mixer displays DSP load and voice count.
+- With base 85 or newer, Track FX can run two effects when enough processing time is available. Mix shows the load of XYZ itself. Check **PERFS** for each effect.
+- **CPU OFF** on Track FX — Open Field switched the effect off for its load. Click **Ochre** to bring it back.
+- **LIMIT**, **LOADING** or **NO ROOM** on Track FX — no sound time free for the effect, its memory is being prepared, or no memory is left. Choose a lighter effect, or lower another track's effect to 0 wet.
 - **Back up a project** — Back up the tape and its XYZ data under `user/pf/patterntracks/`. Include **XYZ Sequences** for shared slots and **XYZ Samples** for custom WAVs.
 - **Remove the pack** — Click **Remove** next to XYZ in the Open Field installer and confirm on the OP-1 Field. The data folders stay on the device.
 

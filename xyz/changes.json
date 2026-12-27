@@ -1,6 +1,17 @@
 {
   "changes": [
     {
+      "version": 34,
+      "date": "2026-12-27",
+      "items": [
+        "XYZ now reserves about 625 KB at startup. Perform, delay and WAV slots request working memory as needed.",
+        "On base 85 or newer, Track FX can run heavier effects or two effects at once when enough processing time is free.",
+        "Click Ochre on Track FX to retry an effect marked CPU OFF. LOADING and NO ROOM show whether memory is pending or unavailable.",
+        "Mix shows the DSP load of XYZ itself. Open PERFS to see the load of each track effect.",
+        "Back up before updating. XYZ v34 uses the same project format as v33. Projects saved with either version cannot be opened in v32."
+      ]
+    },
+    {
       "version": 33,
       "date": "2026-12-18",
       "items": [

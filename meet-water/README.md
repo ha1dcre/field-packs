@@ -16,6 +16,10 @@ Inspired by Fairfield Circuitry’s [Shallow Water](https://fairfieldcircuitry.c
 
 On the effect screen, press `Shift` + `Help` to open the guide. Turn `blue` to browse and press the same shortcut again to close it. `Help` opens the Field’s own help.
 
+## Processing load
+
+Version 3 reduces peak CPU use when the stereo echo wraps around its buffer, when you change Time and when you switch bypass. The controls and routing stay the same.
+
 ## Knobs and routing
 
 The two left knobs shape Water, and the two right knobs shape Echo.

@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "version": 3,
+      "date": "2026-12-27",
+      "items": [
+        "Lower peak CPU use during stereo echo playback, delay time changes and bypass transitions. Controls and routing are unchanged."
+      ]
+    },
+    {
       "version": 2,
       "date": "2026-12-17",
       "items": [
