@@ -80,8 +80,6 @@ Hold `shift` and turn `blue` for **Rate**. **1/4** advances once a beat and **1/
 
 The outlined cell is a pitch at a step. Notes stacked in a column make a chord; a bar to the right is a held note. `T1` goes back to Steps.
 
-![The piano roll, a held note and its length in quarter steps](images/piano-roll.png)
-
 | Control | What it does |
 | --- | --- |
 | turn `blue` or `←` `→` | Moves the cursor in time. |
@@ -112,8 +110,6 @@ A new rhythm for the selected track. Melodic sounds get single notes from the ro
 ## Sound
 
 `T2`
-
-![Synth capture with the destination track and note counter](images/capture-progress.png)
 
 - `blue` click for the Synth browser
 - `ochre` click to audition the sound
