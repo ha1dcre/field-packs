@@ -6,9 +6,9 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 ## Install through Open Field
 
-You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. Use **Open Field 0.54 (base 82)** or newer for captures, WAV samples and track delay. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. Use **Open Field 0.54 (base 82)** or newer for captures, WAVs, track delay and the Slice, Reverse and Pitch pads on Perform. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
-**Back up your tapes and XYZ data before updating.** XYZ v34 opens older projects and uses the same format as v33 (format 14). XYZ v32 cannot open a project saved with v33 or v34. Keep a copy of the original if you might switch back.
+**Back up your tapes and XYZ data before updating.** XYZ v35 uses the same project format as v33 and v34. XYZ v32 cannot open projects saved in this format. Keep a copy of the original if you might switch back.
 
 1. [Download XYZ](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
@@ -18,13 +18,27 @@ You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. Use **Open
 
 Keeping the same filename lets the installer replace the previous `XYZ.pack`. If you still have `patterntracks.pack` installed, mark it for removal in the same installer session.
 
-## Classic or Play
+## Classic, Play or Focus
 
-Press **Shift + COM**, then **T1**. Open **Packs**, select **XYZ** and press the ochre knob. Turn the orange knob to change **Interface**. The Field remembers the setting across projects and restarts.
+From **Steps** or **Pattern View**, press **Shift + Help**. Turn **blue** to **Design**, then turn **ochre** to switch layouts. Click **orange** to return. Your choice takes effect immediately.
 
-**Classic** is the default and shows numbered steps. **Play** uses four page icons and hides routine shortcuts. On Steps, each hit is a ball. Its size shows velocity and it bounces in time with playback. The white frame marks the step you are editing. The yellow bar follows the playhead, including rests. On Sound, the bars show velocity. Mix has wider meters with a line for the level setting.
+![Design tab with previews of Classic, Play and Focus](images/design.png)
 
-Large text takes priority over both layouts. Hold **Help** to switch back to the sixteen-step view.
+You can also use Settings. Press **Shift + COM**, then **T1**. Open **Packs**, select **XYZ** and press the ochre knob. Turn the orange knob to change **Interface**. The Field remembers the setting across projects and restarts.
+
+**Classic** is the default. It shows numbered steps and more shortcuts at once. XYZ keeps your saved choice of Classic, Play or Focus.
+
+The first time you open Play on Steps with playback stopped, a five-second guide shows the three interfaces and the Design shortcut. You can start playing or editing immediately. Press **Help** for instructions on the current page.
+
+In Play, look below the page icons for shortcuts. Press T1 on Steps for the piano roll, T2 on Sound for details or T3 on Scenes for Pattern View. Hold Shift to see more controls. Turn a knob on these pages or in Mix and a matching coloured dot marks a brief explanation. Recording and warning messages take priority.
+
+**Play** uses page icons and bouncing balls. Larger balls mean louder hits. Press T1 on Steps for a one-octave piano roll. Each dot marks the start of a note and its tail shows the length. Scenes follows the keyboard layout. Mix has vertical meters with a white line for each level setting.
+
+**Focus** uses page names, slim velocity bars and a two-column mixer. In Scenes, the eight bars below each scene number show the pattern chosen for each track. Taller bars mean higher pattern numbers. Muted tracks are dim. Press T1 on Steps to see two octaves across 16 steps. The left edge marks each C. A pitch keeps its colour across octaves.
+
+![Focus piano roll with two octaves and coloured notes](images/focus-roll.png)
+
+In both layouts the white frame marks the edit cursor and the yellow line follows playback. Hold Shift in the piano roll for step settings. Large text uses a shared eight-step layout. Hold Help to switch back to regular text.
 
 ## Help and display size
 
@@ -74,14 +88,15 @@ In **T1 Steps**, press **T1** again to open the current track’s piano roll. Pr
 
 Play the keyboard in **Preview** to try notes. Press **REC** to enter notes or chords from the keyboard. Each pitch in a chord can have its own velocity and duration. Hold **Shift** and turn **Blue** to change the track’s grid division.
 
-### Record, edit bars and generate rhythms
+### Record, Bars, Rhythm and Design
 
 In **Steps** or **Pattern View**, press **Shift + Help**. Turn blue to choose a tool.
 
 - **Record**. Turn ochre to choose **Grid**, **50%** snap or **Played** timing. From stopped, click orange for a four-beat count-in and play your phrase. Stop to finish. Overlapping notes keep their own start and release. A step holds up to five pitches. Click grey to toggle step audition while scrubbing.
 - **Click**. In the Record tool, turn **Orange** to choose **Whole Take** (default) or **Count In Only**. The first beat of each bar sounds higher. A note played in the last half beat of the count-in lands on step 1 and sounds on the downbeat. The click stays silent while Tape runs.
-- **Bar Edit**. Turn ochre to select a bar. Click grey to insert a duplicate immediately after it, turn grey to transpose, or use the arrows to swap adjacent complete bars. A pattern can hold 64 steps. Click orange to return.
+- **Bars**. Turn ochre to select a bar. Click grey to insert a duplicate immediately after it, turn grey to transpose, or use the arrows to swap adjacent complete bars. A pattern can hold 64 steps. Click orange to return.
 - **Rhythm**. Open it directly with an **Ochre click** in Pattern View. Turn **Ochre** for the number of hits and **Gray** to rotate them. Use **1–8** to toggle individual steps and **← / →** to change banks. Play to hear the preview, click **Orange** to keep it or click **Blue** to restore the previous rhythm.
+- **Design**. Turn **ochre** to choose Classic, Play or Focus. Click **orange** to return.
 
 ![Live Rhythm editor with hits, rotation and the eight step buttons](images/rhythm.png)
 
@@ -108,7 +123,7 @@ XYZ imports sampler presets and keeps pad settings for supported drum kits. Capt
 
 ### Reloading saved sounds
 
-XYZ requests memory for Perform, captured sounds, WAVs and track delay as needed. When you reopen a project, XYZ requests the saved sounds together and gives priority to unmuted capture tracks in the current scene. On Steps, **WAIT RAM** means the base is preparing memory, **LOAD** means XYZ is loading saved sounds and **READY** confirms the captures are available.
+XYZ prepares the Perform audio buffers when it starts. Allow **LOADING** to clear before using Slice, Reverse or Pitch. Each delay track and each WAV slot has its own buffer. Loading WAVs also uses a temporary file buffer, which is released after decoding. If a slot shows **NO ROOM**, free memory and let XYZ rest before trying again. When you reopen a project, XYZ requests the saved sounds together and gives priority to unmuted capture tracks in the current scene. On Steps, **WAIT RAM** means the base is preparing memory, **LOAD** means XYZ is loading saved sounds and **READY** confirms the captures are available.
 
 If you press **Play** immediately after powering on, a track may be silent until the first note after its sound loads. For a complete first pass, wait for **READY** if you see a loading message. XYZ releases its working memory ten seconds after you close its page, switch off its sequencer and finish any Tape batch.
 
@@ -124,6 +139,8 @@ If you press **Play** immediately after powering on, a track may be silent until
 ### Switch between the native and captured patch
 
 In **T2 Sound**, choose a track and click **Gray** to open **Details**. When the track has captured audio, click **Ochre** to switch between **Use Live** and **Use Capture**. The saved patch remains available after changing the playback source or restarting the device. The switch applies to the selected pattern.
+
+**Capture level in v35.** Recorded synth and drum patches now play back louder, including captures from earlier versions. Start with the volume low if you raised a track to compensate. Check **T4 Mix** and use the blue knob to rebalance it. You can compare the same pattern with **Use Live** and **Use Capture** in Sound Details. The level still depends on the patch, velocity and mix. Imported sampler presets and WAVs keep their existing gain.
 
 **Live** follows the Field's active Synth or Drum patch, with its native synthesis and modulation. For a live pad, load the pad in the Field's Synth browser and enter XYZ from Synth mode. Other XYZ tracks can keep playing their own captured sounds.
 
@@ -289,7 +306,7 @@ With **XYZ** selected and enabled for the active instrument, **PLAY** on Tape ru
 
 ## Help and troubleshooting
 
-![XYZ Help showing four mixer shortcuts](images/help.png)
+![XYZ Help showing four step-entry shortcuts](images/help.png)
 
 Tap **Help** to open or close the guide for the current editor. **T1–T4** select a topic. Turn **Blue** or use **← / →** to read the next page. In the standard layout, clicking **Gray** changes the manual’s text size. Holding **Help** changes the size throughout XYZ.
 

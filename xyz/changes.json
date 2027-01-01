@@ -1,6 +1,17 @@
 {
   "changes": [
     {
+      "version": 35,
+      "date": "2027-01-01",
+      "items": [
+        "In Steps or Pattern View, press Shift + Help, turn blue to Design and turn ochre to switch layouts. This updates Settings > Packs > XYZ > Interface.",
+        "Focus shows two octaves in the piano roll, velocity bars and a two-column mixer. Play uses bouncing steps, note trails and segmented meters.",
+        "Classic remains the default. Play includes a one-time guide. In Help and the tools menu, button labels have more space.",
+        "Recorded synth and drum captures play louder, including existing recordings. Lower the volume before playing older mixes adjusted for quiet captures.",
+        "In Play, hold Shift for more shortcuts or turn a knob to see what it changes. Press T1 on Steps for the piano roll in any interface."
+      ]
+    },
+    {
       "version": 34,
       "date": "2026-12-27",
       "items": [

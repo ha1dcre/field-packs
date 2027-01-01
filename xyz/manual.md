@@ -4,11 +4,11 @@ An eight-track pattern sequencer. Eight scenes link patterns across eight tracks
 
 ![Steps with a recorded chord held for 15.75 steps](images/step-holds.png)
 
-## Before updating to v34
+## Before updating to v35
 
-Use Open Field 0.54 (base 82) or newer for captured sounds, WAVs and track delay.
+Use Open Field 0.54 (base 82) or newer for captured sounds, WAVs, track delay and the Slice, Reverse and Pitch pads on Perform.
 
-**Back up your tapes and XYZ data before updating.** XYZ v34 opens older projects and uses the same format as v33 (format 14). XYZ v32 cannot open a project saved with v33 or v34. Keep a copy of the original if you might switch back.
+**Back up your tapes and XYZ data before updating.** XYZ v35 uses the same project format as v33 and v34. XYZ v32 cannot open projects saved in this format. Keep a copy of the original if you might switch back.
 
 ## Open XYZ
 
@@ -22,9 +22,25 @@ The four pages sit on the tabs at the top: `T1` Steps, `T2` Sound, `T3` Scenes, 
 
 ## Choose the interface
 
-Press `shift` + `com`, then `T1`. Under **Packs**, select **XYZ** and press `ochre`. Turn `orange` to choose **Classic** or **Play** under **Interface**. Classic is the default. The Field remembers your choice across projects.
+From **Steps** or **Pattern View**, press `shift` + `help`. Turn `blue` to **Design**, then turn `ochre` to switch layouts. Click `orange` to return.
 
-Play uses four icons for the same four pages. Bigger balls mean louder hits. The ball bounces on its step, the yellow bar follows playback and the white frame marks the edit cursor. Hold `help` to leave big text if you want to see the balls.
+![Design tab with previews of Classic, Play and Focus](images/design.png)
+
+You can also use Settings. Press `shift` + `com`, then `T1`. Under **Packs**, select **XYZ** and press `ochre`. Turn `orange` to choose **Classic**, **Play** or **Focus** under **Interface**. The Field remembers your choice across projects.
+
+**Classic** is the default. It shows numbered steps and more shortcuts at once. XYZ keeps your saved choice of Classic, Play or Focus.
+
+The first time you open Play on Steps with playback stopped, a five-second guide shows the three interfaces and the Design shortcut. You can start playing or editing immediately. Press **Help** for instructions on the current page.
+
+In Play, look below the page icons for shortcuts. Press T1 on Steps for the piano roll, T2 on Sound for details or T3 on Scenes for Pattern View. Hold Shift to see more controls. Turn a knob on these pages or in Mix and a matching coloured dot marks a brief explanation. Recording and warning messages take priority.
+
+**Play** uses page icons and bouncing balls. Larger balls mean louder hits. Press T1 on Steps for a one-octave piano roll. Each dot marks the start of a note and its tail shows the length. Scenes follows the keyboard layout. Mix has vertical meters with a white line for each level setting.
+
+**Focus** uses page names, slim velocity bars and a two-column mixer. In Scenes, the eight bars below each scene number show the pattern chosen for each track. Taller bars mean higher pattern numbers. Muted tracks are dim. Press T1 on Steps to see two octaves across 16 steps. The left edge marks each C. A pitch keeps its colour across octaves.
+
+![Focus piano roll with two octaves and coloured notes](images/focus-roll.png)
+
+In both layouts the white frame marks the edit cursor and the yellow line follows playback. Hold Shift in the piano roll for step settings. Large text uses a shared eight-step layout. Hold Help to switch back to regular text.
 
 ## Help and big text
 
@@ -77,14 +93,15 @@ The outlined cell is a pitch at a step. Notes stacked in a column make a chord; 
 
 Each pitch of a chord keeps its own velocity and length. `shift` + turn `blue` sets the track's grid division.
 
-## Record, bar edit and rhythm
+## Record, Bars, Rhythm and Design
 
 `shift` + `help` on Steps or Pattern View, then turn `blue` for the tool
 
 - **Record**. Turn `ochre` for **Grid**, **50%** snap or **Played** timing. From stopped, click `orange` for a four-beat count-in and play. `stop` ends it. A step holds up to five pitches. Click `grey` to hear steps while scrubbing.
 - **Click**. In the Record tool, turn `orange` to choose **Whole Take** (default) or **Count In Only**. The first beat of each bar sounds higher. A note played in the last half beat of the count-in lands on step 1 and sounds on the downbeat. The click stays silent while Tape runs.
-- **Bar Edit**. Turn `ochre` for a bar. Click `grey` to put a copy right after it, turn `grey` to transpose, or use `←` `→` to swap whole bars. Click `orange` to go back.
+- **Bars**. Turn `ochre` for a bar. Click `grey` to put a copy right after it, turn `grey` to transpose, or use `←` `→` to swap whole bars. Click `orange` to go back.
 - **Rhythm**. Click `ochre` in Pattern View to open it directly. Turn `ochre` for hits and `grey` to rotate. Keys `1`–`8` toggle steps and the arrows switch banks. Click `orange` to keep it, or `blue` to cancel.
+- **Design**. Turn `ochre` to choose Classic, Play or Focus. Click `orange` to return.
 
 ## Random steps
 
@@ -126,6 +143,8 @@ Turn `blue` to pick a WAV slot. Click `orange` for **Slice**. The waveform shows
 `T2`, click `grey`, then click `ochre`
 
 On a track with captured audio, `ochre` switches between **Use Live** and **Use Capture** for the selected pattern. Live follows the Field's active Synth or Drum patch with its own synthesis. With Open Field base 0.41 or newer, up to two other native sounds play live too; a third stays silent.
+
+**Capture level in v35.** Recorded synth and drum patches now play back louder, including captures from earlier versions. Start with the volume low if you raised a track to compensate. Check **T4 Mix** and use the blue knob to rebalance it. You can compare the same pattern with **Use Live** and **Use Capture** in Sound Details. The level still depends on the patch, velocity and mix. Imported sampler presets and WAVs keep their existing gain.
 
 ## Step locks and commands
 
